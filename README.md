@@ -21,7 +21,7 @@ what the program does, which table does what, and which claims were tested.
 
 ## Start here
 
-1. [docs/software.md](docs/software.md): how the engine software works, with 15 block diagrams: fuel, ignition, knock, cams, valve lift, throttle, idle.
+1. [docs/software.md](docs/software.md): how the engine software works, with 17 block diagrams, formulas, conditions and limits: fuel, ignition, knock, cams, valve lift, throttle, idle, limiters. It ends with a list of what to watch when you tune. The emulator runs behind it are in [docs/software-checks.md](docs/software-checks.md).
 2. [docs/ecu.md](docs/ecu.md): memory map, CAN frames, diagnostic services, inputs, interrupts, fault codes.
 3. [docs/definitions.md](docs/definitions.md): use the tables in RomRaider, FastECU or EcuFlash, and what each CSV file holds.
 4. [docs/logger.md](docs/logger.md): record a drive to a CSV file.

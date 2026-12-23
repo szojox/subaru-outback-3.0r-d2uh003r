@@ -1346,7 +1346,7 @@ address,group,description,confidence,tables read,calls per second at 2000 rpm (e
 35570,,,,,1,13A68
 356EC,,,,,,12B38
 356FA,,,,,4,13A68
-357D8,Fueling,uses Thermal Protection - Flag 78C8 Airflow Threshold (RPM),from tables,0C5E38,4,356FA
+357D8,Fueling,uses Thermal Protection - Flag 78C8 Throttle Threshold (RPM),from tables,0C5E38,4,356FA
 358C4,,,,,,12B38
 35930,,,,,64,358C4
 359E4,,,,,32,358C4

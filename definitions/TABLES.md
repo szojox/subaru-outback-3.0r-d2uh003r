@@ -532,7 +532,7 @@
 |---|---|---|---|---|---|---|---|---|
 | `0x0C57DC` | Thermal Protection - Enrichment Multiplier (RPM) | medium | uint8 | 1×3 | 0.296875 … 1 | multiplier | Engine Speed | `FFFF7904` |
 | `0x0C57DF` | Thermal Protection - Enrichment Multiplier (Coolant Temp) | medium | uint8 | 1×16 | 1 … 1 | multiplier | Coolant Temp | `FFFF7908` |
-| `0x0C5E38` | Thermal Protection - Flag 78C8 Airflow Threshold (RPM) | low | uint16 | 1×6 | 9.92012 … 100.1 | g/s | Engine Speed |  |
+| `0x0C5E38` | Thermal Protection - Flag 78C8 Throttle Threshold (RPM) | low | uint16 | 1×6 | 9.92012 … 100.1 | deg | Engine Speed |  |
 | `0x0C69DC` | Thermal Protection - Additional Enrichment (Injection Time, Intake Temp) | medium | uint8 | 6×5 | 0 … 0.101562 | ratio | Injection Time and Intake Temp | `FFFF78FC` |
 
 ## Fueling - Tip-in Enrichment

@@ -88,7 +88,7 @@
   <scaling name="ratio_uint16_68" units="ratio" toexpr="x*0.00012207031" frexpr="x/0.00012207031" format="%.4f" min="0.670044" max="2.22803" inc="0.00012207" storagetype="uint16" endian="big" />
   <scaling name="ratio_uint16_69" units="ratio" toexpr="x*0.000061035156" frexpr="x/0.000061035156" format="%.4f" min="0.599976" max="1.40002" inc="6.10352e-05" storagetype="uint16" endian="big" />
   <scaling name="g_s_float_70" units="g/s" toexpr="x" frexpr="x" format="%.1f" min="0" max="297.693" inc="0.1" storagetype="float" endian="big" />
-  <scaling name="deg_uint16_71" units="deg" toexpr="x*0.0019073486" frexpr="x/0.0019073486" format="%.3f" min="0" max="83.9996" inc="0.00190735" storagetype="uint16" endian="big" />
+  <scaling name="deg_uint16_71" units="deg" toexpr="x*0.0019073486" frexpr="x/0.0019073486" format="%.3f" min="0" max="100.1" inc="0.00190735" storagetype="uint16" endian="big" />
   <scaling name="count_float_72" units="count" toexpr="x" frexpr="x" format="%.1f" min="0" max="12" inc="0.1" storagetype="float" endian="big" />
   <scaling name="count_uint8_73" units="count" toexpr="x" frexpr="x" format="%.0f" min="6" max="90" inc="1" storagetype="uint8" endian="big" />
   <scaling name="g_rev_float_74" units="g/rev" toexpr="x" frexpr="x" format="%.3f" min="-0.3" max="0.9" inc="0.001" storagetype="float" endian="big" />
@@ -117,47 +117,47 @@
   <scaling name="ratio_uint16_97" units="ratio" toexpr="x*0.000015258789-0.5" frexpr="(x+0.5)/0.000015258789" format="%.5f" min="-0.199997" max="0.199997" inc="1.52588e-05" storagetype="uint16" endian="big" />
   <scaling name="g_uint16_98" units="g" toexpr="x*2" frexpr="x/2" format="%.0f" min="0" max="19000" inc="2" storagetype="uint16" endian="big" />
   <scaling name="us_uint16_99" units="us" toexpr="x*4" frexpr="x/4" format="%.0f" min="0" max="262140" inc="4" storagetype="uint16" endian="big" />
-  <scaling name="g_s_uint16_100" units="g/s" toexpr="x*0.0019073486" frexpr="x/0.0019073486" format="%.3f" min="0" max="100.1" inc="0.00190735" storagetype="uint16" endian="big" />
-  <scaling name="ratio_uint16_101" units="ratio" toexpr="x*0.00048828125" frexpr="x/0.00048828125" format="%.4f" min="0" max="12" inc="0.000488281" storagetype="uint16" endian="big" />
-  <scaling name="us_uint16_102" units="us" toexpr="x*8" frexpr="x/8" format="%.0f" min="8336" max="140728" inc="8" storagetype="uint16" endian="big" />
-  <scaling name="ECU_units_uint16_103" units="ECU units" toexpr="x*0.00390625" frexpr="x/0.00390625" format="%.3f" min="0.101562" max="3.14844" inc="0.00390625" storagetype="uint16" endian="big" />
-  <scaling name="multiplier_uint16_104" units="multiplier" toexpr="x" frexpr="x" format="%.0f" min="63" max="63" inc="1" storagetype="uint16" endian="big" />
-  <scaling name="multiplier_uint16_105" units="multiplier" toexpr="x*0.00048828125" frexpr="x/0.00048828125" format="%.4f" min="0.132812" max="15.5" inc="0.000488281" storagetype="uint16" endian="big" />
-  <scaling name="g_rev_uint16_106" units="g/rev" toexpr="x*0.000030517578-1" frexpr="(x+1)/0.000030517578" format="%.5f" min="-0.25" max="0.799988" inc="3.05176e-05" storagetype="uint16" endian="big" />
-  <scaling name="ECU_units_uint16_107" units="ECU units" toexpr="x*0.00048828125" frexpr="x/0.00048828125" format="%.4f" min="0" max="2.5" inc="0.000488281" storagetype="uint16" endian="big" />
-  <scaling name="factor_uint16_108" units="factor" toexpr="x*0.000061035156" frexpr="x/0.000061035156" format="%.4f" min="0.200012" max="0.200012" inc="6.10352e-05" storagetype="uint16" endian="big" />
-  <scaling name="ratio_float_109" units="ratio" toexpr="x" frexpr="x" format="%.6f" min="0.0001" max="0.0001" inc="1e-06" storagetype="float" endian="big" />
-  <scaling name="lambda_float_110" units="lambda" toexpr="1/(1+x)" frexpr="1/x-1" format="%.3f" min="0.795988" max="0.909091" inc="0.001" storagetype="float" endian="big" />
-  <scaling name="multiplier_float_111" units="multiplier" toexpr="x" frexpr="x" format="%.3f" min="0" max="3.9" inc="0.001" storagetype="float" endian="big" />
-  <scaling name="value_float_112" units="%" toexpr="x" frexpr="x" format="%.0f" min="0" max="100" inc="1" storagetype="float" endian="big" />
-  <scaling name="ratio_float_113" units="ratio" toexpr="x" frexpr="x" format="%.2f" min="0" max="1" inc="0.01" storagetype="float" endian="big" />
-  <scaling name="gain_uint8_114" units="gain" toexpr="x*0.19999999" frexpr="x/0.19999999" format="%.1f" min="5" max="10.8" inc="0.2" storagetype="uint8" endian="big" />
-  <scaling name="lambda_uint8_115" units="lambda" toexpr="1/(1+x*0.0078125)" frexpr="(1/x-1)/0.0078125" format="%.2f" min="0.795031" max="1" inc="0.01" storagetype="uint8" endian="big" />
-  <scaling name="ratio_uint8_116" units="ratio" toexpr="x*0.00390625-0.5" frexpr="(x+0.5)/0.00390625" format="%.3f" min="0" max="0.101562" inc="0.00390625" storagetype="uint8" endian="big" />
-  <scaling name="us_float_117" units="us" toexpr="x" frexpr="x" format="%.0f" min="1024" max="5120" inc="1" storagetype="float" endian="big" />
-  <scaling name="lambda_offset_uint16_118" units="lambda offset" toexpr="x*0.000015258789-0.5" frexpr="(x+0.5)/0.000015258789" format="%.5f" min="-0.0140076" max="0.00100708" inc="1.52588e-05" storagetype="uint16" endian="big" />
-  <scaling name="ratio_float_119" units="ratio" toexpr="x" frexpr="x" format="%.5f" min="-0.03" max="0.03" inc="1e-05" storagetype="float" endian="big" />
-  <scaling name="ECU_units_int16_120" units="ECU units" toexpr="x" frexpr="x" format="%.0f" min="0" max="52" inc="1" storagetype="int16" endian="big" />
-  <scaling name="deg_uint8_121" units="deg" toexpr="x*0.3515625-20" frexpr="(x+20)/0.3515625" format="%.1f" min="-20" max="69.6484" inc="0.351562" storagetype="uint8" endian="big" />
-  <scaling name="deg_uint8_122" units="deg" toexpr="x*0.3515625-45" frexpr="(x+45)/0.3515625" format="%.1f" min="-45" max="15.1172" inc="0.351562" storagetype="uint8" endian="big" />
-  <scaling name="deg_uint8_123" units="deg" toexpr="x*0.3515625" frexpr="x/0.3515625" format="%.1f" min="0" max="40.0781" inc="0.351562" storagetype="uint8" endian="big" />
-  <scaling name="multiplier_uint8_124" units="multiplier" toexpr="x*0.78125" frexpr="x/0.78125" format="%.0f" min="29.6875" max="100" inc="0.78125" storagetype="uint8" endian="big" />
-  <scaling name="0_1_float_125" units="0-1" toexpr="x" frexpr="x" format="%.1f" min="0" max="40" inc="0.1" storagetype="float" endian="big" />
-  <scaling name="0_1_float_126" units="0-1" toexpr="x" frexpr="x" format="%.2f" min="0" max="1" inc="0.01" storagetype="float" endian="big" />
-  <scaling name="counter_uint8_127" units="counter" toexpr="x" frexpr="x" format="%.0f" min="255" max="255" inc="1" storagetype="uint8" endian="big" />
-  <scaling name="value_uint8_128" units="%" toexpr="x*0.78125" frexpr="x/0.78125" format="%.0f" min="0" max="100" inc="0.78125" storagetype="uint8" endian="big" />
-  <scaling name="count_float_129" units="count" toexpr="x" frexpr="x" format="%.2f" min="0" max="3" inc="0.01" storagetype="float" endian="big" />
-  <scaling name="deg_float_130" units="deg" toexpr="x" frexpr="x" format="%.4f" min="0.35" max="0.35" inc="0.0001" storagetype="float" endian="big" />
-  <scaling name="value_uint16_131" units="%" toexpr="x*0.01" frexpr="x/0.01" format="%.2f" min="5.8" max="73.3" inc="0.01" storagetype="uint16" endian="big" />
-  <scaling name="ECU_torque_units_uint8_132" units="ECU torque units" toexpr="x*0.5" frexpr="x/0.5" format="%.0f" min="5" max="127.5" inc="0.5" storagetype="uint8" endian="big" />
-  <scaling name="g_s_uint8_133" units="g/s" toexpr="x*0.009765625" frexpr="x/0.009765625" format="%.2f" min="0.722656" max="1.18164" inc="0.00976562" storagetype="uint8" endian="big" />
-  <scaling name="g_s_uint16_134" units="g/s" toexpr="x*0.0015258789" frexpr="x/0.0015258789" format="%.3f" min="0" max="99.9985" inc="0.00152588" storagetype="uint16" endian="big" />
-  <scaling name="ECU_units_uint16_135" units="ECU units" toexpr="x*0.1953125" frexpr="x/0.1953125" format="%.1f" min="0" max="0" inc="0.195312" storagetype="uint16" endian="big" />
-  <scaling name="multiplier_uint16_136" units="multiplier" toexpr="x*0.0015258789" frexpr="x/0.0015258789" format="%.3f" min="0.999451" max="1.19934" inc="0.00152588" storagetype="uint16" endian="big" />
-  <scaling name="g_s_uint16_137" units="g/s" toexpr="x*0.0015258789-50" frexpr="(x+50)/0.0015258789" format="%.3f" min="-2.048e-07" max="-2.048e-07" inc="0.00152588" storagetype="uint16" endian="big" />
-  <scaling name="g_s_per_step_uint16_138" units="g/s per step" toexpr="x*0.0015258789" frexpr="x/0.0015258789" format="%.3f" min="0" max="0.19989" inc="0.00152588" storagetype="uint16" endian="big" />
-  <scaling name="ECU_torque_units_uint16_139" units="ECU torque units" toexpr="x*0.012207031-400" frexpr="(x+400)/0.012207031" format="%.2f" min="-18.0054" max="381.006" inc="0.012207" storagetype="uint16" endian="big" />
-  <scaling name="ECU_torque_units_float_140" units="ECU torque units" toexpr="x" frexpr="x" format="%.0f" min="-145.6" max="1000" inc="1" storagetype="float" endian="big" />
+  <scaling name="ratio_uint16_100" units="ratio" toexpr="x*0.00048828125" frexpr="x/0.00048828125" format="%.4f" min="0" max="12" inc="0.000488281" storagetype="uint16" endian="big" />
+  <scaling name="us_uint16_101" units="us" toexpr="x*8" frexpr="x/8" format="%.0f" min="8336" max="140728" inc="8" storagetype="uint16" endian="big" />
+  <scaling name="ECU_units_uint16_102" units="ECU units" toexpr="x*0.00390625" frexpr="x/0.00390625" format="%.3f" min="0.101562" max="3.14844" inc="0.00390625" storagetype="uint16" endian="big" />
+  <scaling name="multiplier_uint16_103" units="multiplier" toexpr="x" frexpr="x" format="%.0f" min="63" max="63" inc="1" storagetype="uint16" endian="big" />
+  <scaling name="multiplier_uint16_104" units="multiplier" toexpr="x*0.00048828125" frexpr="x/0.00048828125" format="%.4f" min="0.132812" max="15.5" inc="0.000488281" storagetype="uint16" endian="big" />
+  <scaling name="g_rev_uint16_105" units="g/rev" toexpr="x*0.000030517578-1" frexpr="(x+1)/0.000030517578" format="%.5f" min="-0.25" max="0.799988" inc="3.05176e-05" storagetype="uint16" endian="big" />
+  <scaling name="ECU_units_uint16_106" units="ECU units" toexpr="x*0.00048828125" frexpr="x/0.00048828125" format="%.4f" min="0" max="2.5" inc="0.000488281" storagetype="uint16" endian="big" />
+  <scaling name="factor_uint16_107" units="factor" toexpr="x*0.000061035156" frexpr="x/0.000061035156" format="%.4f" min="0.200012" max="0.200012" inc="6.10352e-05" storagetype="uint16" endian="big" />
+  <scaling name="ratio_float_108" units="ratio" toexpr="x" frexpr="x" format="%.6f" min="0.0001" max="0.0001" inc="1e-06" storagetype="float" endian="big" />
+  <scaling name="lambda_float_109" units="lambda" toexpr="1/(1+x)" frexpr="1/x-1" format="%.3f" min="0.795988" max="0.909091" inc="0.001" storagetype="float" endian="big" />
+  <scaling name="multiplier_float_110" units="multiplier" toexpr="x" frexpr="x" format="%.3f" min="0" max="3.9" inc="0.001" storagetype="float" endian="big" />
+  <scaling name="value_float_111" units="%" toexpr="x" frexpr="x" format="%.0f" min="0" max="100" inc="1" storagetype="float" endian="big" />
+  <scaling name="ratio_float_112" units="ratio" toexpr="x" frexpr="x" format="%.2f" min="0" max="1" inc="0.01" storagetype="float" endian="big" />
+  <scaling name="gain_uint8_113" units="gain" toexpr="x*0.19999999" frexpr="x/0.19999999" format="%.1f" min="5" max="10.8" inc="0.2" storagetype="uint8" endian="big" />
+  <scaling name="lambda_uint8_114" units="lambda" toexpr="1/(1+x*0.0078125)" frexpr="(1/x-1)/0.0078125" format="%.2f" min="0.795031" max="1" inc="0.01" storagetype="uint8" endian="big" />
+  <scaling name="ratio_uint8_115" units="ratio" toexpr="x*0.00390625-0.5" frexpr="(x+0.5)/0.00390625" format="%.3f" min="0" max="0.101562" inc="0.00390625" storagetype="uint8" endian="big" />
+  <scaling name="us_float_116" units="us" toexpr="x" frexpr="x" format="%.0f" min="1024" max="5120" inc="1" storagetype="float" endian="big" />
+  <scaling name="lambda_offset_uint16_117" units="lambda offset" toexpr="x*0.000015258789-0.5" frexpr="(x+0.5)/0.000015258789" format="%.5f" min="-0.0140076" max="0.00100708" inc="1.52588e-05" storagetype="uint16" endian="big" />
+  <scaling name="ratio_float_118" units="ratio" toexpr="x" frexpr="x" format="%.5f" min="-0.03" max="0.03" inc="1e-05" storagetype="float" endian="big" />
+  <scaling name="ECU_units_int16_119" units="ECU units" toexpr="x" frexpr="x" format="%.0f" min="0" max="52" inc="1" storagetype="int16" endian="big" />
+  <scaling name="deg_uint8_120" units="deg" toexpr="x*0.3515625-20" frexpr="(x+20)/0.3515625" format="%.1f" min="-20" max="69.6484" inc="0.351562" storagetype="uint8" endian="big" />
+  <scaling name="deg_uint8_121" units="deg" toexpr="x*0.3515625-45" frexpr="(x+45)/0.3515625" format="%.1f" min="-45" max="15.1172" inc="0.351562" storagetype="uint8" endian="big" />
+  <scaling name="deg_uint8_122" units="deg" toexpr="x*0.3515625" frexpr="x/0.3515625" format="%.1f" min="0" max="40.0781" inc="0.351562" storagetype="uint8" endian="big" />
+  <scaling name="multiplier_uint8_123" units="multiplier" toexpr="x*0.78125" frexpr="x/0.78125" format="%.0f" min="29.6875" max="100" inc="0.78125" storagetype="uint8" endian="big" />
+  <scaling name="0_1_float_124" units="0-1" toexpr="x" frexpr="x" format="%.1f" min="0" max="40" inc="0.1" storagetype="float" endian="big" />
+  <scaling name="0_1_float_125" units="0-1" toexpr="x" frexpr="x" format="%.2f" min="0" max="1" inc="0.01" storagetype="float" endian="big" />
+  <scaling name="counter_uint8_126" units="counter" toexpr="x" frexpr="x" format="%.0f" min="255" max="255" inc="1" storagetype="uint8" endian="big" />
+  <scaling name="value_uint8_127" units="%" toexpr="x*0.78125" frexpr="x/0.78125" format="%.0f" min="0" max="100" inc="0.78125" storagetype="uint8" endian="big" />
+  <scaling name="count_float_128" units="count" toexpr="x" frexpr="x" format="%.2f" min="0" max="3" inc="0.01" storagetype="float" endian="big" />
+  <scaling name="deg_float_129" units="deg" toexpr="x" frexpr="x" format="%.4f" min="0.35" max="0.35" inc="0.0001" storagetype="float" endian="big" />
+  <scaling name="value_uint16_130" units="%" toexpr="x*0.01" frexpr="x/0.01" format="%.2f" min="5.8" max="73.3" inc="0.01" storagetype="uint16" endian="big" />
+  <scaling name="ECU_torque_units_uint8_131" units="ECU torque units" toexpr="x*0.5" frexpr="x/0.5" format="%.0f" min="5" max="127.5" inc="0.5" storagetype="uint8" endian="big" />
+  <scaling name="g_s_uint8_132" units="g/s" toexpr="x*0.009765625" frexpr="x/0.009765625" format="%.2f" min="0.722656" max="1.18164" inc="0.00976562" storagetype="uint8" endian="big" />
+  <scaling name="g_s_uint16_133" units="g/s" toexpr="x*0.0015258789" frexpr="x/0.0015258789" format="%.3f" min="0" max="99.9985" inc="0.00152588" storagetype="uint16" endian="big" />
+  <scaling name="ECU_units_uint16_134" units="ECU units" toexpr="x*0.1953125" frexpr="x/0.1953125" format="%.1f" min="0" max="0" inc="0.195312" storagetype="uint16" endian="big" />
+  <scaling name="multiplier_uint16_135" units="multiplier" toexpr="x*0.0015258789" frexpr="x/0.0015258789" format="%.3f" min="0.999451" max="1.19934" inc="0.00152588" storagetype="uint16" endian="big" />
+  <scaling name="g_s_uint16_136" units="g/s" toexpr="x*0.0015258789-50" frexpr="(x+50)/0.0015258789" format="%.3f" min="-2.048e-07" max="-2.048e-07" inc="0.00152588" storagetype="uint16" endian="big" />
+  <scaling name="g_s_per_step_uint16_137" units="g/s per step" toexpr="x*0.0015258789" frexpr="x/0.0015258789" format="%.3f" min="0" max="0.19989" inc="0.00152588" storagetype="uint16" endian="big" />
+  <scaling name="ECU_torque_units_uint16_138" units="ECU torque units" toexpr="x*0.012207031-400" frexpr="(x+400)/0.012207031" format="%.2f" min="-18.0054" max="381.006" inc="0.012207" storagetype="uint16" endian="big" />
+  <scaling name="ECU_torque_units_float_139" units="ECU torque units" toexpr="x" frexpr="x" format="%.0f" min="-145.6" max="1000" inc="1" storagetype="float" endian="big" />
+  <scaling name="g_s_uint16_140" units="g/s" toexpr="x*0.0019073486" frexpr="x/0.0019073486" format="%.3f" min="0" max="36.8195" inc="0.00190735" storagetype="uint16" endian="big" />
   <scaling name="multiplier_float_141" units="multiplier" toexpr="x" frexpr="x" format="%.2f" min="1" max="30" inc="0.01" storagetype="float" endian="big" />
   <scaling name="ECU_torque_units_float_142" units="ECU torque units" toexpr="x" frexpr="x" format="%.1f" min="30" max="100" inc="0.1" storagetype="float" endian="big" />
   <scaling name="ECU_torque_units_float_143" units="ECU torque units" toexpr="x" frexpr="x" format="%.4f" min="0.25" max="0.45" inc="0.0001" storagetype="float" endian="big" />
@@ -1193,7 +1193,7 @@
     <table name="Coolant Temp" address="c5484" type="Y Axis" elements="16" scaling="degC_float_44" />
     <description>Data address 0x0C5E00, descriptor 0x08F678. Input: FFFF69FC (Coolant temperature). Result: FFFF7870. Code: 0x35128. The role follows directly from the code.</description>
   </table>
-  <table name="Thermal Protection - Flag 78C8 Airflow Threshold (RPM)" address="c5e38" category="Fueling - Thermal Protection" type="2D" level="5" scaling="g_s_uint16_100">
+  <table name="Thermal Protection - Flag 78C8 Throttle Threshold (RPM)" address="c5e38" category="Fueling - Thermal Protection" type="2D" level="5" scaling="deg_uint16_71">
     <table name="Engine Speed" address="c5e20" type="Y Axis" elements="6" scaling="rpm_float_11" />
     <description>Data address 0x0C5E38, descriptor 0x08F68C. Input: FFFF78C0. Code: 0x357D8. Only the inputs and outputs are certain; the name is a guess.</description>
   </table>
@@ -1201,11 +1201,11 @@
     <table name="Coolant Temp at Start" address="c5e44" type="Y Axis" elements="2" scaling="degC_float_1" />
     <description>Data address 0x0C5E4C, descriptor 0x08F6A0. Input: FFFF6A00 (Coolant temperature (second variable, used as start temperature)). Code: 0x37660. Only the inputs and outputs are certain; the name is a guess.</description>
   </table>
-  <table name="Fuel Resume - Enrichment (Coolant Temp) A" address="c5e50" category="Fueling - After Fuel Resume" type="2D" level="1" scaling="ratio_uint16_101">
+  <table name="Fuel Resume - Enrichment (Coolant Temp) A" address="c5e50" category="Fueling - After Fuel Resume" type="2D" level="1" scaling="ratio_uint16_100">
     <table name="Coolant Temp" address="c5484" type="Y Axis" elements="16" scaling="degC_float_44" />
     <description>Data address 0x0C5E50, descriptor 0x08F6AC. Input: FFFF69FC (Coolant temperature). Result: FFFF79FC. Code: 0x376BA. The role follows directly from the code.</description>
   </table>
-  <table name="Fuel Resume - Enrichment (Coolant Temp) B" address="c5e70" category="Fueling - After Fuel Resume" type="2D" level="1" scaling="ratio_uint16_101">
+  <table name="Fuel Resume - Enrichment (Coolant Temp) B" address="c5e70" category="Fueling - After Fuel Resume" type="2D" level="1" scaling="ratio_uint16_100">
     <table name="Coolant Temp" address="c5484" type="Y Axis" elements="16" scaling="degC_float_44" />
     <description>Data address 0x0C5E70, descriptor 0x08F6C0. Input: FFFF69FC (Coolant temperature). Code: 0x376BA. The role follows directly from the code.</description>
   </table>
@@ -1229,7 +1229,7 @@
     <table name="Coolant Temp" address="c5484" type="Y Axis" elements="16" scaling="degC_float_44" />
     <description>Data address 0x0C5F26, descriptor 0x08F714. Input: FFFF69FC (Coolant temperature). Code: 0x37B90.</description>
   </table>
-  <table name="Tip-in Enrichment Compensation D (ECT)" address="c5f46" category="Fueling - Tip-in Enrichment" type="2D" level="1" scaling="ratio_uint16_101">
+  <table name="Tip-in Enrichment Compensation D (ECT)" address="c5f46" category="Fueling - Tip-in Enrichment" type="2D" level="1" scaling="ratio_uint16_100">
     <table name="Coolant Temp at Start" address="c54c4" type="Y Axis" elements="16" scaling="degC_float_44" />
     <description>Data address 0x0C5F46, descriptor 0x08F728. Input: FFFF6A00 (Coolant temperature (second variable, used as start temperature)). Result: FFFF7A3C, FFFF7A40. Code: 0x37AD4, 0x37E28, 0x37EE8.</description>
   </table>
@@ -1277,19 +1277,19 @@
     <table name="Coolant Temp" address="c5484" type="Y Axis" elements="16" scaling="degC_float_44" />
     <description>Data address 0x0C61B8, descriptor 0x08F808. Input: FFFF69FC (Coolant temperature). Result: FFFF71DC. Code: 0x2F6EA. The role follows directly from the code.</description>
   </table>
-  <table name="Cranking Fuel Injector Pulse Width A (ECT)" address="c61d8" category="Fueling - Cranking" type="2D" level="1" scaling="us_uint16_102">
+  <table name="Cranking Fuel Injector Pulse Width A (ECT)" address="c61d8" category="Fueling - Cranking" type="2D" level="1" scaling="us_uint16_101">
     <table name="Coolant Temp" address="c5484" type="Y Axis" elements="16" scaling="degC_float_44" />
     <description>Data address 0x0C61D8, descriptor 0x08F81C. Input: FFFF69FC (Coolant temperature). Result: FFFF71D4. Code: 0x2F072.</description>
   </table>
-  <table name="Cranking Fuel Injector Pulse Width B (ECT)" address="c61f8" category="Fueling - Cranking" type="2D" level="1" scaling="us_uint16_102">
+  <table name="Cranking Fuel Injector Pulse Width B (ECT)" address="c61f8" category="Fueling - Cranking" type="2D" level="1" scaling="us_uint16_101">
     <table name="Coolant Temp" address="c5484" type="Y Axis" elements="16" scaling="degC_float_44" />
     <description>Data address 0x0C61F8, descriptor 0x08F830. Code: 0x2F072.</description>
   </table>
-  <table name="Cranking Fuel Injector Pulse Width C (ECT)" address="c6218" category="Fueling - Cranking" type="2D" level="1" scaling="us_uint16_102">
+  <table name="Cranking Fuel Injector Pulse Width C (ECT)" address="c6218" category="Fueling - Cranking" type="2D" level="1" scaling="us_uint16_101">
     <table name="Coolant Temp" address="c5484" type="Y Axis" elements="16" scaling="degC_float_44" />
     <description>Data address 0x0C6218, descriptor 0x08F844. Input: FFFF69FC (Coolant temperature). Result: FFFF71D0, FFFF71D4. Code: 0x2F072.</description>
   </table>
-  <table name="Cranking Fuel Injector Pulse Width D (ECT)" address="c6238" category="Fueling - Cranking" type="2D" level="1" scaling="us_uint16_102">
+  <table name="Cranking Fuel Injector Pulse Width D (ECT)" address="c6238" category="Fueling - Cranking" type="2D" level="1" scaling="us_uint16_101">
     <table name="Coolant Temp" address="c5484" type="Y Axis" elements="16" scaling="degC_float_44" />
     <description>Data address 0x0C6238, descriptor 0x08F858. Input: FFFF69FC (Coolant temperature). Result: FFFF71D0. Code: 0x2F072.</description>
   </table>
@@ -1297,43 +1297,43 @@
     <table name="Coolant Temp" address="c6258" type="Y Axis" elements="5" scaling="degC_float_1" />
     <description>Data address 0x0C626C, descriptor 0x08F86C. Input: FFFF69FC (Coolant temperature). Code: 0x2F072. The role follows directly from the code.</description>
   </table>
-  <table name="Cranking - Cranking Pulse Width Decay (Coolant Temp) A" address="c6276" category="Fueling - Cranking" type="2D" level="1" scaling="ECU_units_uint16_103">
+  <table name="Cranking - Cranking Pulse Width Decay (Coolant Temp) A" address="c6276" category="Fueling - Cranking" type="2D" level="1" scaling="ECU_units_uint16_102">
     <table name="Coolant Temp" address="c5484" type="Y Axis" elements="16" scaling="degC_float_44" />
     <description>Data address 0x0C6276, descriptor 0x08F878. Input: FFFF69FC (Coolant temperature). Code: 0x2FF1E. The role follows directly from the code.</description>
   </table>
-  <table name="Cranking - Cranking Pulse Width Decay (Coolant Temp) B" address="c6296" category="Fueling - Cranking" type="2D" level="1" scaling="ECU_units_uint16_103">
+  <table name="Cranking - Cranking Pulse Width Decay (Coolant Temp) B" address="c6296" category="Fueling - Cranking" type="2D" level="1" scaling="ECU_units_uint16_102">
     <table name="Coolant Temp" address="c5484" type="Y Axis" elements="16" scaling="degC_float_44" />
     <description>Data address 0x0C6296, descriptor 0x08F88C. Input: FFFF69FC (Coolant temperature). Code: 0x2FF1E. The role follows directly from the code.</description>
   </table>
-  <table name="After-start Fuel - Low RPM Multiplier Duration" address="c62c8" category="Fueling - After Start" type="2D" level="1" scaling="multiplier_uint16_104">
+  <table name="After-start Fuel - Low RPM Multiplier Duration" address="c62c8" category="Fueling - After Start" type="2D" level="1" scaling="multiplier_uint16_103">
     <table name="Coolant Temp" address="c62b8" type="Y Axis" elements="4" scaling="degC_float_1" />
     <description>Data address 0x0C62C8, descriptor 0x08F8A0. Input: FFFF69FC (Coolant temperature). Result: FFFF726A. Code: 0x2FF8C. The role follows directly from the code.</description>
   </table>
-  <table name="Wall Film - Multiplier 72C0 (Coolant Temp) - Load Rising" address="c62d0" category="Fueling - Wall Film (Transient)" type="2D" level="1" scaling="multiplier_uint16_105">
+  <table name="Wall Film - Multiplier 72C0 (Coolant Temp) - Load Rising" address="c62d0" category="Fueling - Wall Film (Transient)" type="2D" level="1" scaling="multiplier_uint16_104">
     <table name="Coolant Temp" address="c5484" type="Y Axis" elements="16" scaling="degC_float_44" />
     <description>Data address 0x0C62D0, descriptor 0x08F8AC. Input: FFFF69FC (Coolant temperature). Result: FFFF72C0. Code: 0x305D0. The role follows directly from the code.</description>
   </table>
-  <table name="Wall Film - Multiplier 72C4 (Coolant Temp) - Load Rising" address="c62f0" category="Fueling - Wall Film (Transient)" type="2D" level="1" scaling="multiplier_uint16_105">
+  <table name="Wall Film - Multiplier 72C4 (Coolant Temp) - Load Rising" address="c62f0" category="Fueling - Wall Film (Transient)" type="2D" level="1" scaling="multiplier_uint16_104">
     <table name="Coolant Temp" address="c5484" type="Y Axis" elements="16" scaling="degC_float_44" />
     <description>Data address 0x0C62F0, descriptor 0x08F8C0. Input: FFFF69FC (Coolant temperature). Result: FFFF72C4. Code: 0x305D0. The role follows directly from the code.</description>
   </table>
-  <table name="Wall Film - Multiplier 72C0 (Coolant Temp) - Load Falling" address="c6310" category="Fueling - Wall Film (Transient)" type="2D" level="1" scaling="multiplier_uint16_105">
+  <table name="Wall Film - Multiplier 72C0 (Coolant Temp) - Load Falling" address="c6310" category="Fueling - Wall Film (Transient)" type="2D" level="1" scaling="multiplier_uint16_104">
     <table name="Coolant Temp" address="c5484" type="Y Axis" elements="16" scaling="degC_float_44" />
     <description>Data address 0x0C6310, descriptor 0x08F8D4. Input: FFFF69FC (Coolant temperature). Result: FFFF72C0. Code: 0x305D0. The role follows directly from the code.</description>
   </table>
-  <table name="Wall Film - Multiplier 72C4 (Coolant Temp) - Load Falling" address="c6330" category="Fueling - Wall Film (Transient)" type="2D" level="1" scaling="multiplier_uint16_105">
+  <table name="Wall Film - Multiplier 72C4 (Coolant Temp) - Load Falling" address="c6330" category="Fueling - Wall Film (Transient)" type="2D" level="1" scaling="multiplier_uint16_104">
     <table name="Coolant Temp" address="c5484" type="Y Axis" elements="16" scaling="degC_float_44" />
     <description>Data address 0x0C6330, descriptor 0x08F8E8. Code: 0x305D0. The role follows directly from the code.</description>
   </table>
-  <table name="Wall Film - Pulse Width (Load Change)" address="c6384" category="Fueling - Wall Film (Transient)" type="2D" level="1" scaling="g_rev_uint16_106">
+  <table name="Wall Film - Pulse Width (Load Change)" address="c6384" category="Fueling - Wall Film (Transient)" type="2D" level="1" scaling="g_rev_uint16_105">
     <table name="Engine Load Change" address="c6350" type="Y Axis" elements="13" scaling="g_rev_float_74" />
     <description>Data address 0x0C6384, descriptor 0x08F8FC. Input: FFFF729C. Result: FFFF72A0. Code: 0x3083E. The role follows directly from the code.</description>
   </table>
-  <table name="Wall Film - Load Multiplier - Rising" address="c63cc" category="Fueling - Wall Film (Transient)" type="2D" level="1" scaling="multiplier_uint16_105">
+  <table name="Wall Film - Load Multiplier - Rising" address="c63cc" category="Fueling - Wall Film (Transient)" type="2D" level="1" scaling="multiplier_uint16_104">
     <table name="Input (RAM FFFF72D4)" address="c63a0" type="Y Axis" elements="11" scaling="ECU_units_float_38" />
     <description>Data address 0x0C63CC, descriptor 0x08F910. Input: FFFF72D4. Code: 0x3083E. The role follows directly from the code.</description>
   </table>
-  <table name="Wall Film - Load Multiplier - Falling" address="c6410" category="Fueling - Wall Film (Transient)" type="2D" level="1" scaling="multiplier_uint16_105">
+  <table name="Wall Film - Load Multiplier - Falling" address="c6410" category="Fueling - Wall Film (Transient)" type="2D" level="1" scaling="multiplier_uint16_104">
     <table name="Input (RAM FFFF72D4)" address="c63e4" type="Y Axis" elements="11" scaling="ECU_units_float_38" />
     <description>Data address 0x0C6410, descriptor 0x08F924. Input: FFFF72D4. Code: 0x3083E. The role follows directly from the code.</description>
   </table>
@@ -1341,43 +1341,43 @@
     <table name="Engine Speed" address="c5504" type="Y Axis" elements="8" scaling="rpm_float_11" />
     <description>Data address 0x0C6426, descriptor 0x08F938. Input: FFFF72E4. Code: 0x30ABE. The role follows directly from the code.</description>
   </table>
-  <table name="Wall Film - Multiplier 72C8 (RPM) - Load Rising" address="c6436" category="Fueling - Wall Film (Transient)" type="2D" level="1" scaling="multiplier_uint16_105">
+  <table name="Wall Film - Multiplier 72C8 (RPM) - Load Rising" address="c6436" category="Fueling - Wall Film (Transient)" type="2D" level="1" scaling="multiplier_uint16_104">
     <table name="Engine Speed" address="c5504" type="Y Axis" elements="8" scaling="rpm_float_11" />
     <description>Data address 0x0C6436, descriptor 0x08F94C. Input: FFFF72E4. Result: FFFF72C8. Code: 0x305D0. The role follows directly from the code.</description>
   </table>
-  <table name="Wall Film - Multiplier 72C8 (RPM) - Load Falling" address="c6446" category="Fueling - Wall Film (Transient)" type="2D" level="1" scaling="multiplier_uint16_105">
+  <table name="Wall Film - Multiplier 72C8 (RPM) - Load Falling" address="c6446" category="Fueling - Wall Film (Transient)" type="2D" level="1" scaling="multiplier_uint16_104">
     <table name="Engine Speed" address="c5504" type="Y Axis" elements="8" scaling="rpm_float_11" />
     <description>Data address 0x0C6446, descriptor 0x08F960. Input: FFFF72E4. Result: FFFF72C8. Code: 0x305D0. The role follows directly from the code.</description>
   </table>
-  <table name="Wall Film - Multiplier 72CC (RPM) - Load Rising" address="c6456" category="Fueling - Wall Film (Transient)" type="2D" level="1" scaling="multiplier_uint16_105">
+  <table name="Wall Film - Multiplier 72CC (RPM) - Load Rising" address="c6456" category="Fueling - Wall Film (Transient)" type="2D" level="1" scaling="multiplier_uint16_104">
     <table name="Engine Speed" address="c5504" type="Y Axis" elements="8" scaling="rpm_float_11" />
     <description>Data address 0x0C6456, descriptor 0x08F974. Input: FFFF72E4. Result: FFFF72CC. Code: 0x305D0. The role follows directly from the code.</description>
   </table>
-  <table name="Wall Film - Multiplier 72CC (RPM) - Load Falling" address="c6466" category="Fueling - Wall Film (Transient)" type="2D" level="1" scaling="multiplier_uint16_105">
+  <table name="Wall Film - Multiplier 72CC (RPM) - Load Falling" address="c6466" category="Fueling - Wall Film (Transient)" type="2D" level="1" scaling="multiplier_uint16_104">
     <table name="Engine Speed" address="c5504" type="Y Axis" elements="8" scaling="rpm_float_11" />
     <description>Data address 0x0C6466, descriptor 0x08F988. Code: 0x305D0. The role follows directly from the code.</description>
   </table>
-  <table name="Wall Film - After-start Multiplier (Start Coolant Temp) A" address="c6476" category="Fueling - Wall Film (Transient)" type="2D" level="1" scaling="multiplier_uint16_105">
+  <table name="Wall Film - After-start Multiplier (Start Coolant Temp) A" address="c6476" category="Fueling - Wall Film (Transient)" type="2D" level="1" scaling="multiplier_uint16_104">
     <table name="Coolant Temp at Start" address="c54c4" type="Y Axis" elements="16" scaling="degC_float_44" />
     <description>Data address 0x0C6476, descriptor 0x08F99C. Input: FFFF6A00 (Coolant temperature (second variable, used as start temperature)). Result: FFFF72B0. Code: 0x30508, 0x308CC. The role follows directly from the code.</description>
   </table>
-  <table name="Wall Film - After-start Multiplier (Start Coolant Temp) B" address="c6496" category="Fueling - Wall Film (Transient)" type="2D" level="1" scaling="multiplier_uint16_105">
+  <table name="Wall Film - After-start Multiplier (Start Coolant Temp) B" address="c6496" category="Fueling - Wall Film (Transient)" type="2D" level="1" scaling="multiplier_uint16_104">
     <table name="Coolant Temp at Start" address="c54c4" type="Y Axis" elements="16" scaling="degC_float_44" />
     <description>Data address 0x0C6496, descriptor 0x08F9B0. Input: FFFF6A00 (Coolant temperature (second variable, used as start temperature)). Result: FFFF72B0. Code: 0x30508, 0x308CC. The role follows directly from the code.</description>
   </table>
-  <table name="Wall Film - After-start Offset (Start Coolant Temp) A" address="c64b6" category="Fueling - Wall Film (Transient)" type="2D" level="1" scaling="ECU_units_uint16_107">
+  <table name="Wall Film - After-start Offset (Start Coolant Temp) A" address="c64b6" category="Fueling - Wall Film (Transient)" type="2D" level="1" scaling="ECU_units_uint16_106">
     <table name="Coolant Temp at Start" address="c54c4" type="Y Axis" elements="16" scaling="degC_float_44" />
     <description>Data address 0x0C64B6, descriptor 0x08F9C4. Input: FFFF6A00 (Coolant temperature (second variable, used as start temperature)). Result: FFFF72B4. Code: 0x30508, 0x308CC. The role follows directly from the code.</description>
   </table>
-  <table name="Wall Film - After-start Offset (Start Coolant Temp) B" address="c64d6" category="Fueling - Wall Film (Transient)" type="2D" level="1" scaling="ECU_units_uint16_107">
+  <table name="Wall Film - After-start Offset (Start Coolant Temp) B" address="c64d6" category="Fueling - Wall Film (Transient)" type="2D" level="1" scaling="ECU_units_uint16_106">
     <table name="Coolant Temp at Start" address="c54c4" type="Y Axis" elements="16" scaling="degC_float_44" />
     <description>Data address 0x0C64D6, descriptor 0x08F9D8. Input: FFFF6A00 (Coolant temperature (second variable, used as start temperature)). Result: FFFF72AC, FFFF72B4. Code: 0x30508, 0x308CC. The role follows directly from the code.</description>
   </table>
-  <table name="Wall Film - Load Filter (Coolant Temp) A" address="c6520" category="Fueling - Wall Film (Transient)" type="2D" level="1" scaling="factor_uint16_108">
+  <table name="Wall Film - Load Filter (Coolant Temp) A" address="c6520" category="Fueling - Wall Film (Transient)" type="2D" level="1" scaling="factor_uint16_107">
     <table name="Coolant Temp" address="c64f8" type="Y Axis" elements="10" scaling="degC_float_1" />
     <description>Data address 0x0C6520, descriptor 0x08F9EC. Input: FFFF69FC (Coolant temperature). Code: 0x305D0. The role follows directly from the code.</description>
   </table>
-  <table name="Wall Film - Load Filter (Coolant Temp) B" address="c655c" category="Fueling - Wall Film (Transient)" type="2D" level="1" scaling="factor_uint16_108">
+  <table name="Wall Film - Load Filter (Coolant Temp) B" address="c655c" category="Fueling - Wall Film (Transient)" type="2D" level="1" scaling="factor_uint16_107">
     <table name="Coolant Temp" address="c6534" type="Y Axis" elements="10" scaling="degC_float_1" />
     <description>Data address 0x0C655C, descriptor 0x08FA00. Input: FFFF69FC (Coolant temperature). Code: 0x305D0. The role follows directly from the code.</description>
   </table>
@@ -1385,51 +1385,51 @@
     <table name="Manifold Pressure Relative" address="c6570" type="Y Axis" elements="8" scaling="mmHg_float_15" />
     <description>Data address 0x0C6590, descriptor 0x08FA14. Input: FFFF68CC (Manifold pressure relative to atmosphere). Result: FFFF7B4C. Code: 0x3B4D4. The role follows directly from the code.</description>
   </table>
-  <table name="Rear O2 Control - Integration Step Up (Airflow)" address="c65d4" category="Fueling - Rear O2 Control" type="2D" level="1" scaling="ratio_float_109">
+  <table name="Rear O2 Control - Integration Step Up (Airflow)" address="c65d4" category="Fueling - Rear O2 Control" type="2D" level="1" scaling="ratio_float_108">
     <table name="Airflow" address="c65b0" type="Y Axis" elements="9" scaling="g_s_float_70" />
     <description>Data address 0x0C65D4, descriptor 0x08FA20. Input: FFFF77E8. Code: 0x33F68. The role follows directly from the code.</description>
   </table>
-  <table name="Rear O2 Control - Integration Step Down (Airflow)" address="c661c" category="Fueling - Rear O2 Control" type="2D" level="1" scaling="ratio_float_109">
+  <table name="Rear O2 Control - Integration Step Down (Airflow)" address="c661c" category="Fueling - Rear O2 Control" type="2D" level="1" scaling="ratio_float_108">
     <table name="Airflow" address="c65f8" type="Y Axis" elements="9" scaling="g_s_float_70" />
     <description>Data address 0x0C661C, descriptor 0x08FA2C. Input: FFFF77E8. Code: 0x33F68. The role follows directly from the code.</description>
   </table>
-  <table name="Open Loop Fueling (High Coolant Temp)" address="c6678" category="Fueling - Primary Open Loop" type="2D" level="1" scaling="lambda_float_110">
+  <table name="Open Loop Fueling (High Coolant Temp)" address="c6678" category="Fueling - Primary Open Loop" type="2D" level="1" scaling="lambda_float_109">
     <table name="Engine Speed" address="c6640" type="Y Axis" elements="14" scaling="rpm_float_11" />
     <description>Data address 0x0C6678, descriptor 0x08FA38. Input: FFFF6BF0 (Engine speed). Result: FFFF785C (Commanded open loop enrichment (lambda = 1 / (1 + x))). Code: 0x34B58.</description>
   </table>
-  <table name="Open Loop - Enrichment Multiplier (Accelerator Pedal)" address="c66b8" category="Fueling - Primary Open Loop" type="2D" level="1" scaling="multiplier_float_111">
-    <table name="Accelerator Pedal" address="c66b0" type="Y Axis" elements="2" scaling="value_float_112" />
+  <table name="Open Loop - Enrichment Multiplier (Accelerator Pedal)" address="c66b8" category="Fueling - Primary Open Loop" type="2D" level="1" scaling="multiplier_float_110">
+    <table name="Accelerator Pedal" address="c66b0" type="Y Axis" elements="2" scaling="value_float_111" />
     <description>Data address 0x0C66B8, descriptor 0x08FA44. Input: FFFF6B04 (Accelerator pedal). Result: FFFF7874. Code: 0x35216. The role follows directly from the code.</description>
   </table>
-  <table name="Injection - Per-cylinder Trim Multiplier (RPM)" address="c66cc" category="Fueling - Injection" type="2D" level="3" scaling="multiplier_float_111">
+  <table name="Injection - Per-cylinder Trim Multiplier (RPM)" address="c66cc" category="Fueling - Injection" type="2D" level="3" scaling="multiplier_float_110">
     <table name="Engine Speed" address="c66c0" type="Y Axis" elements="3" scaling="rpm_float_11" />
     <description>Data address 0x0C66CC, descriptor 0x08FA50. Input: FFFF6BF0 (Engine speed). Result: FFFF7994. Code: 0x36A02. The role is probable, not certain.</description>
   </table>
-  <table name="Valve Lift Fuel - Compensation Multiplier (Pressure Ratio)" address="c66f8" category="Fueling - Valve Lift Change" type="2D" level="1" scaling="multiplier_float_111">
-    <table name="Pressure Ratio" address="c66d8" type="Y Axis" elements="8" scaling="ratio_float_113" />
+  <table name="Valve Lift Fuel - Compensation Multiplier (Pressure Ratio)" address="c66f8" category="Fueling - Valve Lift Change" type="2D" level="1" scaling="multiplier_float_110">
+    <table name="Pressure Ratio" address="c66d8" type="Y Axis" elements="8" scaling="ratio_float_112" />
     <description>Data address 0x0C66F8, descriptor 0x08FA5C. Result: FFFF7A28. Code: 0x3789C. The role follows directly from the code.</description>
   </table>
   <table name="Fuel Cut - Threshold 7AB8 (RPM), Hot Oil" address="c6724" category="Fueling - Fuel Cut" type="2D" level="5" scaling="ECU_units_float_10">
     <table name="Engine Speed" address="c6718" type="Y Axis" elements="3" scaling="rpm_float_11" />
     <description>Data address 0x0C6724, descriptor 0x08FA68. Input: FFFF6BF0 (Engine speed). Result: FFFF7AB8. Code: 0x38E70. Only the inputs and outputs are certain; the name is a guess.</description>
   </table>
-  <table name="Closed Loop - Base Gain (Airflow, RPM)" address="c677c" category="Fueling - Closed Loop" type="3D" level="1" scaling="gain_uint8_114">
+  <table name="Closed Loop - Base Gain (Airflow, RPM)" address="c677c" category="Fueling - Closed Loop" type="3D" level="1" scaling="gain_uint8_113">
     <table name="Airflow" address="c6730" type="X Axis" elements="10" scaling="g_s_float_21" />
     <table name="Engine Speed" address="c6758" type="Y Axis" elements="9" scaling="rpm_float_11" />
     <description>Data address 0x0C677C, descriptor 0x08FA74. Input: FFFF6A78, FFFF6BF0 (Engine speed). Code: 0x3180E. The role follows directly from the code.</description>
   </table>
-  <table name="Primary Open Loop Fueling A" address="c6838" category="Fueling - Primary Open Loop" type="3D" level="1" scaling="lambda_uint8_115">
+  <table name="Primary Open Loop Fueling A" address="c6838" category="Fueling - Primary Open Loop" type="3D" level="1" scaling="lambda_uint8_114">
     <table name="Engine Load" address="c67d8" type="X Axis" elements="14" scaling="g_rev_float_12" />
     <table name="Engine Speed" address="c6810" type="Y Axis" elements="10" scaling="rpm_float_11" />
     <description>Data address 0x0C6838, descriptor 0x08FA90. Input: FFFF6A8C (Engine load), FFFF6BF0 (Engine speed). Result: FFFF7884 (Enrichment from Primary Open Loop Fueling A (used when IAM = 0)). Code: 0x34B58.</description>
   </table>
-  <table name="Primary Open Loop Fueling B" address="c6924" category="Fueling - Primary Open Loop" type="3D" level="1" scaling="lambda_uint8_115">
+  <table name="Primary Open Loop Fueling B" address="c6924" category="Fueling - Primary Open Loop" type="3D" level="1" scaling="lambda_uint8_114">
     <table name="Engine Load" address="c68c4" type="X Axis" elements="14" scaling="g_rev_float_12" />
     <table name="Engine Speed" address="c68fc" type="Y Axis" elements="10" scaling="rpm_float_11" />
     <description>Data address 0x0C6924, descriptor 0x08FAAC. Input: FFFF6A8C (Engine load), FFFF6BF0 (Engine speed). Result: FFFF7864, FFFF7888 (Enrichment from Primary Open Loop Fueling B (used when IAM = 1)). Code: 0x34B58.</description>
   </table>
-  <table name="Thermal Protection - Additional Enrichment (Injection Time, Intake Temp)" address="c69dc" category="Fueling - Thermal Protection" type="3D" level="3" scaling="ratio_uint8_116">
-    <table name="Injection Time" address="c69b0" type="X Axis" elements="6" scaling="us_float_117" />
+  <table name="Thermal Protection - Additional Enrichment (Injection Time, Intake Temp)" address="c69dc" category="Fueling - Thermal Protection" type="3D" level="3" scaling="ratio_uint8_115">
+    <table name="Injection Time" address="c69b0" type="X Axis" elements="6" scaling="us_float_116" />
     <table name="Intake Temp" address="c69c8" type="Y Axis" elements="5" scaling="degC_float_1" />
     <description>Data address 0x0C69DC, descriptor 0x08FAC8. Input: FFFF790C, FFFF78F8. Result: FFFF78FC. Code: 0x35DA4. The role is probable, not certain.</description>
   </table>
@@ -1448,52 +1448,52 @@
     <table name="Coolant Temp" address="c6ae8" type="Y Axis" elements="12" scaling="degC_float_1" />
     <description>Data address 0x0C6B18, descriptor 0x08FB1C. Input: FFFF6BF0 (Engine speed), FFFF8428 (Target idle speed), FFFF69FC (Coolant temperature). Result: FFFF725C. Code: 0x2FF8C. The role follows directly from the code.</description>
   </table>
-  <table name="CL Fueling Target Compensation A (Load)" address="c6c0c" category="Fueling - Closed Loop" type="3D" level="1" scaling="lambda_offset_uint16_118">
+  <table name="CL Fueling Target Compensation A (Load)" address="c6c0c" category="Fueling - Closed Loop" type="3D" level="1" scaling="lambda_offset_uint16_117">
     <table name="Engine Load" address="c6bb4" type="X Axis" elements="9" scaling="g_rev_float_12" />
     <table name="Engine Speed" address="c6bd8" type="Y Axis" elements="13" scaling="rpm_float_11" />
     <description>Data address 0x0C6C0C, descriptor 0x08FB38. Code: 0x3253C.</description>
   </table>
-  <table name="CL Fueling Target Compensation B (Load)" address="c6d50" category="Fueling - Closed Loop" type="3D" level="1" scaling="lambda_offset_uint16_118">
+  <table name="CL Fueling Target Compensation B (Load)" address="c6d50" category="Fueling - Closed Loop" type="3D" level="1" scaling="lambda_offset_uint16_117">
     <table name="Engine Load" address="c6cf8" type="X Axis" elements="9" scaling="g_rev_float_12" />
     <table name="Engine Speed" address="c6d1c" type="Y Axis" elements="13" scaling="rpm_float_11" />
     <description>Data address 0x0C6D50, descriptor 0x08FB54. Input: FFFF6A8C (Engine load), FFFF6BF0 (Engine speed). Result: FFFF7318. Code: 0x3253C.</description>
   </table>
-  <table name="CL Fueling Target Compensation C (Load)" address="c6e94" category="Fueling - Closed Loop" type="3D" level="1" scaling="lambda_offset_uint16_118">
+  <table name="CL Fueling Target Compensation C (Load)" address="c6e94" category="Fueling - Closed Loop" type="3D" level="1" scaling="lambda_offset_uint16_117">
     <table name="Engine Load" address="c6e3c" type="X Axis" elements="9" scaling="g_rev_float_12" />
     <table name="Engine Speed" address="c6e60" type="Y Axis" elements="13" scaling="rpm_float_11" />
     <description>Data address 0x0C6E94, descriptor 0x08FB70. Code: 0x3253C.</description>
   </table>
-  <table name="CL Fueling Target Compensation D (Load)" address="c6fd8" category="Fueling - Closed Loop" type="3D" level="1" scaling="lambda_offset_uint16_118">
+  <table name="CL Fueling Target Compensation D (Load)" address="c6fd8" category="Fueling - Closed Loop" type="3D" level="1" scaling="lambda_offset_uint16_117">
     <table name="Engine Load" address="c6f80" type="X Axis" elements="9" scaling="g_rev_float_12" />
     <table name="Engine Speed" address="c6fa4" type="Y Axis" elements="13" scaling="rpm_float_11" />
     <description>Data address 0x0C6FD8, descriptor 0x08FB8C. Input: FFFF6A8C (Engine load), FFFF6BF0 (Engine speed). Result: FFFF7318. Code: 0x3253C.</description>
   </table>
-  <table name="Rear O2 Control - Learning Lower Limit A" address="c70d4" category="Fueling - Rear O2 Control" type="3D" level="1" scaling="ratio_float_119">
+  <table name="Rear O2 Control - Learning Lower Limit A" address="c70d4" category="Fueling - Rear O2 Control" type="3D" level="1" scaling="ratio_float_118">
     <table name="X Input" address="c70c4" type="X Axis" elements="2" scaling="ECU_units_float_38" />
     <table name="Y Input" address="c70cc" type="Y Axis" elements="2" scaling="ECU_units_float_9" />
     <description>Data address 0x0C70D4, descriptor 0x08FBA8. Result: FFFF7840. Code: 0x346F8. The role follows directly from the code.</description>
   </table>
-  <table name="Rear O2 Control - Learning Upper Limit A" address="c70f4" category="Fueling - Rear O2 Control" type="3D" level="1" scaling="ratio_float_119">
+  <table name="Rear O2 Control - Learning Upper Limit A" address="c70f4" category="Fueling - Rear O2 Control" type="3D" level="1" scaling="ratio_float_118">
     <table name="Input (RAM FFFF783C)" address="c70e4" type="X Axis" elements="2" scaling="ECU_units_float_38" />
     <table name="Input (RAM FFFF7834)" address="c70ec" type="Y Axis" elements="2" scaling="ECU_units_float_9" />
     <description>Data address 0x0C70F4, descriptor 0x08FBBC. Input: FFFF783C, FFFF7834. Result: FFFF7844. Code: 0x346F8. The role follows directly from the code.</description>
   </table>
-  <table name="Rear O2 Control - Learning Lower Limit B" address="c7114" category="Fueling - Rear O2 Control" type="3D" level="1" scaling="ratio_float_119">
+  <table name="Rear O2 Control - Learning Lower Limit B" address="c7114" category="Fueling - Rear O2 Control" type="3D" level="1" scaling="ratio_float_118">
     <table name="Input (RAM FFFF783C)" address="c7104" type="X Axis" elements="2" scaling="ECU_units_float_38" />
     <table name="Input (RAM FFFF7834)" address="c710c" type="Y Axis" elements="2" scaling="ECU_units_float_9" />
     <description>Data address 0x0C7114, descriptor 0x08FBD0. Input: FFFF783C, FFFF7834. Result: FFFF7848. Code: 0x346F8. The role follows directly from the code.</description>
   </table>
-  <table name="Rear O2 Control - Learning Upper Limit B" address="c7134" category="Fueling - Rear O2 Control" type="3D" level="1" scaling="ratio_float_119">
+  <table name="Rear O2 Control - Learning Upper Limit B" address="c7134" category="Fueling - Rear O2 Control" type="3D" level="1" scaling="ratio_float_118">
     <table name="Input (RAM FFFF783C)" address="c7124" type="X Axis" elements="2" scaling="ECU_units_float_38" />
     <table name="Input (RAM FFFF7834)" address="c712c" type="Y Axis" elements="2" scaling="ECU_units_float_9" />
     <description>Data address 0x0C7134, descriptor 0x08FBE4. Input: FFFF783C, FFFF7834. Result: FFFF784C. Code: 0x346F8. The role follows directly from the code.</description>
   </table>
-  <table name="Cylinder Filling - Volumetric Efficiency - Low Valve Lift" address="c71a4" category="Volumetric Efficiency" type="3D" level="1" scaling="multiplier_float_111">
+  <table name="Cylinder Filling - Volumetric Efficiency - Low Valve Lift" address="c71a4" category="Volumetric Efficiency" type="3D" level="1" scaling="multiplier_float_110">
     <table name="Manifold Pressure" address="c7144" type="X Axis" elements="13" scaling="mmHg_float_15" />
     <table name="Engine Speed" address="c7178" type="Y Axis" elements="11" scaling="rpm_float_11" />
     <description>Data address 0x0C71A4, descriptor 0x08FBF8. Input: FFFF68C8 (Manifold absolute pressure), FFFF6BF0 (Engine speed). Result: FFFF7A08. Code: 0x37824. The role follows directly from the code.</description>
   </table>
-  <table name="Cylinder Filling - Volumetric Efficiency - High Valve Lift" address="c7440" category="Volumetric Efficiency" type="3D" level="1" scaling="multiplier_float_111">
+  <table name="Cylinder Filling - Volumetric Efficiency - High Valve Lift" address="c7440" category="Volumetric Efficiency" type="3D" level="1" scaling="multiplier_float_110">
     <table name="Manifold Pressure" address="c73e0" type="X Axis" elements="13" scaling="mmHg_float_15" />
     <table name="Engine Speed" address="c7414" type="Y Axis" elements="11" scaling="rpm_float_11" />
     <description>Data address 0x0C7440, descriptor 0x08FC0C. Input: FFFF68C8 (Manifold absolute pressure), FFFF6BF0 (Engine speed). Result: FFFF7A0C. Code: 0x37824. The role follows directly from the code.</description>
@@ -1503,124 +1503,124 @@
     <table name="Engine Speed" address="c774c" type="Y Axis" elements="16" scaling="rpm_float_11" />
     <description>Data address 0x0C778C, descriptor 0x08FC2C. Code: 0x3CC74. Only the inputs and outputs are certain; the name is a guess. The storage type is inferred from the stored values.</description>
   </table>
-  <table name="Combustion 0x3C - Map 7C92 - Other States" address="c797c" category="Unidentified - Combustion (module 0x3C)" type="3D" level="5" scaling="ECU_units_int16_120">
+  <table name="Combustion 0x3C - Map 7C92 - Other States" address="c797c" category="Unidentified - Combustion (module 0x3C)" type="3D" level="5" scaling="ECU_units_int16_119">
     <table name="Engine Load" address="c790c" type="X Axis" elements="12" scaling="g_rev_float_12" />
     <table name="Engine Speed" address="c793c" type="Y Axis" elements="16" scaling="rpm_float_11" />
     <description>Data address 0x0C797C, descriptor 0x08FC40. Input: FFFF6A8C (Engine load), FFFF6BF0 (Engine speed). Code: 0x3CC74. Only the inputs and outputs are certain; the name is a guess.</description>
   </table>
-  <table name="Timing Limits - Minimum Timing (RPM)" address="c7ff8" category="Ignition Timing - Limits" type="2D" level="1" scaling="deg_uint8_121">
+  <table name="Timing Limits - Minimum Timing (RPM)" address="c7ff8" category="Ignition Timing - Limits" type="2D" level="1" scaling="deg_uint8_120">
     <table name="Engine Speed" address="c7fd8" type="Y Axis" elements="8" scaling="rpm_float_11" />
     <description>Data address 0x0C7FF8, descriptor 0x08FC54. Input: FFFF6BF0 (Engine speed). Code: 0x3DDC8. The role follows directly from the code.</description>
   </table>
-  <table name="Timing Limits - Minimum Timing (Coolant Temp)" address="c8020" category="Ignition Timing - Limits" type="2D" level="1" scaling="deg_uint8_121">
+  <table name="Timing Limits - Minimum Timing (Coolant Temp)" address="c8020" category="Ignition Timing - Limits" type="2D" level="1" scaling="deg_uint8_120">
     <table name="Coolant Temp" address="c8000" type="Y Axis" elements="8" scaling="degC_float_1" />
     <description>Data address 0x0C8020, descriptor 0x08FC68. Input: FFFF69FC (Coolant temperature). Result: FFFF7D14 (Minimum allowed ignition timing). Code: 0x3DDC8. The role follows directly from the code.</description>
   </table>
-  <table name="Timing Limits - Maximum Timing (RPM) - Automatic (disabled, 69.65 deg)" address="c8030" category="Ignition Timing - Limits" type="2D" level="1" scaling="deg_uint8_121">
+  <table name="Timing Limits - Maximum Timing (RPM) - Automatic (disabled, 69.65 deg)" address="c8030" category="Ignition Timing - Limits" type="2D" level="1" scaling="deg_uint8_120">
     <table name="Engine Speed" address="c8028" type="Y Axis" elements="2" scaling="rpm_float_11" />
     <description>Data address 0x0C8030, descriptor 0x08FC7C. Input: FFFF6BF0 (Engine speed). Result: FFFF7CF8, FFFF7CFC. Code: 0x3DD0C, 0x3DDAA. The role follows directly from the code.</description>
   </table>
-  <table name="Timing Limits - Maximum Timing (RPM) - 1st Gear, Manual (disabled)" address="c8048" category="Ignition Timing - Limits" type="2D" level="1" scaling="deg_uint8_121">
+  <table name="Timing Limits - Maximum Timing (RPM) - 1st Gear, Manual (disabled)" address="c8048" category="Ignition Timing - Limits" type="2D" level="1" scaling="deg_uint8_120">
     <table name="Engine Speed" address="c8034" type="Y Axis" elements="5" scaling="rpm_float_11" />
     <description>Data address 0x0C8048, descriptor 0x08FC90. Code: 0x3DD0C. The role follows directly from the code.</description>
   </table>
-  <table name="Timing Limits - Maximum Timing (RPM) - 2nd Gear, Manual (disabled)" address="c8064" category="Ignition Timing - Limits" type="2D" level="1" scaling="deg_uint8_121">
+  <table name="Timing Limits - Maximum Timing (RPM) - 2nd Gear, Manual (disabled)" address="c8064" category="Ignition Timing - Limits" type="2D" level="1" scaling="deg_uint8_120">
     <table name="Engine Speed" address="c8050" type="Y Axis" elements="5" scaling="rpm_float_11" />
     <description>Data address 0x0C8064, descriptor 0x08FCA4. Code: 0x3DD0C. The role follows directly from the code.</description>
   </table>
-  <table name="Timing Limits - Maximum Timing (RPM) - 3rd Gear, Manual (disabled)" address="c8080" category="Ignition Timing - Limits" type="2D" level="1" scaling="deg_uint8_121">
+  <table name="Timing Limits - Maximum Timing (RPM) - 3rd Gear, Manual (disabled)" address="c8080" category="Ignition Timing - Limits" type="2D" level="1" scaling="deg_uint8_120">
     <table name="Engine Speed" address="c806c" type="Y Axis" elements="5" scaling="rpm_float_11" />
     <description>Data address 0x0C8080, descriptor 0x08FCB8. Code: 0x3DD0C. The role follows directly from the code.</description>
   </table>
-  <table name="Idle Timing - Retard (Atmospheric Pressure)" address="c8090" category="Ignition Timing - Idle" type="2D" level="1" scaling="deg_uint8_121">
+  <table name="Idle Timing - Retard (Atmospheric Pressure)" address="c8090" category="Ignition Timing - Idle" type="2D" level="1" scaling="deg_uint8_120">
     <table name="Atmospheric Pressure" address="c8088" type="Y Axis" elements="2" scaling="mmHg_float_15" />
     <description>Data address 0x0C8090, descriptor 0x08FCCC. Input: FFFFBECC. Result: FFFF7D8C. Code: 0x3E5B4. The role follows directly from the code.</description>
   </table>
-  <table name="Idle Timing - Timing (Coolant Temp)" address="c809c" category="Ignition Timing - Idle" type="2D" level="1" scaling="deg_uint8_121">
+  <table name="Idle Timing - Timing (Coolant Temp)" address="c809c" category="Ignition Timing - Idle" type="2D" level="1" scaling="deg_uint8_120">
     <table name="Coolant Temp" address="c8094" type="Y Axis" elements="2" scaling="degC_float_44" />
     <description>Data address 0x0C809C, descriptor 0x08FCE0. Input: FFFFBEAC. Result: FFFF7D30. Code: 0x3E5B4. The role follows directly from the code.</description>
   </table>
-  <table name="Base Timing Idle (Above Speed Threshold)" address="c809e" category="Ignition Timing - Advance" type="2D" level="1" scaling="deg_uint8_121">
+  <table name="Base Timing Idle (Above Speed Threshold)" address="c809e" category="Ignition Timing - Advance" type="2D" level="1" scaling="deg_uint8_120">
     <table name="Engine Speed" address="c7ea4" type="Y Axis" elements="9" scaling="rpm_float_11" />
     <description>Data address 0x0C809E, descriptor 0x08FCF4. Input: FFFF6BF0 (Engine speed). Result: FFFF7D34. Code: 0x3E5B4.</description>
   </table>
-  <table name="Base Timing Idle (Below Speed Threshold)" address="c80a7" category="Ignition Timing - Advance" type="2D" level="1" scaling="deg_uint8_121">
+  <table name="Base Timing Idle (Below Speed Threshold)" address="c80a7" category="Ignition Timing - Advance" type="2D" level="1" scaling="deg_uint8_120">
     <table name="Engine Speed" address="c7ea4" type="Y Axis" elements="9" scaling="rpm_float_11" />
     <description>Data address 0x0C80A7, descriptor 0x08FD08. Input: FFFF6BF0 (Engine speed). Result: FFFF7D34. Code: 0x3E5B4.</description>
   </table>
-  <table name="Base Timing Idle" address="c80b0" category="Ignition Timing - Advance" type="2D" level="1" scaling="deg_uint8_121">
+  <table name="Base Timing Idle" address="c80b0" category="Ignition Timing - Advance" type="2D" level="1" scaling="deg_uint8_120">
     <table name="Engine Speed" address="c7ea4" type="Y Axis" elements="9" scaling="rpm_float_11" />
     <description>Data address 0x0C80B0, descriptor 0x08FD1C. Input: FFFF6BF0 (Engine speed). Result: FFFF7D34. Code: 0x3E5B4.</description>
   </table>
-  <table name="Idle Timing - Retard (Load)" address="c80e0" category="Ignition Timing - Idle" type="2D" level="1" scaling="deg_uint8_121">
+  <table name="Idle Timing - Retard (Load)" address="c80e0" category="Ignition Timing - Idle" type="2D" level="1" scaling="deg_uint8_120">
     <table name="Engine Load" address="c80bc" type="Y Axis" elements="9" scaling="g_rev_float_74" />
     <description>Data address 0x0C80E0, descriptor 0x08FD30. Code: 0x3E5B4. The role follows directly from the code.</description>
   </table>
-  <table name="Idle Timing - Minimum Timing (Coolant Temp)" address="c80f8" category="Ignition Timing - Idle" type="2D" level="1" scaling="deg_uint8_121">
+  <table name="Idle Timing - Minimum Timing (Coolant Temp)" address="c80f8" category="Ignition Timing - Idle" type="2D" level="1" scaling="deg_uint8_120">
     <table name="Coolant Temp" address="c80ec" type="Y Axis" elements="3" scaling="degC_float_1" />
     <description>Data address 0x0C80F8, descriptor 0x08FD44. Input: FFFFBED4. Code: 0x3EC88. The role follows directly from the code.</description>
   </table>
-  <table name="Idle Timing - Compensation (Start Coolant Temp)" address="c8124" category="Ignition Timing - Idle" type="2D" level="1" scaling="deg_uint8_121">
+  <table name="Idle Timing - Compensation (Start Coolant Temp)" address="c8124" category="Ignition Timing - Idle" type="2D" level="1" scaling="deg_uint8_120">
     <table name="Coolant Temp at Start" address="c80fc" type="Y Axis" elements="10" scaling="degC_float_44" />
     <description>Data address 0x0C8124, descriptor 0x08FD58. Code: 0x3E5B4. The role follows directly from the code.</description>
   </table>
-  <table name="Timing Compensation A (ECT)" address="c812e" category="Ignition Timing - Compensation" type="2D" level="1" scaling="deg_uint8_122">
+  <table name="Timing Compensation A (ECT)" address="c812e" category="Ignition Timing - Compensation" type="2D" level="1" scaling="deg_uint8_121">
     <table name="Coolant Temp" address="c7f58" type="Y Axis" elements="16" scaling="degC_float_44" />
     <description>Data address 0x0C812E, descriptor 0x08FD6C. Code: 0x3F224.</description>
   </table>
-  <table name="Timing Compensation B (ECT)" address="c813e" category="Ignition Timing - Compensation" type="2D" level="1" scaling="deg_uint8_122">
+  <table name="Timing Compensation B (ECT)" address="c813e" category="Ignition Timing - Compensation" type="2D" level="1" scaling="deg_uint8_121">
     <table name="Coolant Temp" address="c7f58" type="Y Axis" elements="16" scaling="degC_float_44" />
     <description>Data address 0x0C813E, descriptor 0x08FD80. Input: FFFF69FC (Coolant temperature). Result: FFFF7DA8. Code: 0x3F224.</description>
   </table>
-  <table name="Timing Compensation C (ECT)" address="c814e" category="Ignition Timing - Compensation" type="2D" level="1" scaling="deg_uint8_122">
+  <table name="Timing Compensation C (ECT)" address="c814e" category="Ignition Timing - Compensation" type="2D" level="1" scaling="deg_uint8_121">
     <table name="Coolant Temp" address="c7f58" type="Y Axis" elements="16" scaling="degC_float_44" />
     <description>Data address 0x0C814E, descriptor 0x08FD94. Code: 0x3F224.</description>
   </table>
-  <table name="Timing Compensation D (ECT)" address="c815e" category="Ignition Timing - Compensation" type="2D" level="1" scaling="deg_uint8_122">
+  <table name="Timing Compensation D (ECT)" address="c815e" category="Ignition Timing - Compensation" type="2D" level="1" scaling="deg_uint8_121">
     <table name="Coolant Temp" address="c7f58" type="Y Axis" elements="16" scaling="degC_float_44" />
     <description>Data address 0x0C815E, descriptor 0x08FDA8. Input: FFFF69FC (Coolant temperature). Result: FFFF7DA8. Code: 0x3F224.</description>
   </table>
-  <table name="Timing Compensation (IAT)" address="c818c" category="Ignition Timing - Compensation" type="2D" level="1" scaling="deg_uint8_122">
+  <table name="Timing Compensation (IAT)" address="c818c" category="Ignition Timing - Compensation" type="2D" level="1" scaling="deg_uint8_121">
     <table name="Intake Temp" address="c8170" type="Y Axis" elements="7" scaling="degC_float_44" />
     <description>Data address 0x0C818C, descriptor 0x08FDBC. Input: FFFF6A08 (Intake air temperature). Result: FFFF7DAC. Code: 0x3F29C.</description>
   </table>
-  <table name="RPM Damping - Compensation (RPM Error) A" address="c81b8" category="Ignition Timing - RPM Damping" type="2D" level="1" scaling="deg_uint8_122">
+  <table name="RPM Damping - Compensation (RPM Error) A" address="c81b8" category="Ignition Timing - RPM Damping" type="2D" level="1" scaling="deg_uint8_121">
     <table name="Engine Speed Error" address="c8194" type="Y Axis" elements="9" scaling="rpm_float_11" />
     <description>Data address 0x0C81B8, descriptor 0x08FDD0. Code: 0x3F33A. The role follows directly from the code.</description>
   </table>
-  <table name="RPM Damping - Compensation (RPM Error) B" address="c81e8" category="Ignition Timing - RPM Damping" type="2D" level="1" scaling="deg_uint8_122">
+  <table name="RPM Damping - Compensation (RPM Error) B" address="c81e8" category="Ignition Timing - RPM Damping" type="2D" level="1" scaling="deg_uint8_121">
     <table name="Engine Speed Error" address="c81c4" type="Y Axis" elements="9" scaling="rpm_float_11" />
     <description>Data address 0x0C81E8, descriptor 0x08FDE4. Code: 0x3F33A. The role follows directly from the code.</description>
   </table>
-  <table name="RPM Damping - Compensation (RPM Error) C" address="c8218" category="Ignition Timing - RPM Damping" type="2D" level="1" scaling="deg_uint8_122">
+  <table name="RPM Damping - Compensation (RPM Error) C" address="c8218" category="Ignition Timing - RPM Damping" type="2D" level="1" scaling="deg_uint8_121">
     <table name="Engine Speed Error" address="c81f4" type="Y Axis" elements="9" scaling="rpm_float_11" />
     <description>Data address 0x0C8218, descriptor 0x08FDF8. Input: FFFF6BF8, FFFF6BF0 (Engine speed). Code: 0x3F33A. The role follows directly from the code.</description>
   </table>
-  <table name="RPM Damping - Compensation (RPM Error) D" address="c8248" category="Ignition Timing - RPM Damping" type="2D" level="1" scaling="deg_uint8_122">
+  <table name="RPM Damping - Compensation (RPM Error) D" address="c8248" category="Ignition Timing - RPM Damping" type="2D" level="1" scaling="deg_uint8_121">
     <table name="Engine Speed Error" address="c8224" type="Y Axis" elements="9" scaling="rpm_float_11" />
     <description>Data address 0x0C8248, descriptor 0x08FE0C. Code: 0x3F33A. The role follows directly from the code.</description>
   </table>
-  <table name="Fuel Resume Timing - Retard (Coolant Temp)" address="c825c" category="Ignition Timing - Fuel Resume" type="2D" level="3" scaling="deg_uint8_122">
+  <table name="Fuel Resume Timing - Retard (Coolant Temp)" address="c825c" category="Ignition Timing - Fuel Resume" type="2D" level="3" scaling="deg_uint8_121">
     <table name="Coolant Temp" address="c8254" type="Y Axis" elements="2" scaling="degC_float_44" />
     <description>Data address 0x0C825C, descriptor 0x08FE20. Input: FFFF69FC (Coolant temperature). Result: FFFF7D4E, FFFF7DDC, FFFF7DE0. Code: 0x3FAEA. The role is probable, not certain.</description>
   </table>
-  <table name="Shift Timing - Retard (Requested Torque Reduction)" address="c8278" category="Ignition Timing - Transmission Request" type="2D" level="1" scaling="deg_uint8_122">
+  <table name="Shift Timing - Retard (Requested Torque Reduction)" address="c8278" category="Ignition Timing - Transmission Request" type="2D" level="1" scaling="deg_uint8_121">
     <table name="Requested Torque Reduction" address="c8260" type="Y Axis" elements="6" scaling="ECU_units_float_9" />
     <description>Data address 0x0C8278, descriptor 0x08FE34. Input: FFFF6470. Result: FFFF7DEC. Code: 0x3FCFE. The role follows directly from the code.</description>
   </table>
-  <table name="Shift Timing - Retard Limit (Throttle) A" address="c82b4" category="Ignition Timing - Transmission Request" type="2D" level="1" scaling="deg_uint8_123">
+  <table name="Shift Timing - Retard Limit (Throttle) A" address="c82b4" category="Ignition Timing - Transmission Request" type="2D" level="1" scaling="deg_uint8_122">
     <table name="Throttle Angle Above Closed" address="c8280" type="Y Axis" elements="13" scaling="deg_float_23" />
     <description>Data address 0x0C82B4, descriptor 0x08FE48. Input: FFFF698C (Throttle angle above the closed position). Result: FFFF7DF8. Code: 0x3FD64. The role follows directly from the code.</description>
   </table>
-  <table name="Shift Timing - Retard Limit (Throttle) B" address="c82f8" category="Ignition Timing - Transmission Request" type="2D" level="1" scaling="deg_uint8_123">
+  <table name="Shift Timing - Retard Limit (Throttle) B" address="c82f8" category="Ignition Timing - Transmission Request" type="2D" level="1" scaling="deg_uint8_122">
     <table name="Throttle Angle Above Closed" address="c82c4" type="Y Axis" elements="13" scaling="deg_float_23" />
     <description>Data address 0x0C82F8, descriptor 0x08FE5C. Input: FFFF698C (Throttle angle above the closed position). Result: FFFF7DFC. Code: 0x3FD64. The role follows directly from the code.</description>
   </table>
-  <table name="Shift Timing - Recovery Rate (Throttle)" address="c833c" category="Ignition Timing - Transmission Request" type="2D" level="1" scaling="deg_uint8_123">
+  <table name="Shift Timing - Recovery Rate (Throttle)" address="c833c" category="Ignition Timing - Transmission Request" type="2D" level="1" scaling="deg_uint8_122">
     <table name="Throttle Angle Above Closed" address="c8308" type="Y Axis" elements="13" scaling="deg_float_23" />
     <description>Data address 0x0C833C, descriptor 0x08FE70. Input: FFFF698C (Throttle angle above the closed position). Result: FFFF7E00. Code: 0x3FD64. The role follows directly from the code.</description>
   </table>
-  <table name="Vacuum Timing - Low Vacuum Retard (RPM)" address="c8358" category="Ignition Timing - Vacuum" type="2D" level="1" scaling="deg_uint8_122">
+  <table name="Vacuum Timing - Low Vacuum Retard (RPM)" address="c8358" category="Ignition Timing - Vacuum" type="2D" level="1" scaling="deg_uint8_121">
     <table name="Engine Speed" address="c834c" type="Y Axis" elements="3" scaling="rpm_float_11" />
     <description>Data address 0x0C8358, descriptor 0x08FE84. Input: FFFF6BF0 (Engine speed). Result: FFFF7E10. Code: 0x3FE64. The role follows directly from the code.</description>
   </table>
@@ -1628,139 +1628,139 @@
     <table name="Manifold Vacuum" address="c835c" type="Y Axis" elements="2" scaling="mmHg_float_15" />
     <description>Data address 0x0C8364, descriptor 0x08FE98. Input: FFFF6ED4 (Atmospheric pressure), FFFF68C8 (Manifold absolute pressure). Result: FFFF7E14. Code: 0x3FE64. The role follows directly from the code.</description>
   </table>
-  <table name="Tip-in Damping - Retard (Throttle) - 1st Gear, Automatic (zeros)" address="c8370" category="Ignition Timing - Tip-in Damping" type="2D" level="1" scaling="deg_uint8_122">
+  <table name="Tip-in Damping - Retard (Throttle) - 1st Gear, Automatic (zeros)" address="c8370" category="Ignition Timing - Tip-in Damping" type="2D" level="1" scaling="deg_uint8_121">
     <table name="Throttle Opening" address="c8368" type="Y Axis" elements="2" scaling="ECU_units_float_10" />
     <description>Data address 0x0C8370, descriptor 0x08FEAC. Code: 0x40636. The role follows directly from the code.</description>
   </table>
-  <table name="Tip-in Damping - Retard (Throttle) - 1st Gear, Manual" address="c8394" category="Ignition Timing - Tip-in Damping" type="2D" level="1" scaling="deg_uint8_122">
+  <table name="Tip-in Damping - Retard (Throttle) - 1st Gear, Manual" address="c8394" category="Ignition Timing - Tip-in Damping" type="2D" level="1" scaling="deg_uint8_121">
     <table name="Throttle Opening" address="c8374" type="Y Axis" elements="8" scaling="ECU_units_float_10" />
     <description>Data address 0x0C8394, descriptor 0x08FEC0. Code: 0x40636. The role follows directly from the code.</description>
   </table>
-  <table name="Tip-in Damping - Retard (Throttle) - 2nd Gear, Automatic (zeros)" address="c83a4" category="Ignition Timing - Tip-in Damping" type="2D" level="1" scaling="deg_uint8_122">
+  <table name="Tip-in Damping - Retard (Throttle) - 2nd Gear, Automatic (zeros)" address="c83a4" category="Ignition Timing - Tip-in Damping" type="2D" level="1" scaling="deg_uint8_121">
     <table name="Throttle Opening" address="c839c" type="Y Axis" elements="2" scaling="ECU_units_float_10" />
     <description>Data address 0x0C83A4, descriptor 0x08FED4. Code: 0x40636. The role follows directly from the code.</description>
   </table>
-  <table name="Tip-in Damping - Retard (Throttle) - 2nd Gear, Manual" address="c83c8" category="Ignition Timing - Tip-in Damping" type="2D" level="1" scaling="deg_uint8_122">
+  <table name="Tip-in Damping - Retard (Throttle) - 2nd Gear, Manual" address="c83c8" category="Ignition Timing - Tip-in Damping" type="2D" level="1" scaling="deg_uint8_121">
     <table name="Throttle Opening" address="c83a8" type="Y Axis" elements="8" scaling="ECU_units_float_10" />
     <description>Data address 0x0C83C8, descriptor 0x08FEE8. Code: 0x40636. The role follows directly from the code.</description>
   </table>
-  <table name="Tip-in Damping - Retard (Throttle) - 3rd Gear, Automatic (zeros)" address="c83d8" category="Ignition Timing - Tip-in Damping" type="2D" level="1" scaling="deg_uint8_122">
+  <table name="Tip-in Damping - Retard (Throttle) - 3rd Gear, Automatic (zeros)" address="c83d8" category="Ignition Timing - Tip-in Damping" type="2D" level="1" scaling="deg_uint8_121">
     <table name="Throttle Opening" address="c83d0" type="Y Axis" elements="2" scaling="ECU_units_float_10" />
     <description>Data address 0x0C83D8, descriptor 0x08FEFC. Code: 0x40636. The role follows directly from the code.</description>
   </table>
-  <table name="Tip-in Damping - Retard (Throttle) - 3rd Gear, Manual" address="c83fc" category="Ignition Timing - Tip-in Damping" type="2D" level="1" scaling="deg_uint8_122">
+  <table name="Tip-in Damping - Retard (Throttle) - 3rd Gear, Manual" address="c83fc" category="Ignition Timing - Tip-in Damping" type="2D" level="1" scaling="deg_uint8_121">
     <table name="Throttle Opening" address="c83dc" type="Y Axis" elements="8" scaling="ECU_units_float_10" />
     <description>Data address 0x0C83FC, descriptor 0x08FF10. Code: 0x40636. The role follows directly from the code.</description>
   </table>
-  <table name="Tip-in Damping - Retard (Throttle) - 4th Gear, Automatic (zeros)" address="c840c" category="Ignition Timing - Tip-in Damping" type="2D" level="1" scaling="deg_uint8_122">
+  <table name="Tip-in Damping - Retard (Throttle) - 4th Gear, Automatic (zeros)" address="c840c" category="Ignition Timing - Tip-in Damping" type="2D" level="1" scaling="deg_uint8_121">
     <table name="Throttle Opening" address="c8404" type="Y Axis" elements="2" scaling="ECU_units_float_10" />
     <description>Data address 0x0C840C, descriptor 0x08FF24. Code: 0x40636. The role follows directly from the code.</description>
   </table>
-  <table name="Tip-in Damping - Retard (Throttle) - 4th Gear, Manual" address="c8430" category="Ignition Timing - Tip-in Damping" type="2D" level="1" scaling="deg_uint8_122">
+  <table name="Tip-in Damping - Retard (Throttle) - 4th Gear, Manual" address="c8430" category="Ignition Timing - Tip-in Damping" type="2D" level="1" scaling="deg_uint8_121">
     <table name="Throttle Opening" address="c8410" type="Y Axis" elements="8" scaling="ECU_units_float_10" />
     <description>Data address 0x0C8430, descriptor 0x08FF38. Code: 0x40636. The role follows directly from the code.</description>
   </table>
-  <table name="Tip-in Damping - Retard (Throttle) - 5th Gear, Automatic (zeros)" address="c8440" category="Ignition Timing - Tip-in Damping" type="2D" level="1" scaling="deg_uint8_122">
+  <table name="Tip-in Damping - Retard (Throttle) - 5th Gear, Automatic (zeros)" address="c8440" category="Ignition Timing - Tip-in Damping" type="2D" level="1" scaling="deg_uint8_121">
     <table name="Throttle Opening" address="c8438" type="Y Axis" elements="2" scaling="ECU_units_float_10" />
     <description>Data address 0x0C8440, descriptor 0x08FF4C. Code: 0x40636. The role follows directly from the code.</description>
   </table>
-  <table name="Tip-in Damping - Retard (Throttle) - 5th Gear, Manual" address="c8464" category="Ignition Timing - Tip-in Damping" type="2D" level="1" scaling="deg_uint8_122">
+  <table name="Tip-in Damping - Retard (Throttle) - 5th Gear, Manual" address="c8464" category="Ignition Timing - Tip-in Damping" type="2D" level="1" scaling="deg_uint8_121">
     <table name="Throttle Opening" address="c8444" type="Y Axis" elements="8" scaling="ECU_units_float_10" />
     <description>Data address 0x0C8464, descriptor 0x08FF60. Code: 0x40636. The role follows directly from the code.</description>
   </table>
-  <table name="Tip-in Damping - Retard (Throttle) - Unknown Gear, Automatic (zeros)" address="c8474" category="Ignition Timing - Tip-in Damping" type="2D" level="1" scaling="deg_uint8_122">
+  <table name="Tip-in Damping - Retard (Throttle) - Unknown Gear, Automatic (zeros)" address="c8474" category="Ignition Timing - Tip-in Damping" type="2D" level="1" scaling="deg_uint8_121">
     <table name="Throttle Opening" address="c846c" type="Y Axis" elements="2" scaling="ECU_units_float_10" />
     <description>Data address 0x0C8474, descriptor 0x08FF74. Result: FFFF7E38. Code: 0x40636. The role follows directly from the code.</description>
   </table>
-  <table name="Tip-in Damping - Retard (Throttle) - Unknown Gear, Manual" address="c8498" category="Ignition Timing - Tip-in Damping" type="2D" level="1" scaling="deg_uint8_122">
+  <table name="Tip-in Damping - Retard (Throttle) - Unknown Gear, Manual" address="c8498" category="Ignition Timing - Tip-in Damping" type="2D" level="1" scaling="deg_uint8_121">
     <table name="Throttle Opening" address="c8478" type="Y Axis" elements="8" scaling="ECU_units_float_10" />
     <description>Data address 0x0C8498, descriptor 0x08FF88. Result: FFFF7E38. Code: 0x40636. The role follows directly from the code.</description>
   </table>
-  <table name="Tip-in Damping - Multiplier (Coolant Temp) A" address="c84a0" category="Ignition Timing - Tip-in Damping" type="2D" level="1" scaling="multiplier_uint8_124">
+  <table name="Tip-in Damping - Multiplier (Coolant Temp) A" address="c84a0" category="Ignition Timing - Tip-in Damping" type="2D" level="1" scaling="multiplier_uint8_123">
     <table name="Coolant Temp" address="c7f58" type="Y Axis" elements="16" scaling="degC_float_44" />
     <description>Data address 0x0C84A0, descriptor 0x08FF9C. Input: FFFF69FC (Coolant temperature). Result: FFFF7E40. Code: 0x4096A. The role follows directly from the code.</description>
   </table>
-  <table name="Tip-in Damping - Multiplier (Coolant Temp) B" address="c84b0" category="Ignition Timing - Tip-in Damping" type="2D" level="1" scaling="multiplier_uint8_124">
+  <table name="Tip-in Damping - Multiplier (Coolant Temp) B" address="c84b0" category="Ignition Timing - Tip-in Damping" type="2D" level="1" scaling="multiplier_uint8_123">
     <table name="Coolant Temp" address="c7f58" type="Y Axis" elements="16" scaling="degC_float_44" />
     <description>Data address 0x0C84B0, descriptor 0x08FFB0. Input: FFFF69FC (Coolant temperature). Result: FFFF7E40. Code: 0x4096A. The role follows directly from the code.</description>
   </table>
-  <table name="Cylinder Balance - Compensation (Crank Speed Difference) - Cylinder 1" address="c8514" category="Ignition Timing - Cylinder Balance" type="2D" level="1" scaling="deg_uint8_122">
+  <table name="Cylinder Balance - Compensation (Crank Speed Difference) - Cylinder 1" address="c8514" category="Ignition Timing - Cylinder Balance" type="2D" level="1" scaling="deg_uint8_121">
     <table name="Crank Speed Difference" address="c84c0" type="Y Axis" elements="21" scaling="ECU_units_float_10" />
     <description>Data address 0x0C8514, descriptor 0x08FFC4. Input: FFFF6D2C. Result: FFFF7E70. Code: 0x40BA2. The role follows directly from the code.</description>
   </table>
-  <table name="Cylinder Balance - Compensation (Crank Speed Difference) - Cylinder 2" address="c8580" category="Ignition Timing - Cylinder Balance" type="2D" level="1" scaling="deg_uint8_122">
+  <table name="Cylinder Balance - Compensation (Crank Speed Difference) - Cylinder 2" address="c8580" category="Ignition Timing - Cylinder Balance" type="2D" level="1" scaling="deg_uint8_121">
     <table name="Crank Speed Difference" address="c852c" type="Y Axis" elements="21" scaling="ECU_units_float_10" />
     <description>Data address 0x0C8580, descriptor 0x08FFD8. Input: FFFF6D2C. Result: FFFF7E70. Code: 0x40BA2. The role follows directly from the code.</description>
   </table>
-  <table name="Cylinder Balance - Compensation (Crank Speed Difference) - Cylinder 3" address="c85ec" category="Ignition Timing - Cylinder Balance" type="2D" level="1" scaling="deg_uint8_122">
+  <table name="Cylinder Balance - Compensation (Crank Speed Difference) - Cylinder 3" address="c85ec" category="Ignition Timing - Cylinder Balance" type="2D" level="1" scaling="deg_uint8_121">
     <table name="Crank Speed Difference" address="c8598" type="Y Axis" elements="21" scaling="ECU_units_float_10" />
     <description>Data address 0x0C85EC, descriptor 0x08FFEC. Input: FFFF6D2C. Result: FFFF7E70. Code: 0x40BA2. The role follows directly from the code.</description>
   </table>
-  <table name="Cylinder Balance - Compensation (Crank Speed Difference) - Cylinder 4" address="c8658" category="Ignition Timing - Cylinder Balance" type="2D" level="1" scaling="deg_uint8_122">
+  <table name="Cylinder Balance - Compensation (Crank Speed Difference) - Cylinder 4" address="c8658" category="Ignition Timing - Cylinder Balance" type="2D" level="1" scaling="deg_uint8_121">
     <table name="Crank Speed Difference" address="c8604" type="Y Axis" elements="21" scaling="ECU_units_float_10" />
     <description>Data address 0x0C8658, descriptor 0x090000. Input: FFFF6D2C. Result: FFFF7E70. Code: 0x40BA2. The role follows directly from the code.</description>
   </table>
-  <table name="Cylinder Balance - Compensation (Crank Speed Difference) - Cylinder 5" address="c86c4" category="Ignition Timing - Cylinder Balance" type="2D" level="1" scaling="deg_uint8_122">
+  <table name="Cylinder Balance - Compensation (Crank Speed Difference) - Cylinder 5" address="c86c4" category="Ignition Timing - Cylinder Balance" type="2D" level="1" scaling="deg_uint8_121">
     <table name="Crank Speed Difference" address="c8670" type="Y Axis" elements="21" scaling="ECU_units_float_10" />
     <description>Data address 0x0C86C4, descriptor 0x090014. Input: FFFF6D2C. Result: FFFF7E70. Code: 0x40BA2. The role follows directly from the code.</description>
   </table>
-  <table name="Cylinder Balance - Compensation (Crank Speed Difference) - Cylinder 6" address="c8730" category="Ignition Timing - Cylinder Balance" type="2D" level="1" scaling="deg_uint8_122">
+  <table name="Cylinder Balance - Compensation (Crank Speed Difference) - Cylinder 6" address="c8730" category="Ignition Timing - Cylinder Balance" type="2D" level="1" scaling="deg_uint8_121">
     <table name="Crank Speed Difference" address="c86dc" type="Y Axis" elements="21" scaling="ECU_units_float_10" />
     <description>Data address 0x0C8730, descriptor 0x090028. Input: FFFF6D2C. Result: FFFF7E70. Code: 0x40BA2. The role follows directly from the code.</description>
   </table>
-  <table name="Cam Angle Timing - Retard While Cam Angle Lags A" address="c876c" category="Ignition Timing - Cam Angle" type="2D" level="1" scaling="deg_uint8_122">
+  <table name="Cam Angle Timing - Retard While Cam Angle Lags A" address="c876c" category="Ignition Timing - Cam Angle" type="2D" level="1" scaling="deg_uint8_121">
     <table name="Cam Angle Error" address="c8748" type="Y Axis" elements="9" scaling="deg_float_23" />
     <description>Data address 0x0C876C, descriptor 0x09003C. Input: FFFF7E94 (Cam angle error used by the timing compensation). Code: 0x40F40. The role follows directly from the code.</description>
   </table>
-  <table name="Cam Angle Timing - Retard While Cam Angle Lags B" address="c879c" category="Ignition Timing - Cam Angle" type="2D" level="1" scaling="deg_uint8_122">
-    <table name="IAM" address="c8778" type="Y Axis" elements="9" scaling="0_1_float_125" />
+  <table name="Cam Angle Timing - Retard While Cam Angle Lags B" address="c879c" category="Ignition Timing - Cam Angle" type="2D" level="1" scaling="deg_uint8_121">
+    <table name="IAM" address="c8778" type="Y Axis" elements="9" scaling="0_1_float_124" />
     <description>Data address 0x0C879C, descriptor 0x090050. Input: FFFF3018 (IAM (ignition advance multiplier): 1 = full knock advance map, 0 = withdrawn after knock). Result: FFFF7E90. Code: 0x40F40. The role follows directly from the code.</description>
   </table>
   <table name="Cam Angle Timing - Multiplier (IAM) A" address="c87bc" category="Ignition Timing - Cam Angle" type="2D" level="1" scaling="multiplier_uint8_41">
-    <table name="IAM" address="c87a8" type="Y Axis" elements="5" scaling="0_1_float_126" />
+    <table name="IAM" address="c87a8" type="Y Axis" elements="5" scaling="0_1_float_125" />
     <description>Data address 0x0C87BC, descriptor 0x090064. Input: FFFF3018 (IAM (ignition advance multiplier): 1 = full knock advance map, 0 = withdrawn after knock). Code: 0x40F40. The role follows directly from the code.</description>
   </table>
   <table name="Cam Angle Timing - Multiplier (IAM) B" address="c87d8" category="Ignition Timing - Cam Angle" type="2D" level="1" scaling="multiplier_uint8_41">
-    <table name="IAM" address="c87c4" type="Y Axis" elements="5" scaling="0_1_float_126" />
+    <table name="IAM" address="c87c4" type="Y Axis" elements="5" scaling="0_1_float_125" />
     <description>Data address 0x0C87D8, descriptor 0x090078. Input: FFFF3018 (IAM (ignition advance multiplier): 1 = full knock advance map, 0 = withdrawn after knock). Code: 0x40F40. The role follows directly from the code.</description>
   </table>
-  <table name="Cylinder Balance - Compensation (RPM) - Cylinder 1 (zeros)" address="c8818" category="Ignition Timing - Cylinder Balance" type="2D" level="3" scaling="deg_uint8_122">
+  <table name="Cylinder Balance - Compensation (RPM) - Cylinder 1 (zeros)" address="c8818" category="Ignition Timing - Cylinder Balance" type="2D" level="3" scaling="deg_uint8_121">
     <table name="Engine Speed" address="c87e0" type="Y Axis" elements="14" scaling="rpm_float_11" />
     <description>Data address 0x0C8818, descriptor 0x09008C. No code that uses this table was found, so changing it should have no effect. The role is probable, not certain.</description>
   </table>
-  <table name="Cylinder Balance - Compensation (RPM) - Cylinder 2 (zeros)" address="c8860" category="Ignition Timing - Cylinder Balance" type="2D" level="3" scaling="deg_uint8_122">
+  <table name="Cylinder Balance - Compensation (RPM) - Cylinder 2 (zeros)" address="c8860" category="Ignition Timing - Cylinder Balance" type="2D" level="3" scaling="deg_uint8_121">
     <table name="Engine Speed" address="c8828" type="Y Axis" elements="14" scaling="rpm_float_11" />
     <description>Data address 0x0C8860, descriptor 0x0900A0. No code that uses this table was found, so changing it should have no effect. The role is probable, not certain.</description>
   </table>
-  <table name="Cylinder Balance - Compensation (RPM) - Cylinder 3 (zeros)" address="c88a8" category="Ignition Timing - Cylinder Balance" type="2D" level="3" scaling="deg_uint8_122">
+  <table name="Cylinder Balance - Compensation (RPM) - Cylinder 3 (zeros)" address="c88a8" category="Ignition Timing - Cylinder Balance" type="2D" level="3" scaling="deg_uint8_121">
     <table name="Engine Speed" address="c8870" type="Y Axis" elements="14" scaling="rpm_float_11" />
     <description>Data address 0x0C88A8, descriptor 0x0900B4. No code that uses this table was found, so changing it should have no effect. The role is probable, not certain.</description>
   </table>
-  <table name="Cylinder Balance - Compensation (RPM) - Cylinder 4 (zeros)" address="c88f0" category="Ignition Timing - Cylinder Balance" type="2D" level="3" scaling="deg_uint8_122">
+  <table name="Cylinder Balance - Compensation (RPM) - Cylinder 4 (zeros)" address="c88f0" category="Ignition Timing - Cylinder Balance" type="2D" level="3" scaling="deg_uint8_121">
     <table name="Engine Speed" address="c88b8" type="Y Axis" elements="14" scaling="rpm_float_11" />
     <description>Data address 0x0C88F0, descriptor 0x0900C8. No code that uses this table was found, so changing it should have no effect. The role is probable, not certain.</description>
   </table>
-  <table name="Cylinder Balance - Compensation (RPM) - Cylinder 5 (zeros)" address="c8938" category="Ignition Timing - Cylinder Balance" type="2D" level="3" scaling="deg_uint8_122">
+  <table name="Cylinder Balance - Compensation (RPM) - Cylinder 5 (zeros)" address="c8938" category="Ignition Timing - Cylinder Balance" type="2D" level="3" scaling="deg_uint8_121">
     <table name="Engine Speed" address="c8900" type="Y Axis" elements="14" scaling="rpm_float_11" />
     <description>Data address 0x0C8938, descriptor 0x0900DC. No code that uses this table was found, so changing it should have no effect. The role is probable, not certain.</description>
   </table>
-  <table name="Cylinder Balance - Compensation (RPM) - Cylinder 6 (zeros)" address="c8980" category="Ignition Timing - Cylinder Balance" type="2D" level="3" scaling="deg_uint8_122">
+  <table name="Cylinder Balance - Compensation (RPM) - Cylinder 6 (zeros)" address="c8980" category="Ignition Timing - Cylinder Balance" type="2D" level="3" scaling="deg_uint8_121">
     <table name="Engine Speed" address="c8948" type="Y Axis" elements="14" scaling="rpm_float_11" />
     <description>Data address 0x0C8980, descriptor 0x0900F0. No code that uses this table was found, so changing it should have no effect. The role is probable, not certain.</description>
   </table>
-  <table name="Rough Correction Learning Delay (Increasing)" address="c89b8" category="Ignition Timing - Knock Control" type="2D" level="1" scaling="counter_uint8_127">
+  <table name="Rough Correction Learning Delay (Increasing)" address="c89b8" category="Ignition Timing - Knock Control" type="2D" level="1" scaling="counter_uint8_126">
     <table name="Engine Speed" address="c8990" type="Y Axis" elements="10" scaling="rpm_float_11" />
     <description>Data address 0x0C89B8, descriptor 0x090104. Input: FFFF6BF0 (Engine speed). Result: FFFF7ECF. Code: 0x41E78.</description>
   </table>
-  <table name="Catalyst Heating Timing - Retard (RPM) A (zeros)" address="c89e4" category="Ignition Timing - Catalyst Heating" type="2D" level="1" scaling="deg_uint8_123">
+  <table name="Catalyst Heating Timing - Retard (RPM) A (zeros)" address="c89e4" category="Ignition Timing - Catalyst Heating" type="2D" level="1" scaling="deg_uint8_122">
     <table name="Engine Speed" address="c89c4" type="Y Axis" elements="8" scaling="rpm_float_11" />
     <description>Data address 0x0C89E4, descriptor 0x090110. Code: 0x3F560. The role follows directly from the code.</description>
   </table>
-  <table name="Catalyst Heating Timing - Retard (RPM) B (zeros)" address="c8a0c" category="Ignition Timing - Catalyst Heating" type="2D" level="1" scaling="deg_uint8_123">
+  <table name="Catalyst Heating Timing - Retard (RPM) B (zeros)" address="c8a0c" category="Ignition Timing - Catalyst Heating" type="2D" level="1" scaling="deg_uint8_122">
     <table name="Engine Speed" address="c89ec" type="Y Axis" elements="8" scaling="rpm_float_11" />
     <description>Data address 0x0C8A0C, descriptor 0x090124. Input: FFFF6BF0 (Engine speed). Result: FFFF7DBC. Code: 0x3F560. The role follows directly from the code.</description>
   </table>
-  <table name="Catalyst Heating Timing - Multiplier Percent (Start Coolant Temp)" address="c8a48" category="Ignition Timing - Catalyst Heating" type="2D" level="1" scaling="value_uint8_128">
+  <table name="Catalyst Heating Timing - Multiplier Percent (Start Coolant Temp)" address="c8a48" category="Ignition Timing - Catalyst Heating" type="2D" level="1" scaling="value_uint8_127">
     <table name="Coolant Temp at Start" address="c8a14" type="Y Axis" elements="13" scaling="degC_float_1" />
     <description>Data address 0x0C8A48, descriptor 0x090138. Input: FFFFBEBC. Result: FFFF7DC0. Code: 0x3F560. The role follows directly from the code.</description>
   </table>
@@ -1776,137 +1776,137 @@
     <table name="Coolant Temp at Start" address="c8a9c" type="Y Axis" elements="13" scaling="degC_float_1" />
     <description>Data address 0x0C8AD0, descriptor 0x09016C. Input: FFFFBEBC. Result: FFFF7DCC. Code: 0x3F560. The role follows directly from the code.</description>
   </table>
-  <table name="Shift Timing - Multiplier (Coolant Temp)" address="c8aec" category="Ignition Timing - Transmission Request" type="2D" level="1" scaling="multiplier_float_111">
+  <table name="Shift Timing - Multiplier (Coolant Temp)" address="c8aec" category="Ignition Timing - Transmission Request" type="2D" level="1" scaling="multiplier_float_110">
     <table name="Coolant Temp" address="c7f58" type="Y Axis" elements="16" scaling="degC_float_44" />
     <description>Data address 0x0C8AEC, descriptor 0x090178. Input: FFFF69FC (Coolant temperature). Code: 0x3FCFE. The role follows directly from the code.</description>
   </table>
   <table name="Tip-in Damping - Share Percent (Step) - 1st Gear, Automatic" address="c8b3c" category="Ignition Timing - Tip-in Damping" type="2D" level="1" scaling="value_float_86">
-    <table name="Step" address="c8b2c" type="Y Axis" elements="4" scaling="count_float_129" />
+    <table name="Step" address="c8b2c" type="Y Axis" elements="4" scaling="count_float_128" />
     <description>Data address 0x0C8B3C, descriptor 0x090184. The code reads it directly by address, not through its descriptor. The role follows directly from the code. The storage type is inferred from the stored values.</description>
   </table>
   <table name="Tip-in Damping - Share Percent (Step) - 1st Gear, Manual Below 3000 RPM" address="c8b5c" category="Ignition Timing - Tip-in Damping" type="2D" level="1" scaling="value_float_86">
-    <table name="Step" address="c8b4c" type="Y Axis" elements="4" scaling="count_float_129" />
+    <table name="Step" address="c8b4c" type="Y Axis" elements="4" scaling="count_float_128" />
     <description>Data address 0x0C8B5C, descriptor 0x090190. The code reads it directly by address, not through its descriptor. The role follows directly from the code. The storage type is inferred from the stored values.</description>
   </table>
   <table name="Tip-in Damping - Share Percent (Step) - 1st Gear, Manual From 3000 RPM" address="c8b7c" category="Ignition Timing - Tip-in Damping" type="2D" level="1" scaling="value_float_86">
-    <table name="Step" address="c8b6c" type="Y Axis" elements="4" scaling="count_float_129" />
+    <table name="Step" address="c8b6c" type="Y Axis" elements="4" scaling="count_float_128" />
     <description>Data address 0x0C8B7C, descriptor 0x09019C. The code reads it directly by address, not through its descriptor. The role follows directly from the code. The storage type is inferred from the stored values.</description>
   </table>
   <table name="Tip-in Damping - Share Percent (Step) - 2nd Gear, Automatic" address="c8b9c" category="Ignition Timing - Tip-in Damping" type="2D" level="1" scaling="value_float_86">
-    <table name="Step" address="c8b8c" type="Y Axis" elements="4" scaling="count_float_129" />
+    <table name="Step" address="c8b8c" type="Y Axis" elements="4" scaling="count_float_128" />
     <description>Data address 0x0C8B9C, descriptor 0x0901A8. The code reads it directly by address, not through its descriptor. The role follows directly from the code. The storage type is inferred from the stored values.</description>
   </table>
   <table name="Tip-in Damping - Share Percent (Step) - 2nd Gear, Manual Below 3000 RPM" address="c8bbc" category="Ignition Timing - Tip-in Damping" type="2D" level="1" scaling="value_float_86">
-    <table name="Step" address="c8bac" type="Y Axis" elements="4" scaling="count_float_129" />
+    <table name="Step" address="c8bac" type="Y Axis" elements="4" scaling="count_float_128" />
     <description>Data address 0x0C8BBC, descriptor 0x0901B4. The code reads it directly by address, not through its descriptor. The role follows directly from the code. The storage type is inferred from the stored values.</description>
   </table>
   <table name="Tip-in Damping - Share Percent (Step) - 2nd Gear, Manual From 3000 RPM" address="c8bdc" category="Ignition Timing - Tip-in Damping" type="2D" level="1" scaling="value_float_86">
-    <table name="Step" address="c8bcc" type="Y Axis" elements="4" scaling="count_float_129" />
+    <table name="Step" address="c8bcc" type="Y Axis" elements="4" scaling="count_float_128" />
     <description>Data address 0x0C8BDC, descriptor 0x0901C0. The code reads it directly by address, not through its descriptor. The role follows directly from the code. The storage type is inferred from the stored values.</description>
   </table>
   <table name="Tip-in Damping - Share Percent (Step) - 3rd Gear, Automatic" address="c8bfc" category="Ignition Timing - Tip-in Damping" type="2D" level="1" scaling="value_float_86">
-    <table name="Step" address="c8bec" type="Y Axis" elements="4" scaling="count_float_129" />
+    <table name="Step" address="c8bec" type="Y Axis" elements="4" scaling="count_float_128" />
     <description>Data address 0x0C8BFC, descriptor 0x0901CC. The code reads it directly by address, not through its descriptor. The role follows directly from the code. The storage type is inferred from the stored values.</description>
   </table>
   <table name="Tip-in Damping - Share Percent (Step) - 3rd Gear, Manual Below 3000 RPM" address="c8c1c" category="Ignition Timing - Tip-in Damping" type="2D" level="1" scaling="value_float_86">
-    <table name="Step" address="c8c0c" type="Y Axis" elements="4" scaling="count_float_129" />
+    <table name="Step" address="c8c0c" type="Y Axis" elements="4" scaling="count_float_128" />
     <description>Data address 0x0C8C1C, descriptor 0x0901D8. The code reads it directly by address, not through its descriptor. The role follows directly from the code. The storage type is inferred from the stored values.</description>
   </table>
   <table name="Tip-in Damping - Share Percent (Step) - 3rd Gear, Manual From 3000 RPM" address="c8c3c" category="Ignition Timing - Tip-in Damping" type="2D" level="1" scaling="value_float_86">
-    <table name="Step" address="c8c2c" type="Y Axis" elements="4" scaling="count_float_129" />
+    <table name="Step" address="c8c2c" type="Y Axis" elements="4" scaling="count_float_128" />
     <description>Data address 0x0C8C3C, descriptor 0x0901E4. The code reads it directly by address, not through its descriptor. The role follows directly from the code. The storage type is inferred from the stored values.</description>
   </table>
   <table name="Tip-in Damping - Share Percent (Step) - 4th Gear, Automatic" address="c8c5c" category="Ignition Timing - Tip-in Damping" type="2D" level="1" scaling="value_float_86">
-    <table name="Step" address="c8c4c" type="Y Axis" elements="4" scaling="count_float_129" />
+    <table name="Step" address="c8c4c" type="Y Axis" elements="4" scaling="count_float_128" />
     <description>Data address 0x0C8C5C, descriptor 0x0901F0. The code reads it directly by address, not through its descriptor. The role follows directly from the code. The storage type is inferred from the stored values.</description>
   </table>
   <table name="Tip-in Damping - Share Percent (Step) - 4th Gear, Manual Below 3000 RPM" address="c8c7c" category="Ignition Timing - Tip-in Damping" type="2D" level="1" scaling="value_float_86">
-    <table name="Step" address="c8c6c" type="Y Axis" elements="4" scaling="count_float_129" />
+    <table name="Step" address="c8c6c" type="Y Axis" elements="4" scaling="count_float_128" />
     <description>Data address 0x0C8C7C, descriptor 0x0901FC. The code reads it directly by address, not through its descriptor. The role follows directly from the code. The storage type is inferred from the stored values.</description>
   </table>
   <table name="Tip-in Damping - Share Percent (Step) - 4th Gear, Manual From 3000 RPM" address="c8c9c" category="Ignition Timing - Tip-in Damping" type="2D" level="1" scaling="value_float_86">
-    <table name="Step" address="c8c8c" type="Y Axis" elements="4" scaling="count_float_129" />
+    <table name="Step" address="c8c8c" type="Y Axis" elements="4" scaling="count_float_128" />
     <description>Data address 0x0C8C9C, descriptor 0x090208. The code reads it directly by address, not through its descriptor. The role follows directly from the code. The storage type is inferred from the stored values.</description>
   </table>
   <table name="Tip-in Damping - Share Percent (Step) - 5th Gear, Automatic" address="c8cbc" category="Ignition Timing - Tip-in Damping" type="2D" level="1" scaling="value_float_86">
-    <table name="Step" address="c8cac" type="Y Axis" elements="4" scaling="count_float_129" />
+    <table name="Step" address="c8cac" type="Y Axis" elements="4" scaling="count_float_128" />
     <description>Data address 0x0C8CBC, descriptor 0x090214. The code reads it directly by address, not through its descriptor. The role follows directly from the code. The storage type is inferred from the stored values.</description>
   </table>
   <table name="Tip-in Damping - Share Percent (Step) - 5th Gear, Manual Below 3000 RPM" address="c8cdc" category="Ignition Timing - Tip-in Damping" type="2D" level="1" scaling="value_float_86">
-    <table name="Step" address="c8ccc" type="Y Axis" elements="4" scaling="count_float_129" />
+    <table name="Step" address="c8ccc" type="Y Axis" elements="4" scaling="count_float_128" />
     <description>Data address 0x0C8CDC, descriptor 0x090220. The code reads it directly by address, not through its descriptor. The role follows directly from the code. The storage type is inferred from the stored values.</description>
   </table>
   <table name="Tip-in Damping - Share Percent (Step) - 5th Gear, Manual From 3000 RPM" address="c8cfc" category="Ignition Timing - Tip-in Damping" type="2D" level="1" scaling="value_float_86">
-    <table name="Step" address="c8cec" type="Y Axis" elements="4" scaling="count_float_129" />
+    <table name="Step" address="c8cec" type="Y Axis" elements="4" scaling="count_float_128" />
     <description>Data address 0x0C8CFC, descriptor 0x09022C. The code reads it directly by address, not through its descriptor. The role follows directly from the code. The storage type is inferred from the stored values.</description>
   </table>
   <table name="Tip-in Damping - Share Percent (Step) - Unknown Gear, Automatic" address="c8d1c" category="Ignition Timing - Tip-in Damping" type="2D" level="1" scaling="value_float_86">
-    <table name="Step" address="c8d0c" type="Y Axis" elements="4" scaling="count_float_129" />
+    <table name="Step" address="c8d0c" type="Y Axis" elements="4" scaling="count_float_128" />
     <description>Data address 0x0C8D1C, descriptor 0x090238. The code reads it directly by address, not through its descriptor. The role follows directly from the code. The storage type is inferred from the stored values.</description>
   </table>
   <table name="Tip-in Damping - Share Percent (Step) - Unknown Gear, Manual Below 3000 RPM" address="c8d3c" category="Ignition Timing - Tip-in Damping" type="2D" level="1" scaling="value_float_86">
-    <table name="Step" address="c8d2c" type="Y Axis" elements="4" scaling="count_float_129" />
+    <table name="Step" address="c8d2c" type="Y Axis" elements="4" scaling="count_float_128" />
     <description>Data address 0x0C8D3C, descriptor 0x090244. The code reads it directly by address, not through its descriptor. The role follows directly from the code. The storage type is inferred from the stored values.</description>
   </table>
   <table name="Tip-in Damping - Share Percent (Step) - Unknown Gear, Manual From 3000 RPM" address="c8d5c" category="Ignition Timing - Tip-in Damping" type="2D" level="1" scaling="value_float_86">
-    <table name="Step" address="c8d4c" type="Y Axis" elements="4" scaling="count_float_129" />
+    <table name="Step" address="c8d4c" type="Y Axis" elements="4" scaling="count_float_128" />
     <description>Data address 0x0C8D5C, descriptor 0x090250. The code reads it directly by address, not through its descriptor. The role follows directly from the code. The storage type is inferred from the stored values.</description>
   </table>
-  <table name="Fine Correction Retard Value" address="c8da0" category="Ignition Timing - Knock Control" type="2D" level="1" scaling="deg_float_130">
+  <table name="Fine Correction Retard Value" address="c8da0" category="Ignition Timing - Knock Control" type="2D" level="1" scaling="deg_float_129">
     <table name="Engine Speed" address="c8d6c" type="Y Axis" elements="13" scaling="rpm_float_11" />
     <description>Data address 0x0C8DA0, descriptor 0x09025C. Result: FFFF7EE8. Code: 0x42774.</description>
   </table>
-  <table name="Base Timing A" address="c8e0c" category="Ignition Timing - Advance" type="3D" level="1" scaling="deg_uint8_121">
+  <table name="Base Timing A" address="c8e0c" category="Ignition Timing - Advance" type="3D" level="1" scaling="deg_uint8_120">
     <table name="Engine Load" address="c7ec8" type="X Axis" elements="15" scaling="g_rev_float_12" />
     <table name="Engine Speed" address="c8dd4" type="Y Axis" elements="14" scaling="rpm_float_11" />
     <description>Data address 0x0C8E0C, descriptor 0x090268. Input: FFFF6A8C (Engine load), FFFF7D74 (Engine speed used for the timing maps). Result: FFFF7D44 (Base Timing A after lookup (B-H follow every 4 bytes, up to FFFF7D60)). Code: 0x3EBC0.</description>
   </table>
-  <table name="Base Timing B" address="c8f18" category="Ignition Timing - Advance" type="3D" level="1" scaling="deg_uint8_121">
+  <table name="Base Timing B" address="c8f18" category="Ignition Timing - Advance" type="3D" level="1" scaling="deg_uint8_120">
     <table name="Engine Load" address="c7ec8" type="X Axis" elements="15" scaling="g_rev_float_12" />
     <table name="Engine Speed" address="c8ee0" type="Y Axis" elements="14" scaling="rpm_float_11" />
     <description>Data address 0x0C8F18, descriptor 0x090284. Input: FFFF6A8C (Engine load), FFFF7D74 (Engine speed used for the timing maps). Result: FFFF7D48. Code: 0x3EBC0.</description>
   </table>
-  <table name="Base Timing C" address="c903c" category="Ignition Timing - Advance" type="3D" level="1" scaling="deg_uint8_121">
+  <table name="Base Timing C" address="c903c" category="Ignition Timing - Advance" type="3D" level="1" scaling="deg_uint8_120">
     <table name="Engine Load" address="c7ec8" type="X Axis" elements="15" scaling="g_rev_float_12" />
     <table name="Engine Speed" address="c8fec" type="Y Axis" elements="20" scaling="rpm_float_11" />
     <description>Data address 0x0C903C, descriptor 0x0902A0. Input: FFFF6A8C (Engine load), FFFF7D74 (Engine speed used for the timing maps). Result: FFFF7D4C. Code: 0x3EBC0.</description>
   </table>
-  <table name="Base Timing D" address="c91b8" category="Ignition Timing - Advance" type="3D" level="1" scaling="deg_uint8_121">
+  <table name="Base Timing D" address="c91b8" category="Ignition Timing - Advance" type="3D" level="1" scaling="deg_uint8_120">
     <table name="Engine Load" address="c7ec8" type="X Axis" elements="15" scaling="g_rev_float_12" />
     <table name="Engine Speed" address="c9168" type="Y Axis" elements="20" scaling="rpm_float_11" />
     <description>Data address 0x0C91B8, descriptor 0x0902BC. Input: FFFF6A8C (Engine load), FFFF7D74 (Engine speed used for the timing maps). Result: FFFF7D50. Code: 0x3EBC0.</description>
   </table>
-  <table name="Base Timing E" address="c931c" category="Ignition Timing - Advance" type="3D" level="1" scaling="deg_uint8_121">
+  <table name="Base Timing E" address="c931c" category="Ignition Timing - Advance" type="3D" level="1" scaling="deg_uint8_120">
     <table name="Engine Load" address="c7ec8" type="X Axis" elements="15" scaling="g_rev_float_12" />
     <table name="Engine Speed" address="c92e4" type="Y Axis" elements="14" scaling="rpm_float_11" />
     <description>Data address 0x0C931C, descriptor 0x0902D8. Input: FFFF6A8C (Engine load), FFFF7D74 (Engine speed used for the timing maps). Result: FFFF7D54. Code: 0x3EBC0.</description>
   </table>
-  <table name="Base Timing F" address="c9428" category="Ignition Timing - Advance" type="3D" level="1" scaling="deg_uint8_121">
+  <table name="Base Timing F" address="c9428" category="Ignition Timing - Advance" type="3D" level="1" scaling="deg_uint8_120">
     <table name="Engine Load" address="c7ec8" type="X Axis" elements="15" scaling="g_rev_float_12" />
     <table name="Engine Speed" address="c93f0" type="Y Axis" elements="14" scaling="rpm_float_11" />
     <description>Data address 0x0C9428, descriptor 0x0902F4. Input: FFFF6A8C (Engine load), FFFF7D74 (Engine speed used for the timing maps). Result: FFFF7D58. Code: 0x3EBC0.</description>
   </table>
-  <table name="Base Timing G" address="c954c" category="Ignition Timing - Advance" type="3D" level="1" scaling="deg_uint8_121">
+  <table name="Base Timing G" address="c954c" category="Ignition Timing - Advance" type="3D" level="1" scaling="deg_uint8_120">
     <table name="Engine Load" address="c7ec8" type="X Axis" elements="15" scaling="g_rev_float_12" />
     <table name="Engine Speed" address="c94fc" type="Y Axis" elements="20" scaling="rpm_float_11" />
     <description>Data address 0x0C954C, descriptor 0x090310. Input: FFFF6A8C (Engine load), FFFF7D74 (Engine speed used for the timing maps). Result: FFFF7D5C. Code: 0x3EBC0.</description>
   </table>
-  <table name="Base Timing H" address="c96c8" category="Ignition Timing - Advance" type="3D" level="1" scaling="deg_uint8_121">
+  <table name="Base Timing H" address="c96c8" category="Ignition Timing - Advance" type="3D" level="1" scaling="deg_uint8_120">
     <table name="Engine Load" address="c7ec8" type="X Axis" elements="15" scaling="g_rev_float_12" />
     <table name="Engine Speed" address="c9678" type="Y Axis" elements="20" scaling="rpm_float_11" />
     <description>Data address 0x0C96C8, descriptor 0x09032C. Input: FFFF6A8C (Engine load), FFFF7D74 (Engine speed used for the timing maps). Result: FFFF7D60. Code: 0x3EBC0.</description>
   </table>
-  <table name="Knock Correction Advance Max A" address="c9868" category="Ignition Timing - Advance" type="3D" level="1" scaling="deg_uint8_123">
+  <table name="Knock Correction Advance Max A" address="c9868" category="Ignition Timing - Advance" type="3D" level="1" scaling="deg_uint8_122">
     <table name="Engine Load" address="c97f4" type="X Axis" elements="15" scaling="g_rev_float_12" />
     <table name="Engine Speed" address="c9830" type="Y Axis" elements="14" scaling="rpm_float_11" />
     <description>Data address 0x0C9868, descriptor 0x090348. Input: FFFF6A8C (Engine load), FFFF6BF0 (Engine speed). Result: FFFF7EC4 (Maximum advance read from the Knock Correction Advance Max map). Code: 0x41C74.</description>
   </table>
-  <table name="Knock Correction Advance Max B" address="c99c8" category="Ignition Timing - Advance" type="3D" level="1" scaling="deg_uint8_123">
+  <table name="Knock Correction Advance Max B" address="c99c8" category="Ignition Timing - Advance" type="3D" level="1" scaling="deg_uint8_122">
     <table name="Engine Load" address="c993c" type="X Axis" elements="15" scaling="g_rev_float_12" />
     <table name="Engine Speed" address="c9978" type="Y Axis" elements="20" scaling="rpm_float_11" />
     <description>Data address 0x0C99C8, descriptor 0x090364. Result: FFFF7EC4 (Maximum advance read from the Knock Correction Advance Max map). Code: 0x41C74.</description>
   </table>
-  <table name="Warm-up Timing - Retard (Coolant Temp, Load)" address="c9b20" category="Ignition Timing - Warm-up" type="3D" level="1" scaling="deg_uint8_123">
+  <table name="Warm-up Timing - Retard (Coolant Temp, Load)" address="c9b20" category="Ignition Timing - Warm-up" type="3D" level="1" scaling="deg_uint8_122">
     <table name="Coolant Temp" address="c9af4" type="X Axis" elements="7" scaling="degC_float_1" />
     <table name="Engine Load" address="c9b10" type="Y Axis" elements="4" scaling="g_rev_float_74" />
     <description>Data address 0x0C9B20, descriptor 0x090380. Input: FFFF69FC (Coolant temperature), FFFF6A8C (Engine load). Result: FFFF7DD4. Code: 0x3F960. The role follows directly from the code.</description>
@@ -1921,26 +1921,26 @@
     <table name="Engine Speed" address="c9b80" type="Y Axis" elements="6" scaling="rpm_float_11" />
     <description>Data address 0x0C9B98, descriptor 0x0903B0. Code: 0x3E5B4. The role follows directly from the code.</description>
   </table>
-  <table name="Fuel Pump - Fuel Flow Threshold - Switch to 100 Percent" address="c9cb8" category="Fuel Pump" type="3D" level="1" scaling="value_uint16_131">
+  <table name="Fuel Pump - Fuel Flow Threshold - Switch to 100 Percent" address="c9cb8" category="Fuel Pump" type="3D" level="1" scaling="value_uint16_130">
     <table name="Battery Voltage" address="c9ca8" type="X Axis" elements="2" scaling="V_float_6" />
     <table name="Manifold Pressure Relative" address="c9cb0" type="Y Axis" elements="2" scaling="mmHg_float_15" />
     <description>Data address 0x0C9CB8, descriptor 0x0903C4. Input: FFFF5CB4 (Battery voltage), FFFF68CC (Manifold pressure relative to atmosphere). Result: FFFF7F94 (Fuel flow used by the fuel pump control). Code: 0x43B40, 0x441D6. The role follows directly from the code.</description>
   </table>
-  <table name="Fuel Pump - Fuel Flow Threshold - Switch from 33 to 67 Percent" address="c9cd0" category="Fuel Pump" type="3D" level="1" scaling="value_uint16_131">
+  <table name="Fuel Pump - Fuel Flow Threshold - Switch from 33 to 67 Percent" address="c9cd0" category="Fuel Pump" type="3D" level="1" scaling="value_uint16_130">
     <table name="Battery Voltage" address="c9cc0" type="X Axis" elements="2" scaling="V_float_6" />
     <table name="Manifold Pressure Relative" address="c9cc8" type="Y Axis" elements="2" scaling="mmHg_float_15" />
     <description>Data address 0x0C9CD0, descriptor 0x0903E0. Input: FFFFBEE0, FFFF68CC (Manifold pressure relative to atmosphere). Code: 0x441D6. The role follows directly from the code.</description>
   </table>
-  <table name="Pedal Smoothing - Torque Rate (Vehicle Speed) A" address="ca3f0" category="Drive-by-Wire - Pedal Smoothing" type="2D" level="3" scaling="ECU_torque_units_uint8_132">
+  <table name="Pedal Smoothing - Torque Rate (Vehicle Speed) A" address="ca3f0" category="Drive-by-Wire - Pedal Smoothing" type="2D" level="3" scaling="ECU_torque_units_uint8_131">
     <table name="Vehicle Speed" address="ca3d8" type="Y Axis" elements="6" scaling="km_h_float_17" />
     <description>Data address 0x0CA3F0, descriptor 0x0903FC. Input: FFFF6BDC (Vehicle speed). Result: FFFF82D8. Code: 0x47C24. The role is probable, not certain.</description>
   </table>
-  <table name="Pedal Smoothing - Torque Rate (Vehicle Speed) B" address="ca410" category="Drive-by-Wire - Pedal Smoothing" type="2D" level="3" scaling="ECU_torque_units_uint8_132">
+  <table name="Pedal Smoothing - Torque Rate (Vehicle Speed) B" address="ca410" category="Drive-by-Wire - Pedal Smoothing" type="2D" level="3" scaling="ECU_torque_units_uint8_131">
     <table name="Vehicle Speed" address="ca3f8" type="Y Axis" elements="6" scaling="km_h_float_17" />
     <description>Data address 0x0CA410, descriptor 0x090410. Input: FFFF6BDC (Vehicle speed). Result: FFFF82DC. Code: 0x47C24. The role is probable, not certain.</description>
   </table>
   <table name="Idle Airflow - Multiplier (Accelerator Pedal)" address="ca420" category="Idle - Airflow" type="2D" level="3" scaling="multiplier_uint8_41">
-    <table name="Accelerator Pedal" address="ca418" type="Y Axis" elements="2" scaling="value_float_112" />
+    <table name="Accelerator Pedal" address="ca418" type="Y Axis" elements="2" scaling="value_float_111" />
     <description>Data address 0x0CA420, descriptor 0x090424. Input: FFFF6B04 (Accelerator pedal). Result: FFFF8390. Code: 0x481B0. The role is probable, not certain.</description>
   </table>
   <table name="Idle Airflow - Minimum Airflow Multiplier (Coolant Temp)" address="ca422" category="Idle - Airflow" type="2D" level="1" scaling="multiplier_uint8_41">
@@ -1955,7 +1955,7 @@
     <table name="Time Since Entry" address="ca498" type="Y Axis" elements="20" scaling="ECU_units_float_9" />
     <description>Data address 0x0CA4E8, descriptor 0x090460. Result: FFFF8470, FFFF8D07. Code: 0x4A2FE. The role is probable, not certain.</description>
   </table>
-  <table name="Idle Airflow - Transmission Drag Compensation (Intake Temp)" address="ca4fc" category="Idle - Airflow" type="2D" level="1" scaling="g_s_uint8_133">
+  <table name="Idle Airflow - Transmission Drag Compensation (Intake Temp)" address="ca4fc" category="Idle - Airflow" type="2D" level="1" scaling="g_s_uint8_132">
     <table name="Intake Temp" address="ca358" type="Y Axis" elements="16" scaling="degC_float_44" />
     <description>Data address 0x0CA4FC, descriptor 0x090474. Input: FFFF6A08 (Intake air temperature). Result: FFFF8728. Code: 0x4E570. The role follows directly from the code.</description>
   </table>
@@ -1975,39 +1975,39 @@
     <table name="Engine Speed" address="ca62c" type="Y Axis" elements="16" scaling="rpm_float_11" />
     <description>Data address 0x0CA66C, descriptor 0x0904C4. Input: FFFF6C24. Result: FFFF8314. Code: 0xBE100. The role follows directly from the code.</description>
   </table>
-  <table name="Idle Airflow - Minimum Airflow (Coolant Temp)" address="ca694" category="Idle - Airflow" type="2D" level="1" scaling="g_s_uint16_134">
+  <table name="Idle Airflow - Minimum Airflow (Coolant Temp)" address="ca694" category="Idle - Airflow" type="2D" level="1" scaling="g_s_uint16_133">
     <table name="Coolant Temp" address="ca68c" type="Y Axis" elements="2" scaling="degC_float_44" />
     <description>Data address 0x0CA694, descriptor 0x0904D8. Input: FFFF69FC (Coolant temperature). Result: FFFF8074. Code: 0x48124. The role follows directly from the code.</description>
   </table>
-  <table name="Idle Airflow - Maximum Airflow (Coolant Temp)" address="ca6a0" category="Idle - Airflow" type="2D" level="1" scaling="g_s_uint16_134">
+  <table name="Idle Airflow - Maximum Airflow (Coolant Temp)" address="ca6a0" category="Idle - Airflow" type="2D" level="1" scaling="g_s_uint16_133">
     <table name="Coolant Temp" address="ca698" type="Y Axis" elements="2" scaling="degC_float_1" />
     <description>Data address 0x0CA6A0, descriptor 0x0904EC. Input: FFFF69FC (Coolant temperature). Result: FFFF8078. Code: 0x48124. The role follows directly from the code.</description>
   </table>
-  <table name="Idle Airflow - Limit 83A4 (Accelerator Pedal)" address="ca6ac" category="Idle - Airflow" type="2D" level="3" scaling="g_s_uint16_134">
-    <table name="Accelerator Pedal" address="ca6a4" type="Y Axis" elements="2" scaling="value_float_112" />
+  <table name="Idle Airflow - Limit 83A4 (Accelerator Pedal)" address="ca6ac" category="Idle - Airflow" type="2D" level="3" scaling="g_s_uint16_133">
+    <table name="Accelerator Pedal" address="ca6a4" type="Y Axis" elements="2" scaling="value_float_111" />
     <description>Data address 0x0CA6AC, descriptor 0x090500. Input: FFFF6B04 (Accelerator pedal). Result: FFFF83A4. Code: 0x482AC. The role is probable, not certain.</description>
   </table>
-  <table name="Idle Airflow - Base Airflow (Coolant Temp) - States 1-3" address="ca6b0" category="Idle - Airflow" type="2D" level="1" scaling="g_s_uint16_134">
+  <table name="Idle Airflow - Base Airflow (Coolant Temp) - States 1-3" address="ca6b0" category="Idle - Airflow" type="2D" level="1" scaling="g_s_uint16_133">
     <table name="Coolant Temp" address="ca358" type="Y Axis" elements="16" scaling="degC_float_44" />
     <description>Data address 0x0CA6B0, descriptor 0x090514. Input: FFFF69FC (Coolant temperature). Result: FFFF83B4. Code: 0x48562. The role follows directly from the code.</description>
   </table>
-  <table name="Idle Airflow - Base Airflow (Coolant Temp) - State 4" address="ca6d0" category="Idle - Airflow" type="2D" level="1" scaling="g_s_uint16_134">
+  <table name="Idle Airflow - Base Airflow (Coolant Temp) - State 4" address="ca6d0" category="Idle - Airflow" type="2D" level="1" scaling="g_s_uint16_133">
     <table name="Coolant Temp" address="ca358" type="Y Axis" elements="16" scaling="degC_float_44" />
     <description>Data address 0x0CA6D0, descriptor 0x090528. Code: 0x48562. The role follows directly from the code.</description>
   </table>
-  <table name="Idle Airflow - Base Airflow (Coolant Temp) - State 5" address="ca6f0" category="Idle - Airflow" type="2D" level="1" scaling="g_s_uint16_134">
+  <table name="Idle Airflow - Base Airflow (Coolant Temp) - State 5" address="ca6f0" category="Idle - Airflow" type="2D" level="1" scaling="g_s_uint16_133">
     <table name="Coolant Temp" address="ca358" type="Y Axis" elements="16" scaling="degC_float_44" />
     <description>Data address 0x0CA6F0, descriptor 0x09053C. Code: 0x48562. The role follows directly from the code.</description>
   </table>
-  <table name="Idle Airflow - Base Airflow (Coolant Temp) - State 6" address="ca710" category="Idle - Airflow" type="2D" level="1" scaling="g_s_uint16_134">
+  <table name="Idle Airflow - Base Airflow (Coolant Temp) - State 6" address="ca710" category="Idle - Airflow" type="2D" level="1" scaling="g_s_uint16_133">
     <table name="Coolant Temp" address="ca358" type="Y Axis" elements="16" scaling="degC_float_44" />
     <description>Data address 0x0CA710, descriptor 0x090550. Code: 0x48562. The role follows directly from the code.</description>
   </table>
-  <table name="Idle Airflow - Minimum Airflow With Pedal Released (RPM)" address="ca780" category="Idle - Airflow" type="2D" level="1" scaling="g_s_uint16_134">
+  <table name="Idle Airflow - Minimum Airflow With Pedal Released (RPM)" address="ca780" category="Idle - Airflow" type="2D" level="1" scaling="g_s_uint16_133">
     <table name="Engine Speed" address="ca730" type="Y Axis" elements="20" scaling="rpm_float_11" />
     <description>Data address 0x0CA780, descriptor 0x090564. Input: FFFFF2E0. Result: FFFF840C. Code: 0x48C92. The role follows directly from the code.</description>
   </table>
-  <table name="Idle Airflow - Airflow Offset (Vehicle Speed)" address="ca7d8" category="Idle - Airflow" type="2D" level="1" scaling="g_s_uint16_134">
+  <table name="Idle Airflow - Airflow Offset (Vehicle Speed)" address="ca7d8" category="Idle - Airflow" type="2D" level="1" scaling="g_s_uint16_133">
     <table name="Vehicle Speed" address="ca7a8" type="Y Axis" elements="12" scaling="km_h_float_17" />
     <description>Data address 0x0CA7D8, descriptor 0x090578. Input: FFFF6BDC (Vehicle speed). Result: FFFF83FC. Code: 0x48BB4. The role follows directly from the code.</description>
   </table>
@@ -2035,7 +2035,7 @@
     <table name="Coolant Temp" address="ca358" type="Y Axis" elements="16" scaling="degC_float_44" />
     <description>Data address 0x0CA890, descriptor 0x0905F0. Input: FFFF69FC (Coolant temperature). Result: FFFF8424. Code: 0x48F24.</description>
   </table>
-  <table name="Idle RPM - Offset 84A0 (Cam Angle Error) (zeros)" address="ca8cc" category="Idle - Target RPM" type="2D" level="3" scaling="ECU_units_uint16_135">
+  <table name="Idle RPM - Offset 84A0 (Cam Angle Error) (zeros)" address="ca8cc" category="Idle - Target RPM" type="2D" level="3" scaling="ECU_units_uint16_134">
     <table name="Cam Angle Error" address="ca8b0" type="Y Axis" elements="7" scaling="deg_float_23" />
     <description>Data address 0x0CA8CC, descriptor 0x090604. Input: FFFF8480. Result: FFFF84A0. Code: 0x493AC. The role is probable, not certain.</description>
   </table>
@@ -2047,7 +2047,7 @@
     <table name="Coolant Temp at Start" address="ca398" type="Y Axis" elements="16" scaling="degC_float_44" />
     <description>Data address 0x0CA8E8, descriptor 0x09062C. Input: FFFF6A00 (Coolant temperature (second variable, used as start temperature)). Result: FFFF84A8. Code: 0x4977C. The role follows directly from the code.</description>
   </table>
-  <table name="Idle Controller - Airflow Offset (Expected RPM)" address="ca920" category="Idle - Controller" type="2D" level="3" scaling="g_s_uint16_134">
+  <table name="Idle Controller - Airflow Offset (Expected RPM)" address="ca920" category="Idle - Controller" type="2D" level="3" scaling="g_s_uint16_133">
     <table name="Expected Engine Speed" address="ca908" type="Y Axis" elements="6" scaling="rpm_float_11" />
     <description>Data address 0x0CA920, descriptor 0x090640. Input: FFFF8450. Result: FFFF84BC. Code: 0x4A164. The role is probable, not certain.</description>
   </table>
@@ -2055,79 +2055,79 @@
     <table name="Time Since Entry" address="ca92c" type="Y Axis" elements="20" scaling="ECU_units_float_9" />
     <description>Data address 0x0CA97C, descriptor 0x090654. Result: FFFF8478. Code: 0x4A046. The role is probable, not certain.</description>
   </table>
-  <table name="After-start Airflow - Decay Multiplier (Coolant Temp) A" address="ca9a4" category="Idle - After-start Airflow" type="2D" level="1" scaling="multiplier_uint16_136">
+  <table name="After-start Airflow - Decay Multiplier (Coolant Temp) A" address="ca9a4" category="Idle - After-start Airflow" type="2D" level="1" scaling="multiplier_uint16_135">
     <table name="Coolant Temp" address="ca358" type="Y Axis" elements="16" scaling="degC_float_44" />
     <description>Data address 0x0CA9A4, descriptor 0x090668. Input: FFFF69FC (Coolant temperature). Result: FFFF850C. Code: 0x4B558. The role follows directly from the code.</description>
   </table>
-  <table name="After-start Airflow - Decay Multiplier (Coolant Temp) B" address="ca9c4" category="Idle - After-start Airflow" type="2D" level="1" scaling="multiplier_uint16_136">
+  <table name="After-start Airflow - Decay Multiplier (Coolant Temp) B" address="ca9c4" category="Idle - After-start Airflow" type="2D" level="1" scaling="multiplier_uint16_135">
     <table name="Coolant Temp" address="ca358" type="Y Axis" elements="16" scaling="degC_float_44" />
     <description>Data address 0x0CA9C4, descriptor 0x09067C. Code: 0x4B558. The role follows directly from the code.</description>
   </table>
-  <table name="Idle Airflow - Airflow Offset for Raised Idle (zeros)" address="caa08" category="Idle - Airflow" type="2D" level="1" scaling="g_s_uint16_137">
+  <table name="Idle Airflow - Airflow Offset for Raised Idle (zeros)" address="caa08" category="Idle - Airflow" type="2D" level="1" scaling="g_s_uint16_136">
     <table name="Input (RAM FFFF8568)" address="ca9e4" type="Y Axis" elements="9" scaling="ECU_units_float_9" />
     <description>Data address 0x0CAA08, descriptor 0x090690. Input: FFFF8568. Result: FFFF8508. Code: 0x4B558. The role follows directly from the code.</description>
   </table>
-  <table name="Idle Airflow - Airflow Offset in Gear (Coolant Temp) A" address="caa1a" category="Idle - Airflow" type="2D" level="3" scaling="g_s_uint16_134">
+  <table name="Idle Airflow - Airflow Offset in Gear (Coolant Temp) A" address="caa1a" category="Idle - Airflow" type="2D" level="3" scaling="g_s_uint16_133">
     <table name="Coolant Temp" address="ca358" type="Y Axis" elements="16" scaling="degC_float_44" />
     <description>Data address 0x0CAA1A, descriptor 0x0906A4. Input: FFFF69FC (Coolant temperature). Result: FFFF855C. Code: 0x4B558. The role is probable, not certain.</description>
   </table>
-  <table name="Idle Airflow - Initial Reduction of In-gear Offset After Shift" address="caa3a" category="Idle - Airflow" type="2D" level="3" scaling="g_s_uint16_134">
+  <table name="Idle Airflow - Initial Reduction of In-gear Offset After Shift" address="caa3a" category="Idle - Airflow" type="2D" level="3" scaling="g_s_uint16_133">
     <table name="Coolant Temp" address="ca358" type="Y Axis" elements="16" scaling="degC_float_44" />
     <description>Data address 0x0CAA3A, descriptor 0x0906B8. Input: FFFF69FC (Coolant temperature). Result: FFFF8564. Code: 0x4B558. The role is probable, not certain.</description>
   </table>
-  <table name="Idle Airflow - In-gear Offset Ramp Rate" address="caa5a" category="Idle - Airflow" type="2D" level="3" scaling="g_s_per_step_uint16_138">
+  <table name="Idle Airflow - In-gear Offset Ramp Rate" address="caa5a" category="Idle - Airflow" type="2D" level="3" scaling="g_s_per_step_uint16_137">
     <table name="Coolant Temp" address="ca358" type="Y Axis" elements="16" scaling="degC_float_44" />
     <description>Data address 0x0CAA5A, descriptor 0x0906CC. Input: FFFF69FC (Coolant temperature). Code: 0x4B558. The role is probable, not certain.</description>
   </table>
-  <table name="Idle Airflow - Airflow Offset for Radiator Fan" address="caa90" category="Idle - Airflow" type="2D" level="1" scaling="g_s_uint16_134">
-    <table name="Radiator Fan Duty" address="caa7c" type="Y Axis" elements="5" scaling="value_float_112" />
+  <table name="Idle Airflow - Airflow Offset for Radiator Fan" address="caa90" category="Idle - Airflow" type="2D" level="1" scaling="g_s_uint16_133">
+    <table name="Radiator Fan Duty" address="caa7c" type="Y Axis" elements="5" scaling="value_float_111" />
     <description>Data address 0x0CAA90, descriptor 0x0906E0. Result: FFFF854C. Code: 0x4B558. The role follows directly from the code.</description>
   </table>
-  <table name="Idle Airflow - Airflow Offset for Electrical Load (63F4)" address="caab0" category="Idle - Airflow" type="2D" level="3" scaling="g_s_uint16_134">
+  <table name="Idle Airflow - Airflow Offset for Electrical Load (63F4)" address="caab0" category="Idle - Airflow" type="2D" level="3" scaling="g_s_uint16_133">
     <table name="Electrical Load" address="caa9c" type="Y Axis" elements="5" scaling="ECU_units_float_9" />
     <description>Data address 0x0CAAB0, descriptor 0x0906F4. Input: FFFFBE90. Result: FFFF853C. Code: 0x4B558. The role is probable, not certain.</description>
   </table>
-  <table name="Idle Airflow - Airflow Offset in Gear (Coolant Temp) B" address="caada" category="Idle - Airflow" type="2D" level="3" scaling="g_s_uint16_134">
+  <table name="Idle Airflow - Airflow Offset in Gear (Coolant Temp) B" address="caada" category="Idle - Airflow" type="2D" level="3" scaling="g_s_uint16_133">
     <table name="Coolant Temp" address="ca358" type="Y Axis" elements="16" scaling="degC_float_44" />
     <description>Data address 0x0CAADA, descriptor 0x090714. Code: 0x4B558. The role is probable, not certain.</description>
   </table>
-  <table name="After-start Airflow - Initial Offset (Coolant Temp) A" address="caafa" category="Idle - After-start Airflow" type="2D" level="1" scaling="g_s_uint16_134">
+  <table name="After-start Airflow - Initial Offset (Coolant Temp) A" address="caafa" category="Idle - After-start Airflow" type="2D" level="1" scaling="g_s_uint16_133">
     <table name="Coolant Temp" address="ca358" type="Y Axis" elements="16" scaling="degC_float_44" />
     <description>Data address 0x0CAAFA, descriptor 0x090728. Input: FFFF69FC (Coolant temperature). Result: FFFF8588. Code: 0x4BE94. The role follows directly from the code.</description>
   </table>
-  <table name="After-start Airflow - Offset (Intake Temp) A (zeros)" address="cab24" category="Idle - After-start Airflow" type="2D" level="1" scaling="g_s_uint16_134">
+  <table name="After-start Airflow - Offset (Intake Temp) A (zeros)" address="cab24" category="Idle - After-start Airflow" type="2D" level="1" scaling="g_s_uint16_133">
     <table name="Intake Temp" address="cab1c" type="Y Axis" elements="2" scaling="degC_float_44" />
     <description>Data address 0x0CAB24, descriptor 0x09073C. Input: FFFF6A08 (Intake air temperature). Result: FFFF858C. Code: 0x4BE94. The role follows directly from the code.</description>
   </table>
-  <table name="After-start Airflow - Initial Offset (Coolant Temp) B" address="cab28" category="Idle - After-start Airflow" type="2D" level="1" scaling="g_s_uint16_134">
+  <table name="After-start Airflow - Initial Offset (Coolant Temp) B" address="cab28" category="Idle - After-start Airflow" type="2D" level="1" scaling="g_s_uint16_133">
     <table name="Coolant Temp" address="ca358" type="Y Axis" elements="16" scaling="degC_float_44" />
     <description>Data address 0x0CAB28, descriptor 0x090750. Input: FFFF69FC (Coolant temperature). Result: FFFF8590. Code: 0x4BE94. The role follows directly from the code.</description>
   </table>
-  <table name="After-start Airflow - Offset (Intake Temp) B (zeros)" address="cab50" category="Idle - After-start Airflow" type="2D" level="1" scaling="g_s_uint16_134">
+  <table name="After-start Airflow - Offset (Intake Temp) B (zeros)" address="cab50" category="Idle - After-start Airflow" type="2D" level="1" scaling="g_s_uint16_133">
     <table name="Intake Temp" address="cab48" type="Y Axis" elements="2" scaling="degC_float_44" />
     <description>Data address 0x0CAB50, descriptor 0x090764. Input: FFFF6A08 (Intake air temperature). Result: FFFF857C, FFFF8594. Code: 0x4BE94. The role follows directly from the code.</description>
   </table>
-  <table name="After-start Airflow - Decay Rate (Coolant Temp) A" address="cab54" category="Idle - After-start Airflow" type="2D" level="1" scaling="g_s_per_step_uint16_138">
+  <table name="After-start Airflow - Decay Rate (Coolant Temp) A" address="cab54" category="Idle - After-start Airflow" type="2D" level="1" scaling="g_s_per_step_uint16_137">
     <table name="Coolant Temp" address="ca358" type="Y Axis" elements="16" scaling="degC_float_44" />
     <description>Data address 0x0CAB54, descriptor 0x090778. Input: FFFF69FC (Coolant temperature). Result: FFFF8584. Code: 0x4BF32. The role follows directly from the code.</description>
   </table>
-  <table name="After-start Airflow - Decay Rate (Coolant Temp) B" address="cab74" category="Idle - After-start Airflow" type="2D" level="1" scaling="g_s_per_step_uint16_138">
+  <table name="After-start Airflow - Decay Rate (Coolant Temp) B" address="cab74" category="Idle - After-start Airflow" type="2D" level="1" scaling="g_s_per_step_uint16_137">
     <table name="Coolant Temp" address="ca358" type="Y Axis" elements="16" scaling="degC_float_44" />
     <description>Data address 0x0CAB74, descriptor 0x09078C. Code: 0x4BF32. The role follows directly from the code.</description>
   </table>
-  <table name="After-start Airflow - Second Offset - Decay Rate A (zeros)" address="cab9c" category="Idle - After-start Airflow" type="2D" level="1" scaling="g_s_per_step_uint16_138">
+  <table name="After-start Airflow - Second Offset - Decay Rate A (zeros)" address="cab9c" category="Idle - After-start Airflow" type="2D" level="1" scaling="g_s_per_step_uint16_137">
     <table name="Coolant Temp" address="cab94" type="Y Axis" elements="2" scaling="degC_float_44" />
     <description>Data address 0x0CAB9C, descriptor 0x0907A0. Input: FFFF69FC (Coolant temperature). Result: FFFF85A4. Code: 0x4C028. The role follows directly from the code.</description>
   </table>
-  <table name="After-start Airflow - Second Offset (Coolant Temp) (zeros)" address="caba0" category="Idle - After-start Airflow" type="2D" level="1" scaling="g_s_uint16_134">
+  <table name="After-start Airflow - Second Offset (Coolant Temp) (zeros)" address="caba0" category="Idle - After-start Airflow" type="2D" level="1" scaling="g_s_uint16_133">
     <table name="Coolant Temp" address="ca358" type="Y Axis" elements="16" scaling="degC_float_44" />
     <description>Data address 0x0CABA0, descriptor 0x0907B4. Input: FFFF69FC (Coolant temperature). Result: FFFF859C. Code: 0x4C028. The role follows directly from the code.</description>
   </table>
-  <table name="After-start Airflow - Second Offset (Intake Temp) (zeros)" address="cabc8" category="Idle - After-start Airflow" type="2D" level="1" scaling="g_s_uint16_134">
+  <table name="After-start Airflow - Second Offset (Intake Temp) (zeros)" address="cabc8" category="Idle - After-start Airflow" type="2D" level="1" scaling="g_s_uint16_133">
     <table name="Intake Temp" address="cabc0" type="Y Axis" elements="2" scaling="degC_float_44" />
     <description>Data address 0x0CABC8, descriptor 0x0907C8. Input: FFFF6A08 (Intake air temperature). Result: FFFF85A0. Code: 0x4C028. The role follows directly from the code.</description>
   </table>
-  <table name="After-start Airflow - Second Offset - Decay Rate B (zeros)" address="cabcc" category="Idle - After-start Airflow" type="2D" level="1" scaling="g_s_per_step_uint16_138">
+  <table name="After-start Airflow - Second Offset - Decay Rate B (zeros)" address="cabcc" category="Idle - After-start Airflow" type="2D" level="1" scaling="g_s_per_step_uint16_137">
     <table name="Coolant Temp" address="ca358" type="Y Axis" elements="16" scaling="degC_float_44" />
     <description>Data address 0x0CABCC, descriptor 0x0907DC. Input: FFFF69FC (Coolant temperature). Result: FFFF8598. Code: 0x4C028. The role follows directly from the code.</description>
   </table>
@@ -2135,43 +2135,43 @@
     <table name="Coolant Temp at Start" address="cabec" type="Y Axis" elements="5" scaling="degC_float_1" />
     <description>Data address 0x0CAC00, descriptor 0x0907F0. Input: FFFF6A00 (Coolant temperature (second variable, used as start temperature)). Result: FFFF85AE. Code: 0x4BF32. The role follows directly from the code.</description>
   </table>
-  <table name="Pedal Release Airflow - Offset (RPM) A" address="cac14" category="Idle - Pedal Release Airflow" type="2D" level="1" scaling="g_s_uint16_134">
+  <table name="Pedal Release Airflow - Offset (RPM) A" address="cac14" category="Idle - Pedal Release Airflow" type="2D" level="1" scaling="g_s_uint16_133">
     <table name="Engine Speed" address="cac0c" type="Y Axis" elements="2" scaling="rpm_float_11" />
     <description>Data address 0x0CAC14, descriptor 0x0907FC. Code: 0x4C3F4. The role follows directly from the code.</description>
   </table>
-  <table name="Pedal Release Airflow - Offset (RPM) B" address="cac3c" category="Idle - Pedal Release Airflow" type="2D" level="1" scaling="g_s_uint16_134">
+  <table name="Pedal Release Airflow - Offset (RPM) B" address="cac3c" category="Idle - Pedal Release Airflow" type="2D" level="1" scaling="g_s_uint16_133">
     <table name="Engine Speed" address="cac18" type="Y Axis" elements="9" scaling="rpm_float_11" />
     <description>Data address 0x0CAC3C, descriptor 0x090810. Input: FFFF6BF0 (Engine speed). Result: FFFF85D0. Code: 0x4C3F4. The role follows directly from the code.</description>
   </table>
-  <table name="Pedal Release Airflow - Final Offset (RPM) (zeros)" address="cac90" category="Idle - Pedal Release Airflow" type="2D" level="1" scaling="g_s_uint16_134">
+  <table name="Pedal Release Airflow - Final Offset (RPM) (zeros)" address="cac90" category="Idle - Pedal Release Airflow" type="2D" level="1" scaling="g_s_uint16_133">
     <table name="Engine Speed" address="cac50" type="Y Axis" elements="16" scaling="rpm_float_11" />
     <description>Data address 0x0CAC90, descriptor 0x090824. Input: FFFF6BF0 (Engine speed). Code: 0x4C3F4. The role follows directly from the code.</description>
   </table>
-  <table name="Pedal Release Airflow - Decay Rate (RPM)" address="cacf0" category="Idle - Pedal Release Airflow" type="2D" level="1" scaling="g_s_per_step_uint16_138">
+  <table name="Pedal Release Airflow - Decay Rate (RPM)" address="cacf0" category="Idle - Pedal Release Airflow" type="2D" level="1" scaling="g_s_per_step_uint16_137">
     <table name="Engine Speed" address="cacb0" type="Y Axis" elements="16" scaling="rpm_float_11" />
     <description>Data address 0x0CACF0, descriptor 0x090838. Input: FFFF6BF0 (Engine speed). Result: FFFF85E0. Code: 0x4C3F4. The role follows directly from the code.</description>
   </table>
-  <table name="Idle Airflow - Airflow Offset (Ignition Retard) (zeros)" address="cad18" category="Idle - Airflow" type="2D" level="1" scaling="g_s_uint16_134">
+  <table name="Idle Airflow - Airflow Offset (Ignition Retard) (zeros)" address="cad18" category="Idle - Airflow" type="2D" level="1" scaling="g_s_uint16_133">
     <table name="Ignition Retard" address="cad10" type="Y Axis" elements="2" scaling="deg_float_23" />
     <description>Data address 0x0CAD18, descriptor 0x09084C. Input: FFFF7D28. Result: FFFF8618. Code: 0x4D118. The role follows directly from the code.</description>
   </table>
-  <table name="Transmission Load Airflow - Offset (Converter Slip) A" address="cad40" category="Idle - Transmission Load Airflow" type="2D" level="3" scaling="g_s_uint16_134">
+  <table name="Transmission Load Airflow - Offset (Converter Slip) A" address="cad40" category="Idle - Transmission Load Airflow" type="2D" level="3" scaling="g_s_uint16_133">
     <table name="Converter Slip" address="cad1c" type="Y Axis" elements="9" scaling="rpm_float_11" />
     <description>Data address 0x0CAD40, descriptor 0x090860. Code: 0x4D6F4. The role is probable, not certain.</description>
   </table>
-  <table name="Transmission Load Airflow - Offset (Converter Slip) B" address="cad78" category="Idle - Transmission Load Airflow" type="2D" level="3" scaling="g_s_uint16_134">
+  <table name="Transmission Load Airflow - Offset (Converter Slip) B" address="cad78" category="Idle - Transmission Load Airflow" type="2D" level="3" scaling="g_s_uint16_133">
     <table name="Converter Slip" address="cad54" type="Y Axis" elements="9" scaling="rpm_float_11" />
     <description>Data address 0x0CAD78, descriptor 0x090874. Input: FFFF8650, FFFF8640. Result: FFFF862C. Code: 0x4D6F4. The role is probable, not certain.</description>
   </table>
-  <table name="Transmission Load Airflow - Offset (RPM Drop) A" address="cadb4" category="Idle - Transmission Load Airflow" type="2D" level="3" scaling="g_s_uint16_134">
+  <table name="Transmission Load Airflow - Offset (RPM Drop) A" address="cadb4" category="Idle - Transmission Load Airflow" type="2D" level="3" scaling="g_s_uint16_133">
     <table name="Engine Speed Change" address="cad8c" type="Y Axis" elements="10" scaling="rpm_float_20" />
     <description>Data address 0x0CADB4, descriptor 0x090888. Code: 0x4D6F4. The role is probable, not certain.</description>
   </table>
-  <table name="Transmission Load Airflow - Offset (RPM Drop) B" address="cadf0" category="Idle - Transmission Load Airflow" type="2D" level="3" scaling="g_s_uint16_134">
+  <table name="Transmission Load Airflow - Offset (RPM Drop) B" address="cadf0" category="Idle - Transmission Load Airflow" type="2D" level="3" scaling="g_s_uint16_133">
     <table name="Engine Speed Change" address="cadc8" type="Y Axis" elements="10" scaling="rpm_float_20" />
     <description>Data address 0x0CADF0, descriptor 0x09089C. Input: FFFF864C. Result: FFFF863C. Code: 0x4D6F4. The role is probable, not certain.</description>
   </table>
-  <table name="Transmission Load Airflow - Maximum Offset (Converter Slip)" address="cae2c" category="Idle - Transmission Load Airflow" type="2D" level="3" scaling="g_s_uint16_134">
+  <table name="Transmission Load Airflow - Maximum Offset (Converter Slip)" address="cae2c" category="Idle - Transmission Load Airflow" type="2D" level="3" scaling="g_s_uint16_133">
     <table name="Converter Slip" address="cae04" type="Y Axis" elements="10" scaling="rpm_float_11" />
     <description>Data address 0x0CAE2C, descriptor 0x0908B0. Input: FFFF8628. Result: FFFF8688. Code: 0x4D6F4. The role is probable, not certain.</description>
   </table>
@@ -2179,8 +2179,8 @@
     <table name="Intake Temp" address="cae40" type="Y Axis" elements="2" scaling="degC_float_44" />
     <description>Data address 0x0CAE48, descriptor 0x0908C4. Input: FFFF6A08 (Intake air temperature). Result: FFFF86DC, FFFF86E8. Code: 0x4E02E. The role follows directly from the code.</description>
   </table>
-  <table name="External Torque - Proportional Term (Torque Error)" address="cae88" category="Drive-by-Wire - External Torque Request" type="2D" level="1" scaling="ECU_torque_units_uint16_139">
-    <table name="Torque Error" address="cae4c" type="Y Axis" elements="15" scaling="ECU_torque_units_float_140" />
+  <table name="External Torque - Proportional Term (Torque Error)" address="cae88" category="Drive-by-Wire - External Torque Request" type="2D" level="1" scaling="ECU_torque_units_uint16_138">
+    <table name="Torque Error" address="cae4c" type="Y Axis" elements="15" scaling="ECU_torque_units_float_139" />
     <description>Data address 0x0CAE88, descriptor 0x0908D8. Input: FFFF86EC. Result: FFFF86E0. Code: 0x4E060. The role follows directly from the code.</description>
   </table>
   <table name="Misc 0x4E - Limit 870C (RPM)" address="caeb0" category="Unidentified - Misc (module 0x4E)" type="2D" level="5" scaling="ECU_units_uint16_76">
@@ -2191,15 +2191,15 @@
     <table name="Coolant Temp" address="caeb4" type="Y Axis" elements="16" scaling="degC_float_44" />
     <description>Data address 0x0CAEF4, descriptor 0x090900. Input: FFFF69FC (Coolant temperature). Code: 0x4E498. The role follows directly from the code.</description>
   </table>
-  <table name="Idle Airflow - Transmission Drag (Turbine RPM)" address="caf30" category="Idle - Airflow" type="2D" level="3" scaling="g_s_uint16_100">
+  <table name="Idle Airflow - Transmission Drag (Turbine RPM)" address="caf30" category="Idle - Airflow" type="2D" level="3" scaling="g_s_uint16_140">
     <table name="Turbine Speed" address="caf14" type="Y Axis" elements="7" scaling="rpm_float_11" />
     <description>Data address 0x0CAF30, descriptor 0x09090C. Input: FFFF8724. Result: FFFF8720. Code: 0x4E570. The role is probable, not certain.</description>
   </table>
-  <table name="Idle Airflow - Transmission Drag (Coolant Temp)" address="caf3e" category="Idle - Airflow" type="2D" level="3" scaling="g_s_uint16_100">
+  <table name="Idle Airflow - Transmission Drag (Coolant Temp)" address="caf3e" category="Idle - Airflow" type="2D" level="3" scaling="g_s_uint16_140">
     <table name="Coolant Temp" address="ca358" type="Y Axis" elements="16" scaling="degC_float_44" />
     <description>Data address 0x0CAF3E, descriptor 0x090920. Input: FFFF69FC (Coolant temperature). Result: FFFF8720. Code: 0x4E570. The role is probable, not certain.</description>
   </table>
-  <table name="Catalyst Heating Airflow - Offset for Ignition Retard" address="caf80" category="Idle - Catalyst Heating Airflow" type="2D" level="1" scaling="g_s_uint16_134">
+  <table name="Catalyst Heating Airflow - Offset for Ignition Retard" address="caf80" category="Idle - Catalyst Heating Airflow" type="2D" level="1" scaling="g_s_uint16_133">
     <table name="Ignition Retard" address="caf60" type="Y Axis" elements="8" scaling="deg_float_23" />
     <description>Data address 0x0CAF80, descriptor 0x090934. Input: FFFF7DC4 (Ignition retard after start). Result: FFFF85C0. Code: 0x4C2D8. The role follows directly from the code.</description>
   </table>
@@ -2300,7 +2300,7 @@
     <description>Data address 0x0CB510, descriptor 0x090A64. Result: FFFF86A8. Code: 0x4DDC2. The role is probable, not certain.</description>
   </table>
   <table name="DBW Torque - Compensation 81C8 (Torque, RPM) (zeros)" address="cb538" category="Drive-by-Wire - Torque" type="3D" level="1" scaling="ECU_torque_units_uint16_153">
-    <table name="Torque" address="cb528" type="X Axis" elements="2" scaling="ECU_torque_units_float_140" />
+    <table name="Torque" address="cb528" type="X Axis" elements="2" scaling="ECU_torque_units_float_139" />
     <table name="Engine Speed" address="cb530" type="Y Axis" elements="2" scaling="rpm_float_11" />
     <description>Data address 0x0CB538, descriptor 0x090A70. Input: FFFF8184, FFFF6C24. Result: FFFF81C8. Code: 0x47EA0. The role follows directly from the code.</description>
   </table>
@@ -2409,7 +2409,7 @@
     <table name="Sensor Voltage" address="cc374" type="Y Axis" elements="31" scaling="V_float_2" />
     <description>Data address 0x0CC3F0, descriptor 0x090D80. Result: FFFF6218. Code: 0x11434, 0x1143C. The role follows directly from the code.</description>
   </table>
-  <table name="Knock Sensor - Detection Threshold Multiplier (RPM)" address="cc4b4" category="Knock Sensor" type="2D" level="1" scaling="multiplier_float_111">
+  <table name="Knock Sensor - Detection Threshold Multiplier (RPM)" address="cc4b4" category="Knock Sensor" type="2D" level="1" scaling="multiplier_float_110">
     <table name="Engine Speed" address="cc46c" type="Y Axis" elements="18" scaling="rpm_float_11" />
     <description>Data address 0x0CC4B4, descriptor 0x090D8C. Input: FFFF5D00. Result: FFFF5F24. Code: 0x0B5F8. The role follows directly from the code.</description>
   </table>
@@ -2475,11 +2475,11 @@
     <description>Data address 0x0CCEC8, descriptor 0x090EA8. Code: 0x57DE6. The role is probable, not certain.</description>
   </table>
   <table name="Lift Oil Valve - Expected Current (Duty) - Bank 1" address="ccf10" category="Valve Lift - Oil Valve Control" type="2D" level="3" scaling="A_uint16_165">
-    <table name="Valve Duty" address="ccee4" type="Y Axis" elements="11" scaling="value_float_112" />
+    <table name="Valve Duty" address="ccee4" type="Y Axis" elements="11" scaling="value_float_111" />
     <description>Data address 0x0CCF10, descriptor 0x090EBC. Input: FFFF8B04. Result: FFFF8AE4. Code: 0x58268. The role is probable, not certain.</description>
   </table>
   <table name="Lift Oil Valve - Expected Current (Duty) - Bank 2" address="ccf54" category="Valve Lift - Oil Valve Control" type="2D" level="3" scaling="A_uint16_165">
-    <table name="Valve Duty" address="ccf28" type="Y Axis" elements="11" scaling="value_float_112" />
+    <table name="Valve Duty" address="ccf28" type="Y Axis" elements="11" scaling="value_float_111" />
     <description>Data address 0x0CCF54, descriptor 0x090ED0. Input: FFFF8B08. Result: FFFF8AE8. Code: 0x58268. The role is probable, not certain.</description>
   </table>
   <table name="Valve Lift - Throttle Angle Threshold (RPM) - Condition 3" address="ccf90" category="Valve Lift - Switching" type="2D" level="3" scaling="deg_float_23">
@@ -2570,7 +2570,7 @@
     <table name="Engine Speed" address="cd470" type="Y Axis" elements="11" scaling="rpm_float_11" />
     <description>Data address 0x0CD49C, descriptor 0x091064. Result: FFFF8C38. Code: 0x5A460. The role is probable, not certain.</description>
   </table>
-  <table name="AVCS - Duty Learning Multiplier (RPM)" address="cd4f0" category="Variable Valve Timing (AVCS)" type="2D" level="3" scaling="multiplier_uint16_105">
+  <table name="AVCS - Duty Learning Multiplier (RPM)" address="cd4f0" category="Variable Valve Timing (AVCS)" type="2D" level="3" scaling="multiplier_uint16_104">
     <table name="Engine Speed" address="cd4b4" type="Y Axis" elements="15" scaling="rpm_float_11" />
     <description>Data address 0x0CD4F0, descriptor 0x091078. Input: FFFF6BF0 (Engine speed). Result: FFFF8CB0. Code: 0x5AB80, 0x5AC34. The role is probable, not certain.</description>
   </table>
@@ -2583,7 +2583,7 @@
     <description>Data address 0x0CD594, descriptor 0x0910A0. Input: FFFF8CDC (AVCS valve current error (expected FFFF8CE4 - measured FFFF8CD4), bank 2). Result: FFFF8CCC. Code: 0x5AE8C. The role follows directly from the code.</description>
   </table>
   <table name="AVCS - Valve Current (Duty)" address="cd5dc" category="Variable Valve Timing (AVCS)" type="2D" level="1" scaling="A_uint16_165">
-    <table name="Valve Duty" address="cd5b0" type="Y Axis" elements="11" scaling="value_float_112" />
+    <table name="Valve Duty" address="cd5b0" type="Y Axis" elements="11" scaling="value_float_111" />
     <description>Data address 0x0CD5DC, descriptor 0x0910B4. Input: FFFF8BC4, FFFF8BC8 (AVCS valve duty, bank 2 (bank 1: FFFF8BC4)). Result: FFFF8CE0, FFFF8CE4, FFFF8CE8, FFFF8CEC. Code: 0x5AFEA. The role follows directly from the code.</description>
   </table>
   <table name="AVCS - Duty (Angle Error, RPM) - Bank 1" address="cd63c" category="Variable Valve Timing (AVCS)" type="3D" level="1" scaling="value_uint16_169">
@@ -2633,15 +2633,15 @@
     <description>Data address 0x0DB854, descriptor 0x08E96C. Input: FFFF6BDC (Vehicle speed). Result: FFFF6B2C. Code: 0xBCD70. The role follows directly from the code.</description>
   </table>
   <table name="DBW Torque - Accelerator Pedal Conversion" address="db880" category="Drive-by-Wire - Torque" type="2D" level="1" scaling="value_float_86">
-    <table name="Accelerator Pedal" address="db858" type="Y Axis" elements="10" scaling="value_float_112" />
+    <table name="Accelerator Pedal" address="db858" type="Y Axis" elements="10" scaling="value_float_111" />
     <description>Data address 0x0DB880, descriptor 0x08E980. Result: FFFF6AF0. Code: 0xBC948. The role follows directly from the code. The storage type is inferred from the stored values.</description>
   </table>
   <table name="DBW Torque - Accelerator Pedal Conversion 2" address="db8d0" category="Drive-by-Wire - Torque" type="2D" level="1" scaling="value_float_86">
-    <table name="Accelerator Pedal" address="db8a8" type="Y Axis" elements="10" scaling="value_float_112" />
+    <table name="Accelerator Pedal" address="db8a8" type="Y Axis" elements="10" scaling="value_float_111" />
     <description>Data address 0x0DB8D0, descriptor 0x08E98C. Code: 0xBC948. The role follows directly from the code. The storage type is inferred from the stored values.</description>
   </table>
-  <table name="DBW Torque - Multiplier (Accelerator Pedal) (constant 1)" address="db900" category="Drive-by-Wire - Torque" type="2D" level="1" scaling="multiplier_float_111">
-    <table name="Accelerator Pedal" address="db8f8" type="Y Axis" elements="2" scaling="value_float_112" />
+  <table name="DBW Torque - Multiplier (Accelerator Pedal) (constant 1)" address="db900" category="Drive-by-Wire - Torque" type="2D" level="1" scaling="multiplier_float_110">
+    <table name="Accelerator Pedal" address="db8f8" type="Y Axis" elements="2" scaling="value_float_111" />
     <description>Data address 0x0DB900, descriptor 0x08E998. Code: 0xBCD70. The role follows directly from the code. The storage type is inferred from the stored values.</description>
   </table>
   <table name="DBW Torque - Offset (Coolant Temp) (zeros)" address="db97c" category="Drive-by-Wire - Torque" type="2D" level="3" scaling="ECU_torque_units_uint16_153">
@@ -2660,7 +2660,7 @@
     <table name="Atmospheric Pressure" address="dba04" type="Y Axis" elements="5" scaling="mmHg_float_15" />
     <description>Data address 0x0DBA18, descriptor 0x090B30. Input: FFFF6ED4 (Atmospheric pressure). Result: FFFF8084. Code: 0x48504. The role follows directly from the code.</description>
   </table>
-  <table name="DBW Torque - Torque Limit (Gear) (constant 1000)" address="dba2c" category="Drive-by-Wire - Torque" type="2D" level="1" scaling="ECU_torque_units_float_140">
+  <table name="DBW Torque - Torque Limit (Gear) (constant 1000)" address="dba2c" category="Drive-by-Wire - Torque" type="2D" level="1" scaling="ECU_torque_units_float_139">
     <table name="Gear" address="dba24" type="Y Axis" elements="2" scaling="gear_float_35" />
     <description>Data address 0x0DBA2C, descriptor 0x090B44. Code: 0xBDDA6. The role follows directly from the code. The storage type is inferred from the stored values.</description>
   </table>
@@ -2670,46 +2670,46 @@
   </table>
   <table name="DBW Torque - Pedal Map Weight (Vehicle Speed, Pedal) A" address="dbb7c" category="Drive-by-Wire - Torque" type="3D" level="1" scaling="factor_uint8_5">
     <table name="Vehicle Speed" address="dbb6c" type="X Axis" elements="2" scaling="km_h_float_17" />
-    <table name="Accelerator Pedal" address="dbb74" type="Y Axis" elements="2" scaling="value_float_112" />
+    <table name="Accelerator Pedal" address="dbb74" type="Y Axis" elements="2" scaling="value_float_111" />
     <description>Data address 0x0DBB7C, descriptor 0x090B5C. Input: FFFF6BDC (Vehicle speed), FFFF6B04 (Accelerator pedal). Result: FFFF8328. Code: 0xBE100. The role follows directly from the code.</description>
   </table>
   <table name="DBW Torque - Pedal Map Weight (Vehicle Speed, Pedal) B" address="dbb90" category="Drive-by-Wire - Torque" type="3D" level="1" scaling="factor_uint8_5">
     <table name="Vehicle Speed" address="dbb80" type="X Axis" elements="2" scaling="km_h_float_17" />
-    <table name="Accelerator Pedal" address="dbb88" type="Y Axis" elements="2" scaling="value_float_112" />
+    <table name="Accelerator Pedal" address="dbb88" type="Y Axis" elements="2" scaling="value_float_111" />
     <description>Data address 0x0DBB90, descriptor 0x090B78. Input: FFFF6BDC (Vehicle speed), FFFF6B04 (Accelerator pedal). Result: FFFF832C. Code: 0xBE100. The role follows directly from the code.</description>
   </table>
   <table name="DBW Torque - Pedal Map Weight (Vehicle Speed, Pedal) C" address="dbba4" category="Drive-by-Wire - Torque" type="3D" level="1" scaling="factor_uint8_5">
     <table name="Vehicle Speed" address="dbb94" type="X Axis" elements="2" scaling="km_h_float_17" />
-    <table name="Accelerator Pedal" address="dbb9c" type="Y Axis" elements="2" scaling="value_float_112" />
+    <table name="Accelerator Pedal" address="dbb9c" type="Y Axis" elements="2" scaling="value_float_111" />
     <description>Data address 0x0DBBA4, descriptor 0x090B94. Input: FFFF6BDC (Vehicle speed), FFFF6B04 (Accelerator pedal). Result: FFFF8324. Code: 0xBE100. The role follows directly from the code.</description>
   </table>
   <table name="Target Throttle Plate Position A (Requested Torque)" address="dbc64" category="Drive-by-Wire Throttle (DBW)" type="3D" level="1" scaling="deg_uint16_71">
-    <table name="Requested Torque" address="dbba8" type="X Axis" elements="26" scaling="ECU_torque_units_float_140" />
+    <table name="Requested Torque" address="dbba8" type="X Axis" elements="26" scaling="ECU_torque_units_float_139" />
     <table name="Engine Speed" address="dbc10" type="Y Axis" elements="21" scaling="rpm_float_11" />
     <description>Data address 0x0DBC64, descriptor 0x090BB0. Input: FFFFBED8, FFFF6C24. Code: 0xBD650.</description>
   </table>
   <table name="Target Throttle Plate Position B (Requested Torque)" address="dc164" category="Drive-by-Wire Throttle (DBW)" type="3D" level="1" scaling="deg_uint16_71">
-    <table name="Requested Torque" address="dc0a8" type="X Axis" elements="26" scaling="ECU_torque_units_float_140" />
+    <table name="Requested Torque" address="dc0a8" type="X Axis" elements="26" scaling="ECU_torque_units_float_139" />
     <table name="Engine Speed" address="dc110" type="Y Axis" elements="21" scaling="rpm_float_11" />
     <description>Data address 0x0DC164, descriptor 0x090BCC. Input: FFFFBED8, FFFF6C24. Result: FFFF8174. Code: 0xBD650.</description>
   </table>
   <table name="Requested Torque A (Accelerator Pedal)" address="dc648" category="Drive-by-Wire Throttle (DBW)" type="3D" level="1" scaling="ECU_torque_units_uint16_19">
-    <table name="Accelerator Pedal" address="dc5a8" type="X Axis" elements="20" scaling="value_float_112" />
+    <table name="Accelerator Pedal" address="dc5a8" type="X Axis" elements="20" scaling="value_float_111" />
     <table name="Engine Speed" address="dc5f8" type="Y Axis" elements="20" scaling="rpm_float_11" />
     <description>Data address 0x0DC648, descriptor 0x090BE8. Input: FFFF6B04 (Accelerator pedal), FFFF6C24. Result: FFFF8318. Code: 0xBE100, 0xBE988.</description>
   </table>
   <table name="Requested Torque B (Accelerator Pedal)" address="dca08" category="Drive-by-Wire Throttle (DBW)" type="3D" level="1" scaling="ECU_torque_units_uint16_19">
-    <table name="Accelerator Pedal" address="dc968" type="X Axis" elements="20" scaling="value_float_112" />
+    <table name="Accelerator Pedal" address="dc968" type="X Axis" elements="20" scaling="value_float_111" />
     <table name="Engine Speed" address="dc9b8" type="Y Axis" elements="20" scaling="rpm_float_11" />
     <description>Data address 0x0DCA08, descriptor 0x090C04. Input: FFFF6B04 (Accelerator pedal), FFFF6C24. Result: FFFF831C. Code: 0xBE100.</description>
   </table>
   <table name="Requested Torque C (Accelerator Pedal)" address="dcdc8" category="Drive-by-Wire Throttle (DBW)" type="3D" level="1" scaling="ECU_torque_units_uint16_19">
-    <table name="Accelerator Pedal" address="dcd28" type="X Axis" elements="20" scaling="value_float_112" />
+    <table name="Accelerator Pedal" address="dcd28" type="X Axis" elements="20" scaling="value_float_111" />
     <table name="Engine Speed" address="dcd78" type="Y Axis" elements="20" scaling="rpm_float_11" />
     <description>Data address 0x0DCDC8, descriptor 0x090C20. Input: FFFF6B04 (Accelerator pedal), FFFF6C24. Result: FFFF8320. Code: 0xBE100.</description>
   </table>
   <table name="DBW Torque - Angle Offset (Torque, RPM) (zeros)" address="dd0f8" category="Drive-by-Wire - Torque" type="3D" level="1" scaling="deg_uint16_71">
-    <table name="Torque" address="dd0e8" type="X Axis" elements="2" scaling="ECU_torque_units_float_140" />
+    <table name="Torque" address="dd0e8" type="X Axis" elements="2" scaling="ECU_torque_units_float_139" />
     <table name="Engine Speed" address="dd0f0" type="Y Axis" elements="2" scaling="rpm_float_11" />
     <description>Data address 0x0DD0F8, descriptor 0x090C3C. Input: FFFF818C, FFFF6C24. Code: 0xBD650. The role follows directly from the code.</description>
   </table>

@@ -1835,8 +1835,8 @@
       </table>
       <description>Data address 0x0C5E00, descriptor 0x08F678. Input: FFFF69FC (Coolant temperature). Result: FFFF7870. Code: 0x35128. The role follows directly from the code.</description>
     </table>
-    <table type="2D" name="Thermal Protection - Flag 78C8 Airflow Threshold (RPM)" category="Fueling - Thermal Protection" storagetype="uint16" endian="big" storageaddress="C5E38" sizey="6" userlevel="5">
-      <scaling units="g/s" expression="x*0.0019073486" to_byte="x/0.0019073486" format="0.000" fineincrement="0.00190735" coarseincrement="0.00953674" />
+    <table type="2D" name="Thermal Protection - Flag 78C8 Throttle Threshold (RPM)" category="Fueling - Thermal Protection" storagetype="uint16" endian="big" storageaddress="C5E38" sizey="6" userlevel="5">
+      <scaling units="deg" expression="x*0.0019073486" to_byte="x/0.0019073486" format="0.000" fineincrement="0.00190735" coarseincrement="0.00953674" />
       <table type="Y Axis" name="Engine Speed" storagetype="float" endian="big" storageaddress="C5E20" sizey="6">
         <scaling units="rpm" expression="x" to_byte="x" format="0" fineincrement="1" coarseincrement="10" />
       </table>
