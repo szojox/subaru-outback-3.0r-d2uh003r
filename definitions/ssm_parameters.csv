@@ -1,0 +1,71 @@
+SSM address (low),SSM address (high),name (FreeSSM),unit,FreeSSM conversion,source in RAM,handler,code present,reported as supported
+007,,Engine Load,%,/255*100,FFFF9A23,55120,yes,yes
+008,,Coolant Temperature,°C,-40,FFFF5CBC,55126,yes,yes
+009,,Air/Fuel Correction #1,%,-128/128*100,FFFF72F0,55134,yes,yes
+00A,,Air/Fuel Learning #1,%,-128/128*100,FFFF76E0,55150,yes,yes
+00B,,Air/Fuel Correction #2,%,-128/128*100,FFFF72F4,55160,yes,yes
+00C,,Air/Fuel Learning #2,%,-128/128*100,FFFF76E4,5517C,yes,yes
+00D,,Manifold Absolute Pressure,kPa,*1,FFFF68C8,5518C,yes,yes
+00F,00E,Engine Speed,rpm,/4,FFFF6BF0,55224,yes,yes
+010,,Vehicle Speed,km/h,*1,FFFF6BE0,5523A,yes,yes
+011,,Ignition Timing,deg,-128/2,FFFF7CDC,55246,yes,yes
+012,,Intake Air Temperature,°C,-40,FFFF5CAC,55256,yes,yes
+014,013,Mass Air Flow,g/s,/100,FFFF6A70,5527E,yes,yes
+015,,Throttle Opening Angle,%,/255*100,FFFF6968,55294,yes,yes
+017,016,Front O2 Sensor #1 Voltage,V,/200,FFFF5CCC,552BC,yes,yes
+01B,01A,Front O2 Sensor #2 Voltage,V,/200,FFFF5CD0,552EC,yes,yes
+01C,,Battery Voltage,V,*2/25,FFFF5CB4,55302,yes,yes
+01D,,Air Flow Sensor Voltage,V,/50,FFFF5BFE,55310,yes,yes
+020,,Fuel Injection #1 Pulse,ms,*256/1000,FFFF7B50 FFFF7248,55334,yes,yes
+021,,Fuel Injection #2 Pulse,ms,*256/1000,FFFF7B54 FFFF7248,55348,yes,yes
+023,,Atmosphere Pressure,kPa,*1,FFFF6ED8,5535C,yes,yes
+024,,Manifold Relative Pressure,kPa,-128,FFFF6ED8 FFFF68C8,55374,yes,yes
+026,,Fuel Tank Pressure,kPa,-128/40,,55392,yes,no
+028,,Learned Ignition Timing,deg,-128/2,FFFF7EC8 FFFF7ED8,553A0,yes,yes
+029,,Accelerator Pedal Travel,%,/255*100,FFFF6B04,553B6,yes,yes
+02A,,Fuel Temperature,°C,-40,,553C4,yes,no
+02E,,Fuel Level Sensor Voltage,V,/50,FFFF6A28,553D0,yes,no
+02F,,Radiator Fan Control,%,*1,FFFF8800,553DE,yes,yes
+032,,Canister Purge Control (CPC) Valve Duty Ratio,%,/255*100,FFFF6F80,553EA,yes,yes
+039,,Number of Exhaust Gas Recirculation (EGR) Steps,steps,*1,FFFF2FD4,55402,yes,yes
+03A,,Alternator Duty,%,*1,FFFF63F4,5541A,yes,yes
+03B,,Fuel Pump Duty,%,/255*100,FFFF7F88,55426,yes,yes
+03C,,"Variable Valve Timing (VVT) Advance Angle Amount (Right, Intake)",deg,-50,FFFF8B6C,55434,yes,yes
+03D,,"Variable Valve Timing (VVT) Advance Angle Amount (Left, Intake)",deg,-50,FFFF8B70,55442,yes,yes
+03E,,"Oil Flow Control Solenoid Valve (OCV) Duty (Right, Intake)",%,/255*100,FFFF8BC4,55450,yes,yes
+03F,,"Oil Flow Control Solenoid Valve (OCV) Duty (Left, Intake)",%,/255*100,FFFF8BC8,55520,yes,yes
+040,,"Oil Flow Control Solenoid Valve (OCV) Current (Right, Intake)",mA,*32,FFFF6184,5552E,yes,yes
+041,,"Oil Flow Control Solenoid Valve (OCV) Current (Left, Intake)",mA,*32,FFFF6188,55544,yes,yes
+042,,Air/Fuel Sensor #1 Current,mA,-128/8,FFFF5F8C,5555A,yes,yes
+043,,Air/Fuel Sensor #2 Current,mA,-128/8,FFFF5F90,5556A,yes,yes
+044,,Air/Fuel Sensor #1 Resistance,ohms,*1,FFFF5F94,5557A,yes,yes
+045,,Air/Fuel Sensor #2 Resistance,ohms,*1,FFFF5F98,55586,yes,yes
+046,,Air/Fuel Sensor #1 Lambda,,/128,FFFF6B80,55592,yes,yes
+047,,Air/Fuel Sensor #2 Lambda,,/128,FFFF6B84,555A0,yes,yes
+0CE,,Roughness Monitor Cylinder #1,,*1,FFFF95D3,55D90,yes,yes
+0CF,,Roughness Monitor Cylinder #2,,*1,FFFF95D4,55D96,yes,yes
+0D0,,Air/Fuel Correction #3,%,-64/128*10,FFFF772C,55D9C,yes,yes
+0D1,,Air/Fuel Learning #3,%,-128/128*100,FFFF2F80,55DAC,yes,no
+0D8,,Roughness Monitor Cylinder #3,,*1,FFFF95D5,55EF6,yes,yes
+0D9,,Roughness Monitor Cylinder #4,,*1,FFFF95D6,55EFC,yes,yes
+0EF,,Roughness Monitor Cylinder #5,,*1,FFFF95D7,560DC,yes,yes
+0F8,,Roughness Monitor Cylinder #6,,*1,FFFF95D8,560E2,yes,yes
+0F9,,Learned Ignition Timing Correction,deg,/16,FFFF3018,560E8,yes,no
+0FA,,Throttle Motor Duty,%,-128/128*100,FFFF8860,560F6,yes,yes
+0FB,,Throttle Motor Voltage,V,*2/25,FFFF885C,56106,yes,yes
+100,,Sub-Throttle Sensor Voltage,V,/50,FFFF5C14,56114,yes,yes
+101,,Main-Throttle Sensor Voltage,V,/50,FFFF5C12,56138,yes,yes
+102,,Sub-Accelerator Sensor Voltage,V,/50,FFFF5C02,5615C,yes,yes
+103,,Main-Accelerator Sensor Voltage,V,/50,FFFF5C00,56180,yes,yes
+10A,,Memorized Cruise Speed,km/h,*1,FFFF20B8,561B6,yes,yes
+10B,,Air/Fuel Correction #4,%,-64/128*10,FFFF7730,561C2,yes,yes
+10C,,Air/Fuel Learning #4,%,-128/128*100,FFFF2F88,561D2,yes,no
+10D,,Fuel Level Sensor Resistance,ohms,*4/2,FFFF64BC,561E2,yes,yes
+113,,Oil Temperature,°C,-40,FFFF6218,56202,yes,yes
+114,,Oil Switching Solenoid Valve (OSV) Duty (Right),%,/255*100,FFFF8B0C,56210,yes,yes
+115,,Oil Switching Solenoid Valve (OSV) Duty (Left),%,/255*100,FFFF8B10,5621E,yes,yes
+116,,Oil Switching Solenoid Valve (OSV) Current (Right),mA,*32,FFFF6208,5622C,yes,yes
+117,,Oil Switching Solenoid Valve (OSV) Current (Left),mA,*32,FFFF620C,56242,yes,yes
+11E,,VVL Lift Mode,,*1,FFFF8A92,56258,yes,yes
+199,,Knocking Correction,deg,-128/4,FFFF7ED8,566A8,yes,yes
+19A,,Fuel Tank Pressure,kPa,-128/20,,566B8,yes,no

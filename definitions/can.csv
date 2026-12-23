@@ -1,0 +1,39 @@
+direction,ID (hex),period,byte,meaning,RAM,evidence
+receives,7E0 / 7DF,,,"diagnostics (SSM and OBD), request",,emulator; 7E0 in the car
+sends,7E8,,,"diagnostics, answer",,emulator; in the car
+sends,410,10 ms,0,estimated torque / 2,FFFF6558,emulator
+sends,410,10 ms,1,"torque request from the pedal, scaling unknown",FFFF81D4,emulator
+sends,410,10 ms,4,"accelerator pedal, 255 = 100 %",FFFF6B04,emulator
+sends,410,10 ms,5-6,"engine speed in rpm, low byte first",FFFF6BF0,emulator
+sends,411,10 ms,3,"throttle opening, about 3.1 per degree",FFFF698C,emulator
+sends,411,10 ms,6,"state bits, among them cruise control active",FFFF67FC,emulator
+sends,412,10 ms,0,"accelerator pedal, 255 = 100 %, limited by a value that follows the torque request",FFFF6B04 FFFF81D4,emulator
+sends,412,10 ms,1-2,"estimated torque x 10, low byte first",FFFF6558,emulator
+sends,412,10 ms,3-4,the same value as in bytes 1-2 in every test,FFFF6558,emulator
+sends,412,10 ms,5,"throttle angle, about 3 per degree",FFFF6970,emulator
+sends,600,50 ms,3,coolant temperature + 40,FFFF69FC,emulator
+sends,600,50 ms,7,oil temperature + 40,FFFF6BB0,emulator
+sends,601,10 ms,0,"state bits, meaning unknown",,emulator
+receives,421,,0,"x 2, used in the torque limit, probably a torque request from the transmission",FFFF646C,"emulator, meaning uncertain"
+receives,421,,1,"x 100 / 255 %, lowers engine torque through ignition, probably a torque reduction",FFFF6470,"emulator, meaning uncertain"
+receives,421,,2,"x 64, stored but no reader found",FFFF6474,emulator
+receives,421,,6-7,"transmission turbine speed in rpm, low byte first",FFFF6478,emulator
+receives,420,,2,"state bits, FFFF6488 among them",FFFF6488,"emulator, meaning unknown"
+receives,420,,4-5,"signed or offset value / 32 (0x5A00 = 720), used by the idle airflow",FFFF6468,"emulator, meaning unknown"
+receives,420,,6,"x 0.3, stored but no reader found",FFFF6464,emulator
+receives,422,,7,"x 4 (0x5A = 360), used by the idle speed target",FFFF647C,"emulator, meaning unknown"
+receives,501,,3,"x 1.6 (0x5A = 144), used where the throttle control handles a torque request from outside, probably that request",FFFF6504,"emulator, meaning uncertain"
+receives,512,,1,"0x5A makes the cruise control see vehicle speed 0, probably state bits",FFFF6698,"emulator, meaning uncertain"
+receives,512,,2-3,"vehicle speed x 0.05625 km/h, low byte first",FFFF6508,emulator
+receives,513,,0-1,"wheel speed x 0.05625 km/h, low byte first, wheel unknown",FFFF650C,emulator
+receives,513,,2-3,"wheel speed, same scaling, wheel unknown",FFFF6510,emulator
+receives,513,,4-5,"wheel speed, same scaling, wheel unknown",FFFF6514,emulator
+receives,513,,6-7,"wheel speed, same scaling, wheel unknown",FFFF6518,emulator
+receives,514,,0,"switch bits, among them air conditioning",FFFF64C1,"emulator, meaning uncertain"
+receives,514,,2,"x 0.5 - 40, used by the radiator fans, probably a temperature",FFFF64B8,"emulator, meaning uncertain"
+receives,514,,4-5,"fuel level sensor (SSM 10D reads it), low byte first",FFFF64BC,emulator + SSM table
+receives,514,,6,"SI-DRIVE button; result in FFFF659B: 1 = S, 2 = S#, 3 = I",FFFF64D1,emulator
+receives,515,,,no reaction found,,emulator
+receives,520,,,no reaction found,,emulator
+receives,620,,0-7,"copied to RAM, use not found",FFFF64C9,emulator
+receives,003,,,"mailbox on both CAN channels, meaning unknown",,emulator

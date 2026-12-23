@@ -1,0 +1,13 @@
+words (hex),meaning,RAM (FFFFxxxx),functions,evidence
+00 02 04,"block of 3 words (6 bytes) used by the program part that talks over SCI4, probably the immobiliser",7FBC-7FC1,"read 44D7C, write 44904",code + emulator
+06 08 0A,second copy of 00 02 04,7FBC-7FC1,"read 44D7C, write 44904",code + emulator
+0C 0E 10,third copy of 00 02 04,7FBC-7FC1,"read 44D7C, write 44904",code + emulator
+12 14 16,"state of that block, three copies",7FC4,"read 44D7C, write 44904",code + emulator
+18-20,"VIN, first copy, 17 characters and a zero",2004,,emulator: a test VIN written here comes back over OBD 09 02
+21-29,"VIN, second copy",2016,,emulator
+2A-32,"VIN, third copy",2028,,emulator
+33 34 35,"one word, three copies",2F20,2D1CC 2D2CA,code
+36-73,"stored fault and learned data, 62 words","7028, 70A6",2C1E0 2C242 write 2C608,code + emulator
+74,checksum of 36-73,,2C738 2C7C8,code + emulator
+7B 7C 7D,"one word, three copies, meaning unknown",2F10,2CD80 2CE94 2CFF8 2C914,code
+others,not read during start-up; not identified,,,emulator

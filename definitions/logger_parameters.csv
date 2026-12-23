@@ -1,0 +1,39 @@
+id,protocol,address,bytes,name,expression,unit,format,gauge_min,gauge_max,gauge_step,description
+P8,SSM,00E,2,Engine Speed,x*0.25,rpm,0,0,8000,1000,Engine speed
+P9,SSM,010,1,Vehicle Speed,x,km/h,0,0,260,20,Vehicle speed
+U101,SSM,029,1,Accelerator Pedal,x*100/255,%,0.0,0,100,10,Accelerator pedal position
+P13,SSM,015,1,Throttle Opening,x*100/255,%,0.0,0,100,10,100 % = 80 degrees
+P12,SSM,013,2,Mass Airflow,x*0.01,g/s,0.00,0,300,50,Airflow after the sensor scaling
+P18,SSM,01D,1,MAF Sensor Voltage,x*0.02,V,0.00,0,5,1,Mass airflow sensor voltage
+U102,SSM,00D,1,Manifold Absolute Pressure,x,kPa,0,0,110,10,Manifold absolute pressure
+P24,SSM,023,1,Atmospheric Pressure,x,kPa,0,50,110,10,Atmospheric pressure
+U103,SSM,046,1,Lambda Bank 1 (SSM),x/128,lambda,0.000,0.7,1.4,0.1,Front oxygen sensor; the OBD value (PID 34) has a finer resolution
+U104,SSM,047,1,Lambda Bank 2 (SSM),x/128,lambda,0.000,0.7,1.4,0.1,Front oxygen sensor; the OBD value (PID 38) has a finer resolution
+P3,SSM,009,1,AF Correction Bank 1,x*100/128-100,%,0.0,-30,30,10,Short term fuel correction
+P4,SSM,00A,1,AF Learning Bank 1,x*100/128-100,%,0.0,-30,30,10,Long term fuel correction
+U105,SSM,00B,1,AF Correction Bank 2,x*100/128-100,%,0.0,-30,30,10,Short term fuel correction
+U106,SSM,00C,1,AF Learning Bank 2,x*100/128-100,%,0.0,-30,30,10,Long term fuel correction
+U107,SSM,020,1,Injector Pulse Width Bank 1,x*0.256,ms,0.00,0,30,5,Injector pulse width
+U108,SSM,021,1,Injector Pulse Width Bank 2,x*0.256,ms,0.00,0,30,5,Injector pulse width
+U109,SSM,011,1,Ignition Timing,x*0.5-64,deg,0.0,-20,60,10,Ignition timing before top dead center
+U110,SSM,0F9,1,IAM,x/16,multiplier,0.00,0,1,0.1,Ignition advance multiplier: 1 = full advance; lower after knock
+U111,SSM,028,1,Knock Correction Advance,x*0.5-64,deg,0.0,-20,20,5,Advance from the knock map plus the stored fine learning
+U112,SSM,199,1,Fine Knock Learning,x*0.25-32,deg,0.00,-10,5,1,Stored fine knock learning applied now
+U113,SSM,11E,1,Valve Lift State,x,state,0,0,3,1,1 = low lift; 3 = high lift
+U114,SSM,03C,1,AVCS Angle Bank 1,x-50,deg,0,-10,60,10,Measured intake cam advance
+U115,SSM,03D,1,AVCS Angle Bank 2,x-50,deg,0,-10,60,10,Measured intake cam advance
+U116,SSM,03E,1,AVCS Valve Duty Bank 1,x*100/255,%,0.0,0,100,10,Cam control valve duty
+U117,SSM,03F,1,AVCS Valve Duty Bank 2,x*100/255,%,0.0,0,100,10,Cam control valve duty
+P2,SSM,008,1,Coolant Temperature,x-40,C,0,-40,120,20,Engine coolant temperature
+U118,SSM,113,1,Oil Temperature,x-40,C,0,-40,150,20,Engine oil temperature
+P11,SSM,012,1,Intake Air Temperature,x-40,C,0,-40,100,20,Intake air temperature
+P17,SSM,01C,1,Battery Voltage,x*0.08,V,0.0,8,16,1,Battery voltage
+U119,SSM,016,2,Rear O2 Voltage Bank 1,x*0.005,V,0.000,0,1,0.1,Rear oxygen sensor voltage
+U120,SSM,01A,2,Rear O2 Voltage Bank 2,x*0.005,V,0.000,0,1,0.1,Rear oxygen sensor voltage
+PID12,OBD,0C,2,Engine Speed (OBD),x*0.25,rpm,0,0,8000,1000,Mode 01 PID 0C
+PID13,OBD,0D,1,Vehicle Speed (OBD),x,km/h,0,0,260,20,Mode 01 PID 0D
+PID16,OBD,10,2,Mass Airflow (OBD),x*0.01,g/s,0.00,0,300,50,Mode 01 PID 10
+PID14,OBD,0E,1,Ignition Timing (OBD),x*0.5-64,deg,0.0,-20,60,10,Mode 01 PID 0E
+PID68,OBD,44,2,Commanded Lambda (OBD),x/32768,lambda,0.000,0.7,1.4,0.1,Mode 01 PID 44; target mixture including open loop enrichment. This ECU answers with 2 bytes; FastECU expects 4 and may skip it
+PID52,OBD,34,4,Lambda Bank 1 (OBD),x/2147483648,lambda,0.000,0.7,1.4,0.1,Mode 01 PID 34; the first two bytes are lambda and the other two the sensor current
+PID56,OBD,38,4,Lambda Bank 2 (OBD),x/2147483648,lambda,0.000,0.7,1.4,0.1,Mode 01 PID 38; the first two bytes are lambda and the other two the sensor current

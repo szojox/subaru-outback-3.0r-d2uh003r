@@ -1,0 +1,18 @@
+# No ROM or EEPROM dumps in this repository: they are copyrighted, and an EEPROM dump holds the VIN and immobiliser data
+*.bin
+*.BIN
+*.hex
+*.srf
+
+# build output
+emulator/out/
+emulator/obj/
+emulator/bin/
+logger/*.exe
+logger/logger.ini
+logger/test/out/
+__pycache__/
+
+# recorded logs
+*.log
+logs/

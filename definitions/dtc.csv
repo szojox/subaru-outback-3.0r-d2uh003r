@@ -1,0 +1,214 @@
+index,code,description (FreeSSM),enabled in stock ROM,record address,record type byte,trip bytes,RAM: fault present,RAM: test not finished,RAM: stored,mask,"SSM addresses (current, stored)",extra condition,set or cleared by,other functions that read the record
+0,P0335,Crankshaft Position Sensor A Circuit Malfunction,yes,8BED0,00,01 01,9AEA,9B28,3394,01,08E 0AE,,6263E,1AD8E 5885A 64A80 64EB0 69D28 6A576 71814 71A64 +42
+1,P0336,Crankshaft Position Sensor A Range/Performance Problem,no,8BEE4,00,01 02,9AEA,9B28,3394,04,08E 0AE,,,64EB0
+2,P0341,Camshaft Position Sensor A Circuit Range/Performance,no,8BEF8,00,01 02,9AEA,9B28,3394,08,08E 0AE,,,
+3,P0340,Camshaft Position Sensor A Circuit,no,8BF0C,00,01 01,9AEA,9B28,3394,10,08E 0AE,,,
+4,P0604,Internal Control Module Random Access Memory Error,yes,8BF20,00,01 01,9AEA,9B28,3394,40,08E 0AE,,67B38 877A4,
+5,P0102,Mass or Volume Air Flow Circuit Low,yes,8BF34,00,01 01,9AEB,9B29,3396,01,08F 0AF,,5F96C,64EB0
+6,P0103,Mass or Volume Air Flow Circuit High,yes,8BF48,00,01 01,9AEB,9B29,3396,02,08F 0AF,,5F8F2,64EB0
+7,P0500,Vehicle Speed Sensor,yes,8BF5C,00,01 01,9AEB,9B29,3396,10,08F 0AF,,7B942,64EB0
+8,P0332,Knock Sensor 2 Circuit Malfunction (Low Input),yes,8BF70,00,01 01,9AEB,9B29,3396,40,08F 0AF,,760B6,64EB0
+9,P0333,Knock Sensor 2 Circuit Malfunction (High Input),yes,8BF84,00,01 01,9AEB,9B29,3396,80,08F 0AF,,75FF2,64EB0
+10,P0327,Knock Sensor 1 Circuit Malfunction (Low Input),yes,8BF98,00,01 01,9AEC,9B2A,3398,04,090 0B0,,760B6,64EB0
+11,P0328,Knock Sensor 1 Circuit Malfunction (High Input),yes,8BFAC,00,01 01,9AEC,9B2A,3398,08,090 0B0,,75FF2,64EB0
+12,P0122,Throttle Position Sensor Low Input,yes,8BFC0,00,01 01,9AEC,9B2A,3398,10,090 0B0,,67B38,
+13,P0123,Throttle Position Sensor High Input,yes,8BFD4,00,01 01,9AEC,9B2A,3398,20,090 0B0,,67B38,
+14,P0117,Engine Coolant Temperature Sensor Circuit Low Input,yes,8BFE8,00,01 01,9AED,9B2B,339A,01,091 0B1,,7ABB0,64EB0
+15,P0118,Engine Coolant Temperature Sensor Circuit High Input,yes,8BFFC,00,01 01,9AED,9B2B,339A,02,091 0B1,,7AB36,64EB0
+16,P0464,Fuel Level Sensor Circuit Intermittent,no,8C010,00,01 02,9AED,9B2B,339A,04,091 0B1,,,
+17,P0125,Insufficient Coolant Temperature for Closed Loop Fuel Control,yes,8C024,00,01 02,9AED,9B2B,339A,08,091 0B1,,7AA72,64EB0 7AA08
+18,P0462,Fuel Level Sensor Circuit Low Input,yes,8C038,00,01 02,9AED,9B2B,339A,10,091 0B1,,6913A,
+19,P0463,Fuel Level Sensor Circuit High Input,yes,8C04C,00,01 02,9AED,9B2B,339A,20,091 0B1,,69096,
+20,P0461,Fuel Level Sensor Performance Problem,no,8C060,00,01 02,9AED,9B2B,339A,40,091 0B1,,,
+21,P0350,Ignition Coil Primary/Secondary Circuit,no,8C074,00,01 01,9AEE,9B2C,339C,20,092 0B2,,,
+22,P1518,Starter Switch Circuit Low Input,yes,8C088,00,01 01,9AEE,9B2C,339C,40,092 0B2,2C020,7A12A,
+23,P0512,Starter Switch Circuit High Input,yes,8C09C,00,01 01,9AEE,9B2C,339C,80,092 0B2,2C034,7A01A,64EB0
+24,P0452,Fuel Tank Pressure Sensor Circuit Low Input,no,8C0B0,00,01 01,9AEF,9B2D,339E,01,093 0B3,,,64EB0
+25,P0453,Fuel Tank Pressure Sensor Circuit High Input,no,8C0C4,00,01 01,9AEF,9B2D,339E,02,093 0B3,,,64EB0
+26,P0451,Fuel Tank Pressure Sensor Performance Problem,no,8C0D8,00,01 02,9AEF,9B2D,339E,08,093 0B3,,,64EB0
+27,P0851,Neutral Switch Input Circuit Low,no,8C0EC,00,01 02,9AF0,9B2E,33A0,08,094 0B4,2BF3C,,
+28,P0182,Fuel Temperature Sensor A Circuit Low Input,no,8C100,00,01 01,9AF0,9B2E,33A0,10,094 0B4,,,
+29,P0183,Fuel Temperature Sensor A Circuit High Input,no,8C114,00,01 01,9AF0,9B2E,33A0,20,094 0B4,,,
+30,P0181,Fuel Temperature Sensor A Performance Problem,no,8C128,00,01 02,9AF0,9B2E,33A0,40,094 0B4,,,
+31,P0852,Neutral Switch Input Circuit High,no,8C13C,00,01 02,9AF0,9B2E,33A0,80,094 0B4,2BF42,,
+32,P1492,EGR Solenoid Valve Signal #1 Circuit Malfunction (Low Input),yes,8C150,00,01 01,9AF2,9B30,33A4,01,096 0B6,,63ADE,64A80 64EB0
+33,P1493,EGR Solenoid Valve Signal #1 Circuit Malfunction (High Input),yes,8C164,00,01 01,9AF2,9B30,33A4,02,096 0B6,,63ADE,64EB0
+34,P1494,EGR Solenoid Valve Signal #2 Circuit Malfunction (Low Input),yes,8C178,00,01 01,9AF2,9B30,33A4,04,096 0B6,,63ADE,64A80 64EB0
+35,P1495,EGR Solenoid Valve Signal #2 Circuit Malfunction (High Input),yes,8C18C,00,01 01,9AF2,9B30,33A4,08,096 0B6,,63ADE,64A80 64EB0
+36,P1496,EGR Solenoid Valve Signal #3 Circuit Malfunction (Low Input),yes,8C1A0,00,01 01,9AF2,9B30,33A4,10,096 0B6,,63ADE,64A80 64EB0
+37,P1497,EGR Solenoid Valve Signal #3 Circuit Malfunction (High Input),yes,8C1B4,00,01 01,9AF2,9B30,33A4,20,096 0B6,,63ADE,64A80 64EB0
+38,P1498,EGR Solenoid Valve Signal #4 Circuit Malfunction (Low Input),yes,8C1C8,00,01 01,9AF2,9B30,33A4,40,096 0B6,,63ADE,64A80 64EB0
+39,P1499,EGR Solenoid Valve Signal #4 Circuit Malfunction (High Input),yes,8C1DC,00,01 01,9AF2,9B30,33A4,80,096 0B6,,63ADE,64A80 64EB0
+40,P0506,Idle Control System RPM Lower Than Expected,no,8C1F0,00,01 02,9AF4,9B32,33A8,08,098 0B8,,,64EB0
+41,P0507,Idle Control System RPM Higher Than Expected,no,8C204,00,01 02,9AF4,9B32,33A8,10,098 0B8,,,64EB0
+42,P0691,Cooling Fan Relay 1 Circuit Low,yes,8C218,00,01 02,9AF5,9B33,33AA,04,099 0B9,,68E7A,
+43,P0692,Cooling Fan Relay 1 Circuit High,yes,8C22C,00,01 02,9AF5,9B33,33AA,08,099 0B9,,68FD0,
+44,P0483,Cooling Fan Rationality Check Malfunction,no,8C240,00,01 02,9AF5,9B33,33AA,40,099 0B9,,,
+45,P0011,A Camshaft Position System Performance (Bank 1),yes,8C254,00,01 02,9AF6,9B34,33AC,04,09A 0BA,,,64EB0 7B664
+46,P0021,A Camshaft Position System Performance (Bank 2),yes,8C268,00,01 02,9AF6,9B34,33AC,08,09A 0BA,,,64EB0 7B664
+47,P1400,Fuel Tank Pressure Control Solenoid Valve Circuit Low,no,8C27C,00,01 02,9AF6,9B34,33AC,10,09A 0BA,,,
+48,P1420,Fuel Tank Pressure Control Solenoid Valve Circuit High,no,8C290,00,01 02,9AF6,9B34,33AC,20,09A 0BA,,,
+49,P0458,Canister Purge Control (CPC) Solenoid Valve Circuit Low,yes,8C2A4,00,01 02,9AF6,9B34,33AC,40,09A 0BA,,6244C,
+50,P0459,Canister Purge Control (CPC) Solenoid Valve Circuit High,yes,8C2B8,00,01 02,9AF6,9B34,33AC,80,09A 0BA,,6250E,
+51,P1443,Ventilation Control Solenoid Valve Function Problem,no,8C2CC,00,01 01,9AF7,9B35,33AE,04,09B 0BB,,,64EB0
+52,P0447,Evaporative Emission Control System Ventilation Control Circuit Open,no,8C2E0,00,01 01,9AF7,9B35,33AE,40,09B 0BB,,,64EB0
+53,P0448,Evaporative Emission Control System Ventilation Control Circuit Short,no,8C2F4,00,01 01,9AF7,9B35,33AE,80,09B 0BB,,,64EB0
+54,P0133,O2 Sensor Circuit Slow Response (Bank 1 Sensor 1),yes,8C308,00,00 02,9AFB,9B39,33B6,01,09F 0BF,,,5E3B4 5E6E0 5EBF8 64EB0 6B740 6BB6C 72274
+55,P0139,O2 Sensor Circuit Slow Response (Bank 1 Sensor 2),no,8C31C,00,00 02,9AFB,9B39,33B6,04,09F 0BF,,,64EB0 7FB16
+56,P1152,O2 Sensor Circuit Range/Performance (Low) (Bank 1 Sensor 1),no,8C330,00,01 02,9AFB,9B39,33B6,10,09F 0BF,,,64EB0 7CEDC 7D898 7E55C
+57,P1153,O2 Sensor Circuit Range/Performance (High) (Bank 1 Sensor 1),no,8C344,00,01 02,9AFB,9B39,33B6,20,09F 0BF,,,64EB0 72274 7CEDC 7D898 7E55C
+58,P0174,System Too Lean (Bank 2),yes,8C358,03,00 02,9AFB,9B39,33B6,40,09F 0BF,,,64EB0 7F7A6 84ADC 87E4A
+59,P0175,System Too Rich (Bank 2),yes,8C36C,03,00 02,9AFB,9B39,33B6,80,09F 0BF,,,64EB0 7F7A6 83026 84ADC 87E4A
+60,P0420,Catalyst System Efficiency Below Threshold,yes,8C380,00,00 02,9AFC,9B3A,33B8,01,0A0 0C0,,6C780,6BF86 6C94C 6CD58
+61,P0442,Evaporative Emission Control System Leak Detected (Small Leak),no,8C394,00,00 02,9AFC,9B3A,33B8,02,0A0 0C0,,,
+62,P0456,Evaporative Emission Control System Leak Detected (Very Small Leak),no,8C3A8,00,00 02,9AFC,9B3A,33B8,08,0A0 0C0,,,7CEDC 7FB16
+63,P0400,Exhaust Gas Recirculation (EGR) System Malfunction,yes,8C3BC,00,00 02,9AFC,9B3A,33B8,10,0A0 0C0,,64A80,64598 64CE0 64EB0
+64,P0171,System Too Lean (Bank 1),yes,8C3D0,03,00 02,9AFC,9B3A,33B8,40,0A0 0C0,,,64EB0 84ADC 87D98
+65,P0172,System Too Rich (Bank 1),yes,8C3E4,03,00 02,9AFC,9B3A,33B8,80,0A0 0C0,,,64EB0 7F7A6 83026 83294 84ADC 87D98
+66,P0301,Cylinder 1 Misfire Detected,yes,8C3F8,00,00 02,9AFD,9B3B,33BA,01,0A1 0C1,,,84ADC 86148
+67,P0302,Cylinder 2 Misfire Detected,yes,8C40C,00,00 02,9AFD,9B3B,33BA,02,0A1 0C1,,,84ADC 86148
+68,P0303,Cylinder 3 Misfire Detected,yes,8C420,00,00 02,9AFD,9B3B,33BA,04,0A1 0C1,,,84ADC 86148
+69,P0304,Cylinder 4 Misfire Detected,yes,8C434,00,00 02,9AFD,9B3B,33BA,08,0A1 0C1,,,84ADC 86148
+70,P0305,Cylinder 5 Misfire Detected,yes,8C448,00,00 02,9AFD,9B3B,33BA,10,0A1 0C1,,,84ADC 86148
+71,P0306,Cylinder 6 Misfire Detected,yes,8C45C,00,00 02,9AFD,9B3B,33BA,20,0A1 0C1,,,84ADC 86148
+72,P0457,Evaporative Emission Control System Leak Detected (Fuel Cap Loose/Off),no,8C470,00,00 02,9AFD,9B3B,33BA,80,0A1 0C1,,,7CEDC 7D898 7FB16
+73,,placeholder,yes,8C484,02,00 02,9AFE,9B3C,33BC,01,0A2 0C2,,71B88,64EB0 73530 73980 73BAC 7F7A6 82E34 8385E 83AEC +1
+74,,placeholder,yes,8C498,01,00 02,9AFE,9B3C,33BC,02,,,71584 71814,64EB0 7341C 736AE 738E4 82E34 837DC 83904 83AEC +1
+75,P0137,O2 Sensor Circuit Low Voltage (Bank 1 Sensor 2),no,8C4AC,00,01 02,9AFF,9B3D,33BE,01,0A3 0C3,,,64EB0 7E55C
+76,P0131,O2 Sensor Circuit Low Voltage (Bank 1 Sensor 1),yes,8C4C0,00,01 01,9AFF,9B3D,33BE,04,0A3 0C3,,,64EB0 72274 7D898
+77,P0151,O2 Sensor Circuit Low Voltage (Bank 2 Sensor 1),yes,8C4D4,00,01 01,9AFF,9B3D,33BE,08,0A3 0C3,,,64EB0 72274 7D898
+78,P0132,O2 Sensor Circuit High Voltage (Bank 1 Sensor 1),yes,8C4E8,00,01 01,9AFF,9B3D,33BE,10,0A3 0C3,,,64EB0 72274 7D898
+79,P0152,O2 Sensor Circuit High Voltage (Bank 2 Sensor 1),yes,8C4FC,00,01 01,9AFF,9B3D,33BE,20,0A3 0C3,,,64EB0 72274 7D898
+80,P0138,O2 Sensor Circuit High Voltage (Bank 1 Sensor 2),no,8C510,00,01 02,9AFF,9B3D,33BE,40,0A3 0C3,,,64EB0 7CEDC 7D898 7E55C
+81,P0153,O2 Sensor Circuit Slow Response (Bank 2 Sensor 1),yes,8C524,00,00 02,9AFF,9B3D,33BE,80,0A3 0C3,,,5E3B4 5E6E0 5EBF8 64EB0 6B740 6BB6C 72274 7CEDC +3
+82,P0112,Intake Air Temperature Sensor Circuit Malfunction (Low Input),yes,8C538,00,01 01,9B00,9B3E,33C0,01,0A4 0C4,,7A3A0,64EB0
+83,P0113,Intake Air Temperature Sensor Circuit Malfunction (High Input),yes,8C54C,00,01 01,9B00,9B3E,33C0,02,0A4 0C4,,7A326,64EB0
+84,P0111,Intake Air Temperature Sensor Range/Performance Problem,no,8C560,00,01 02,9B00,9B3E,33C0,04,0A4 0C4,,,64EB0
+85,P0038,HO2S Heater Control Circuit High (Bank 1 Sensor 2),yes,8C574,00,01 02,9B00,9B3E,33C0,10,0A4 0C4,,,64EB0 7D898
+86,P0032,HO2S Heater Control Circuit High (Bank 1 Sensor 1),yes,8C588,00,01 01,9B00,9B3E,33C0,20,0A4 0C4,,,64EB0
+87,P0037,HO2S Heater Control Circuit Low (Bank 1 Sensor 2),yes,8C59C,00,01 02,9B00,9B3E,33C0,40,0A4 0C4,,,64EB0 7CEDC 7E1A2
+88,P0031,HO2S Heater Control Circuit Low (Bank 1 Sensor 1),yes,8C5B0,00,01 01,9B00,9B3E,33C0,80,0A4 0C4,,,64EB0 72274 7CEDC 7D898 7E1A2
+89,P0107,Pressure Sensor Circuit Low Input,yes,8C5C4,00,01 01,9B01,9B3F,33C2,10,,,78A02,64EB0
+90,P0108,Pressure Sensor Circuit High Input,yes,8C5D8,00,01 01,9B01,9B3F,33C2,20,,,7898A,64EB0
+91,P1154,O2 Sensor Circuit Range/Performance (Low) (Bank 2 Sensor 1),no,8C5EC,00,01 02,9B03,9B41,33C6,10,0A7 0C7,,,64EB0 72274 7CEDC 7D898 7E55C
+92,P1155,O2 Sensor Circuit Range/Performance (High) (Bank 2 Sensor 1),no,8C600,00,01 02,9B03,9B41,33C6,20,0A7 0C7,,,64EB0 72274 7CEDC 7D898 7E55C
+93,P0052,HO2S Heater Control Circuit High (Bank 2 Sensor 1),yes,8C614,00,01 01,9B03,9B41,33C6,40,0A7 0C7,,,64EB0 72274 7CEDC 7D898 7E1A2
+94,P0051,HO2S Heater Control Circuit Low  (Bank 2 Sensor 1),yes,8C628,00,01 01,9B03,9B41,33C6,80,0A7 0C7,,,64EB0 72274 7CEDC 7D898 7E1A2
+95,P0128,Coolant Thermostat,no,8C63C,00,01 02,9B04,9B42,33C8,01,0A8 0C8,,,
+96,P1491,Positive Crankcase Ventilation (PCV) Function Problem (Blow-by),no,8C650,00,01 01,9B04,9B42,33C8,02,0A8 0C8,,,
+97,P1560,Back-up Voltage Circuit Malfunction,yes,8C664,00,01 01,9B05,9B43,33CA,08,0A9 0C9,,6168C,
+98,P0562,System Voltage Low,no,8C678,00,01 01,9B05,9B43,33CA,40,0A9 0C9,,,
+99,P0563,System Voltage High,no,8C68C,00,01 01,9B05,9B43,33CA,80,0A9 0C9,,,
+100,P0245,Turbocharger Wastegate Solenoid A Low,no,8C6A0,00,01 01,9B06,9B44,33CC,01,0AA 0CA,,,
+101,P0246,Turbocharger Wastegate Solenoid A High,no,8C6B4,00,01 01,9B06,9B44,33CC,02,0AA 0CA,,,
+102,P0244,Turbocharger Wastegate Solenoid A Range/Performance (High Input),no,8C6C8,00,01 01,9B06,9B44,33CC,08,0AA 0CA,,,
+103,P0261,Fuel Injector Cylinder #1 Circuit Low,no,8C6DC,00,01 01,9B08,9B46,33D0,10,0AC 0CC,,,
+104,P0264,Fuel Injector Cylinder #2 Circuit Low,no,8C6F0,00,01 01,9B08,9B46,33D0,20,0AC 0CC,,,
+105,P0267,Fuel Injector Cylinder #3 Circuit Low,no,8C704,00,01 01,9B08,9B46,33D0,40,0AC 0CC,,,
+106,P0270,Fuel Injector Cylinder #4 Circuit Low,no,8C718,00,01 01,9B08,9B46,33D0,80,0AC 0CC,,,
+107,P0545,Exhaust Gas Temperature Sensor Circuit Malfunction (Low Input),no,8C72C,00,01 01,9B09,9B47,33D2,01,0AD 0CD,,,
+108,P0546,Exhaust Gas Temperature Sensor Circuit Malfunction (High Input),no,8C740,00,01 01,9B09,9B47,33D2,02,0AD 0CD,,,
+109,P1312,Exhaust Gas Temperature Sensor Malfunction,no,8C754,00,01 01,9B09,9B47,33D2,04,0AD 0CD,,,
+110,P1544,Exhaust Gas Temperature Too High,no,8C768,00,01 01,9B09,9B47,33D2,08,0AD 0CD,,,
+111,P0502,Vehicle Speed Sensor Low Input,no,8C77C,00,01 01,9B11,9B4F,33E2,01,126 12E,,,
+112,P0230,Fuel Pump Controller,yes,8C790,00,01 02,9B11,9B4F,33E2,02,126 12E,,69350,
+113,P0068,Manifold Pressure Sensor Range/Performance,no,8C7A4,00,01 02,9B11,9B4F,33E2,08,126 12E,,,64EB0
+114,P0519,Idle Control System Malfunction (Fail-safe),yes,8C7B8,00,01 01,9B11,9B4F,33E2,20,126 12E,,75E4E,64EB0
+115,P0101,Mass or Volume Air Flow Circuit Range/Performance (High),no,8C7CC,00,01 02,9B11,9B4F,33E2,80,,,,64EB0
+116,P0154,O2 Sensor Circuit Open (Bank 2 Sensor 1),yes,8C7E0,00,01 01,9B12,9B50,33E4,01,127 12F,,,64EB0 7D898
+117,P0134,O2 Sensor Circuit Open (Bank 1 Sensor 1),yes,8C7F4,00,01 01,9B12,9B50,33E4,02,127 12F,,,64EB0
+118,P0050,O2 Sensor Heater Circuit Range/Performance (Bank 2 Sensor 1),yes,8C808,00,00 02,9B12,9B50,33E4,10,127 12F,,,64EB0 72274 7CEDC 7D898 7E1A2 7FB16
+119,P0030,O2 Sensor Heater Circuit Range/Performance (Bank 1 Sensor 1),yes,8C81C,00,00 02,9B12,9B50,33E4,20,127 12F,,,64EB0 72274 7CEDC 7D898 7E1A2
+120,P0503,Vehicle Speed Sensor High Speed,no,8C830,00,01 01,9B12,9B50,33E4,80,127 12F,,,
+121,P0159,O2 Sensor Circuit Slow Response (Bank 2 Sensor 2),no,8C844,00,00 02,9B13,9B51,33E6,08,128 130,,,64EB0 7CEDC 7D898 7FB16
+122,P0057,HO2S Heater Control Circuit Low (Bank 2 Sensor 2),yes,8C858,00,01 02,9B14,9B52,33E8,01,129 131,,,64EB0 7CEDC 7D898 7E1A2
+123,P0058,HO2S Heater Control Circuit High (Bank 2 Sensor 2),yes,8C86C,00,01 02,9B14,9B52,33E8,02,129 131,,,64EB0 7CEDC 7D898 7E1A2
+124,P0157,O2 Sensor Circuit Low Voltage (Bank 2 Sensor 2),no,8C880,00,01 02,9B14,9B52,33E8,10,129 131,,,64EB0 7CEDC 7D898 7E55C
+125,P0158,O2 Sensor Circuit High Voltage (Bank 2 Sensor 2),no,8C894,00,01 02,9B14,9B52,33E8,20,129 131,,,64EB0 7CEDC 7D898 7E55C
+126,P2109,Throttle Angle Sensor Closed Position Error,yes,8C8A8,00,02 01,9B15,9B53,33EA,01,12A 132,,67B38,
+127,P0222,Throttle Position Sensor B Low Input,yes,8C8BC,00,01 01,9B16,9B54,33EC,01,150 155,,67B38,
+128,P0223,Throttle Position Sensor B High Input,yes,8C8D0,00,01 01,9B16,9B54,33EC,02,150 155,,67B38,
+129,P1160,Return Spring Failure,yes,8C8E4,00,03 01,9B16,9B54,33EC,04,150 155,,67B38,
+130,P2102,Throttle Control Motor Circuit Low Input,yes,8C8F8,00,01 01,9B16,9B54,33EC,08,150 155,,67B38,
+131,P2103,Throttle Control Motor Circuit High Input,yes,8C90C,00,04 01,9B16,9B54,33EC,10,150 155,,67B38,
+132,P2101,Throttle Control Motor Circuit Range/Performance,yes,8C920,00,01 01,9B16,9B54,33EC,20,150 155,,67B38,
+133,P2096,Post Catalyst Fuel Trim System Too Lean (Bank 1),no,8C934,04,00 02,9B16,9B54,33EC,40,150 155,,,7F7A6 84ADC 88056
+134,P0638,Throttle Control Circuit Range/Performance Problem,yes,8C948,00,01 01,9B16,9B54,33EC,80,150 155,,67B38,
+135,P0607,Throttle Control System Circuit Range/Performance,yes,8C95C,00,01 01,9B17,9B55,33EE,01,151 156,,67B38,
+136,P2138,Accelerator Position Sensor Circuit Range/Performance,yes,8C970,00,01 01,9B17,9B55,33EE,02,151 156,,67B38,
+137,P2127,Accelerator Position Sensor E Low Input,yes,8C984,00,01 01,9B17,9B55,33EE,04,151 156,,67B38,
+138,P2128,Accelerator Position Sensor E High Input,yes,8C998,00,01 01,9B17,9B55,33EE,08,151 156,,67B38,
+139,P2122,Accelerator Position Sensor D Low Input,yes,8C9AC,00,01 01,9B17,9B55,33EE,10,151 156,,67B38,
+140,P2123,Accelerator Position Sensor D High Input,yes,8C9C0,00,01 01,9B17,9B55,33EE,20,151 156,,67B38,
+141,P2135,Throttle Position Sensor Circuit Range/Performance,yes,8C9D4,00,01 01,9B17,9B55,33EE,40,151 156,,67B38,
+142,P2097,Post Catalyst Fuel Trim System Too Rich (Bank 1),no,8C9E8,04,00 02,9B17,9B55,33EE,80,151 156,,,7F7A6 83470 84ADC 88056
+143,P0600,Improper CAN Communication,yes,8C9FC,00,01 01,9B18,9B56,33F0,01,152 157,,61EFC,29FDC 64EB0
+144,P0390,Camshaft Position Sensor B Circuit (Bank 2),no,8CA10,00,01 01,9B18,9B56,33F0,02,,,,
+145,P0365,Camshaft Position Sensor B Circuit (Bank 1),no,8CA24,00,01 01,9B18,9B56,33F0,04,,,,
+146,P0345,Camshaft Position Sensor A Circuit (Bank 2),yes,8CA38,00,01 01,9B18,9B56,33F0,08,,,7AE24,64EB0
+147,P0340,Camshaft Position Sensor A Circuit,yes,8CA4C,00,01 01,9B18,9B56,33F0,10,,,7AE24,64EB0
+148,P0605,Internal Control Module Read Only Memory Error,yes,8CA60,00,01 01,9B18,9B56,33F0,20,152 157,,67B38,
+149,P2095,OCV Solenoid Valve Signal B Circuit Short (Bank 2),no,8CA74,00,01 01,9B19,9B57,33F2,01,153 158,,,
+150,P2094,OCV Solenoid Valve Signal B Circuit Open (Bank 2),no,8CA88,00,01 01,9B19,9B57,33F2,02,153 158,,,
+151,P2091,OCV Solenoid Valve Signal B Circuit Short (Bank 1),no,8CA9C,00,01 01,9B19,9B57,33F2,04,153 158,,,
+152,P2090,OCV Solenoid Valve Signal B Circuit Open (Bank 1),no,8CAB0,00,01 01,9B19,9B57,33F2,08,153 158,,,
+153,P2093,OCV Solenoid Valve Signal A Circuit Short (Bank 2),yes,8CAC4,00,01 01,9B19,9B57,33F2,10,153 158,,6AB04,64EB0
+154,P2092,OCV Solenoid Valve Signal A Circuit Open (Bank 2),yes,8CAD8,00,01 01,9B19,9B57,33F2,20,153 158,,6A8D2,64EB0
+155,P2089,OCV Solenoid Valve Signal A Circuit Short (Bank 1),yes,8CAEC,00,01 01,9B19,9B57,33F2,40,153 158,,6AB04,64EB0
+156,P2088,OCV Solenoid Valve Signal A Circuit Open (Bank 1),yes,8CB00,00,01 01,9B19,9B57,33F2,80,153 158,,6A8D2,64EB0
+157,P0197,Oil Temperature Sensor Circuit Malfunction (Low),yes,8CB14,00,01 01,9B1A,9B58,33F4,01,154 159,,7A4D2,64EB0
+158,P2099,Post Catalyst Fuel Trim System Too Rich (Bank 2),no,8CB28,04,00 02,9B1A,9B58,33F4,20,154 159,,,7F7A6 83470 84ADC 88108
+159,P2098,Post Catalyst Fuel Trim System Too Lean (Bank 2),no,8CB3C,04,00 02,9B1A,9B58,33F4,40,154 159,,,7F7A6 84ADC 88108
+160,P0700,Request AT Malfunction Indicator Light (MIL) On,yes,8CB50,00,01 01,9B1A,9B58,33F4,80,154 159,,614AC,
+161,P0028,OSV Solenoid Valve (Left) Malfunction,yes,8CB64,00,01 01,9B1B,9B59,33F6,01,160 165,,,64EB0
+162,P0083,OSV Solenoid Valve (Left) Circuit Malfunction (High),yes,8CB78,00,01 01,9B1B,9B59,33F6,02,160 165,,62A6C,64EB0
+163,P0082,OSV Solenoid Valve (Left) Circuit Malfunction (Low),yes,8CB8C,00,01 01,9B1B,9B59,33F6,04,160 165,,6281E,64EB0
+164,P0026,OSV Solenoid Valve (Right) Malfunction,yes,8CBA0,00,01 01,9B1B,9B59,33F6,08,160 165,,,64EB0
+165,P0077,OSV Solenoid Valve (Right) Circuit Malfunction (High),yes,8CBB4,00,01 01,9B1B,9B59,33F6,10,160 165,,62A6C,64EB0
+166,P0076,OSV Solenoid Valve (Right) Circuit Malfunction (Low),yes,8CBC8,00,01 01,9B1B,9B59,33F6,20,160 165,,6281E,64EB0
+167,P0196,Oil Temperature Sensor Circuit Range/Performance Problem,no,8CBDC,00,01 02,9B1B,9B59,33F6,40,160 165,,,64EB0
+168,P0198,Oil Temperature Sensor Circuit Malfunction (High),yes,8CBF0,00,01 01,9B1B,9B59,33F6,80,160 165,,7A45E,64EB0
+169,P2504,Alternator Circuit High,yes,8CC04,00,01 01,9B1C,9B5A,33F8,04,161 166,,606B6,
+170,P2503,Alternator Circuit Low,yes,8CC18,00,01 01,9B1C,9B5A,33F8,08,161 166,,605F2,
+171,P2004,Tumble Generator Valve (TGV) System 1 (Valve Open),no,8CC2C,00,01 01,9B1E,9B5C,33FC,01,163 168,,,
+172,P2006,Tumble Generator Valve (TGV) System 1 (Valve Close),no,8CC40,00,01 01,9B1E,9B5C,33FC,02,163 168,,,
+173,P2005,Tumble Generator Valve (TGV) System 2 (Valve Open),no,8CC54,00,01 01,9B1E,9B5C,33FC,04,163 168,,,
+174,P2007,Tumble Generator Valve (TGV) System 2 (Valve Close),no,8CC68,00,01 01,9B1E,9B5C,33FC,08,163 168,,,
+175,P2227,Atmospheric Pressure Sensor Range/Performance,no,8CC7C,00,01 02,9B1E,9B5C,33FC,10,163 168,,,64EB0
+176,P0126,Water Temperature,no,8CC90,00,01 02,9B1E,9B5C,33FC,20,163 168,,,
+177,P2229,Atmospheric Pressure Sensor Circuit Malfunction (High Input),yes,8CCA4,00,01 01,9B1E,9B5C,33FC,40,163 168,,615E8,64EB0
+178,P2228,Atmospheric Pressure Sensor Circuit Malfunction (Low Input),yes,8CCB8,00,01 01,9B1E,9B5C,33FC,80,163 168,,6156E,64EB0
+179,P2016,Tumble Generator Valve (TGV) Position Sensor 1 Circuit Low,no,8CCCC,00,01 01,9B1F,9B5D,33FE,01,164 169,,,
+180,P2017,Tumble Generator Valve (TGV) Position Sensor 1 Circuit High,no,8CCE0,00,01 01,9B1F,9B5D,33FE,02,164 169,,,
+181,P2021,Tumble Generator Valve (TGV) Position Sensor 2 Circuit Low,no,8CCF4,00,01 01,9B1F,9B5D,33FE,04,164 169,,,
+182,P2022,Tumble Generator Valve (TGV) Position Sensor 2 Circuit High,no,8CD08,00,01 01,9B1F,9B5D,33FE,08,164 169,,,
+183,P2009,Tumble Generator Valve (TGV) Signal 1 Circuit Malfunction (Short),no,8CD1C,00,01 01,9B1F,9B5D,33FE,10,164 169,,,
+184,P2012,Tumble Generator Valve (TGV) Signal 2 Circuit Malfunction (Short),no,8CD30,00,01 01,9B1F,9B5D,33FE,20,164 169,,,
+185,P2008,Tumble Generator Valve (TGV) Signal 1 Circuit Malfunction (Open),no,8CD44,00,01 01,9B1F,9B5D,33FE,40,164 169,,,
+186,P2011,Tumble Generator Valve (TGV) Signal 2 Circuit Malfunction (Open),no,8CD58,00,01 01,9B1F,9B5D,33FE,80,164 169,,,
+187,P2444,Secondary Air Pump ON Malfunction,no,8CD6C,00,01 01,9B22,9B60,3404,01,176 17D,,,
+188,P0411,Secondary Air Flow Abnormal,no,8CD80,00,01 02,9B22,9B60,3404,02,176 17D,,,
+189,P0410,Secondary Air System Function,no,8CD94,00,01 02,9B22,9B60,3404,04,176 17D,,,
+190,P2431,Secondary Air Pressure Sensor Property,no,8CDA8,00,01 02,9B22,9B60,3404,08,176 17D,,,
+191,P2433,Secondary Air Pressure Sensor (High),no,8CDBC,00,01 01,9B22,9B60,3404,10,176 17D,,,
+192,P2432,Secondary Air Pressure Sensor (Low),no,8CDD0,00,01 01,9B22,9B60,3404,20,176 17D,,,
+193,P0413,Secondary Air Combi Valve Relay Circuit 1 (Low),no,8CDE4,00,01 01,9B22,9B60,3404,40,176 17D,,,
+194,P0418,Secondary Air Pump Relay (Low),no,8CDF8,00,01 01,9B22,9B60,3404,80,176 17D,,,
+195,P0140,O2 Sensor Circuit Range/Performance (Bank 1 Sensor 2),yes,8CE0C,00,00 02,9B23,9B61,3406,01,177 17E,,,64EB0 7707E 7CEDC 7D898 7E55C 7FB16
+196,P0160,O2 Sensor Circuit Range/Performance (Bank 2 Sensor 2),yes,8CE20,00,00 02,9B23,9B61,3406,02,177 17E,,,64EB0 7707E 7CEDC 7D898 7E55C 7FB16
+197,P1602,Control Module Programming Error,no,8CE34,00,01 02,9B23,9B61,3406,08,177 17E,,,
+198,P0414,Secondary Air Combi Valve Relay Circuit 1 (High),no,8CE48,00,01 01,9B23,9B61,3406,10,177 17E,,,
+199,P1418,Secondary Air Pump Relay (High),no,8CE5C,00,01 01,9B23,9B61,3406,20,177 17E,,,
+200,P0018,Crank and Cam Timing A Failure (Bank 2),no,8CE70,00,01 02,9B23,9B61,3406,40,177 17E,,,64EB0
+201,P0016,Crank and Cam Timing A Failure (Bank 1),no,8CE84,00,01 02,9B23,9B61,3406,80,177 17E,,,64EB0
+202,P1410,Secondary Air Combi Valve Open Seized,no,8CE98,00,01 01,9B24,9B62,3408,02,178 17F,,,
+203,P2443,Secondary Air System Close Seized (Bank 2),no,8CEAC,00,01 02,9B24,9B62,3408,04,178 17F,,,
+204,P2442,Secondary Air System Open Seized (Bank 2),no,8CEC0,00,01 02,9B24,9B62,3408,08,178 17F,,,
+205,P2441,Secondary Air System Close Seized (Bank 1),no,8CED4,00,01 02,9B24,9B62,3408,10,178 17F,,,
+206,P2440,Secondary Air System Open Seized (Bank 1),no,8CEE8,00,01 02,9B24,9B62,3408,20,178 17F,,,
+207,P0417,Secondary Air Combi Valve Relay Circuit 2 (High),no,8CEFC,00,01 01,9B24,9B62,3408,40,178 17F,,,
+208,P0416,Secondary Air Combi Valve Relay Circuit 2 (Low),no,8CF10,00,01 01,9B24,9B62,3408,80,178 17F,,,
+209,P0441,Evaporative Emission Control System Incorrect Purge Flow,no,8CF24,00,01 02,9B25,9B63,340A,20,179 180,,,
+210,P2419,Canister Purge Control (CPC) Solenoid Valve Circuit Low,no,8CF38,00,01 02,9B25,9B63,340A,40,179 180,,,
+211,P2420,Canister Purge Control (CPC) Solenoid Valve Circuit High,no,8CF4C,00,01 02,9B25,9B63,340A,80,179 180,,,
+212,,placeholder,no,8CF60,00,00 01,9B07,9B45,33CE,01,,,,7CEDC 7D898 7E1A2

@@ -1,0 +1,92 @@
+SSM address,bit (1 = lowest),name (FreeSSM),states,reported as supported,read by the handler of this byte,handler
+061,1,Clear Memory Terminal,Off/On,no,FFFF8A75,555BA
+061,2,Delivery Mode (Test Mode) Connector,Off/On,yes,FFFF8A75,555BA
+061,3,D-Check Require Flag,Off/On,yes,FFFF8A75,555BA
+061,5,Read Memory Signal,Off/On,no,FFFF8A75,555BA
+061,6,Test Mode Signal,Off/On,yes,FFFF8A75,555BA
+061,7,AT Vehicle ID,Off/On,yes,FFFF8A75,555BA
+062,2,Air Conditioning Switch,Off/On,yes,FFFF828C,556B2
+062,3,Power Steering Switch,Off/On,yes,FFFF828C,556B2
+062,4,Ignition Switch,Off/On,yes,FFFF828C,556B2
+062,5,Intercooler Auto Washer Switch,Off/On,no,FFFF828C,556B2
+062,7,Idle Switch,Off/On,yes,FFFF828C,556B2
+062,8,Neutral Position Switch,Off/On,yes,FFFF828C,556B2
+063,1,Electrical Load Signal,Off/On,no,,5584E
+063,2,Knocking Signal #2,Off/On,no,,5584E
+063,3,Knocking Signal #1,Off/On,yes,,5584E
+063,4,Front O2 Sensor #2 Rich Signal,Off/On,yes,,5584E
+063,5,Rear O2 Sensor Rich Signal,Off/On,no,,5584E
+063,6,Front O2 Sensor #1 Rich Signal,Off/On,yes,,5584E
+063,7,Starter Switch,Off/On,yes,,5584E
+063,8,Handle Switch,High Input\\Low Input,yes,,5584E
+064,1,Air Conditioning Mid Pressure Switch,Off/On,yes,FFFF633F FFFF8A6F,55926
+064,2,Air Conditioning Lock Signal,Off/On,yes,FFFF633F FFFF8A6F,55926
+064,3,Wiper Switch,Off/On,yes,FFFF633F FFFF8A6F,55926
+064,4,Light Switch,Off/On,yes,FFFF633F FFFF8A6F,55926
+064,5,Blower Fan Switch,Off/On,yes,FFFF633F FFFF8A6F,55926
+064,6,Rear Defogger Switch,Off/On,yes,FFFF633F FFFF8A6F,55926
+064,7,Camshaft Position Signal,Off/On,yes,FFFF633F FFFF8A6F,55926
+064,8,Crankshaft Position Signal,Off/On,yes,FFFF633F FFFF8A6F,55926
+065,1,Blow-By Leak Connector,Off/On,no,FFFF6339,55AA2
+065,2,Canister Purge Control (CPC) Solenoid Valve,Off/On,no,FFFF6339,55AA2
+065,3,Intercooler Auto Washer Relay,Off/On,no,FFFF6339,55AA2
+065,4,Fuel Pump Relay,Off/On,no,FFFF6339,55AA2
+065,5,Radiator Fan Relay #2,Off/On,no,FFFF6339,55AA2
+065,6,Radiator Fan Relay #1,Off/On,no,FFFF6339,55AA2
+065,7,Radiator Fan Relay #3,Off/On,no,FFFF6339,55AA2
+065,8,Air Conditioning Compressor Signal,Off/On,yes,FFFF6339,55AA2
+066,1,Assist Air Solenoid Valve,Off/On,no,,55AE0
+066,2,Power Steering Solenoid Valve,Off/On,no,,55AE0
+066,3,Ventilation Solenoid Valve,Off/On,no,,55AE0
+066,4,Pressure Sources Change,Off/On,no,,55AE0
+066,5,Variable Intake Air Solenoid,Off/On,no,,55AE0
+066,6,Tumble Generator Valve (TGV) Drive,Close/Open,no,,55AE0
+066,7,Tumble Generator Valve (TGV) Output,Off/On,no,,55AE0
+066,8,Positive Crankcase Ventilation (PCV) Solenoid Valve,Off/On,no,,55AE0
+067,1,Muffler Control,Off/On,no,,55B46
+067,2,Intake Air Solenoid,Off/On,no,,55B46
+067,3,Exhaust Gas Negative Pressure,Off/On,no,,55B46
+067,4,Exhaust Gas Positive Pressure,Off/On,no,,55B46
+067,5,Traction Control System (TCS) Relief Valve Solenoid,Off/On,no,,55B46
+067,6,Relief Valve Solenoid #2,Off/On,no,,55B46
+067,7,Relief Valve Solenoid #1,Off/On,no,,55B46
+067,8,Tank Sensor Control Valve,Off/On,no,,55B46
+068,1,Request Torque Down VDC,Off/On,yes,FFFF7B11 FFFF65C8,55B56
+068,2,Ban of Torque Down,On\\Off,yes,FFFF7B11 FFFF65C8,55B56
+068,3,Fuel Cut Signal From AT,Off/On,yes,FFFF7B11 FFFF65C8,55B56
+068,4,Retard Signal From AT,Off/On,yes,FFFF7B11 FFFF65C8,55B56
+068,5,Canister Purge Control (CPC) Solenoid Valve #2,Off/On,no,FFFF7B11 FFFF65C8,55B56
+068,6,Engine Oil Pressure Switch #2,Off/On,yes,FFFF7B11 FFFF65C8,55B56
+068,7,Engine Oil Pressure Switch #1,Off/On,yes,FFFF7B11 FFFF65C8,55B56
+068,8,Exhaust By-Pass Valve,Off/On,no,FFFF7B11 FFFF65C8,55B56
+069,1,AT Engine Torque Request (AET) Signal,High\\Low,no,FFFF65C4,55C40
+069,2,AT Cooperation Rich Spike Signal,Off/On,no,FFFF65C4,55C40
+069,3,AT Cooperation Lean Burn Signal,Off/On,no,FFFF65C4,55C40
+069,4,AT Cooperation Lock Up Signal,Off/On,no,FFFF65C4,55C40
+069,5,Engine AT Masking Flag (EAM) Signal,High\\Low,no,FFFF65C4,55C40
+069,6,Torque Permission Signal,Off/On,yes,FFFF65C4,55C40
+069,7,Torque Control Signal #2,Off/On,no,FFFF65C4,55C40
+069,8,Torque Control Signal #1,Off/On,no,FFFF65C4,55C40
+06A,2,Kick Down Switch,Off/On,no,FFFF65D6,55C6E
+06E,8,Economy Switch,Off/On,no,,55CCC
+120,6,Injector Driver Relay,Off/On,no,FFFF6B34 FFFF6994 FFFF65DB,56310
+120,7,Electronic Throttle Control (ETC) Motor Relay,Off/On,yes,FFFF6B34 FFFF6994 FFFF65DB,56310
+120,8,Idle Switch,Off/On,no,FFFF6B34 FFFF6994 FFFF65DB,56310
+121,1,Cruise Control Status,Off/On,yes,FFFF6665 FFFF6662 FFFF6663 FFFF6664 FFFF6661 FFFF6668,56416
+121,2,Main (Cruise) Switch,Off/On,yes,FFFF6665 FFFF6662 FFFF6663 FFFF6664 FFFF6661 FFFF6668,56416
+121,3,Inhibitor Switch,Off/On,no,FFFF6665 FFFF6662 FFFF6663 FFFF6664 FFFF6661 FFFF6668,56416
+121,4,Brake Switch,Off/On,yes,FFFF6665 FFFF6662 FFFF6663 FFFF6664 FFFF6661 FFFF6668,56416
+121,5,Resume/Accelerate Switch,Off/On,yes,FFFF6665 FFFF6662 FFFF6663 FFFF6664 FFFF6661 FFFF6668,56416
+121,6,Set/Coast Switch,Off/On,yes,FFFF6665 FFFF6662 FFFF6663 FFFF6664 FFFF6661 FFFF6668,56416
+121,7,Stop Light Switch,Off/On,yes,FFFF6665 FFFF6662 FFFF6663 FFFF6664 FFFF6661 FFFF6668,56416
+121,8,Clutch Switch,Off/On,yes,FFFF6665 FFFF6662 FFFF6663 FFFF6664 FFFF6661 FFFF6668,56416
+0D7,1,Cruise Control Cancel Switch,Off/On,yes,FFFF9CA1 FFFF6676 FFFF666F,55E28
+0D7,2,Distance Change Switch,Off/On,no,FFFF9CA1 FFFF6676 FFFF666F,55E28
+0D7,3,Secondary Air Combi Valve Relay #1,Off/On,no,FFFF9CA1 FFFF6676 FFFF666F,55E28
+0D7,4,Secondary Air Pump Relay,Off/On,no,FFFF9CA1 FFFF6676 FFFF666F,55E28
+0D7,5,Secondary Air Combi Valve Relay #2,Off/On,no,FFFF9CA1 FFFF6676 FFFF666F,55E28
+0D7,7,Body Integrated Unit Count,On\\Off,yes,FFFF9CA1 FFFF6676 FFFF666F,55E28
+0D7,8,Body Integrated Unit Data,On\\Off,yes,FFFF9CA1 FFFF6676 FFFF666F,55E28
+196,6,Oil Level Switch,Low Level/High Level,no,,5666A
+196,7,Fuel Pressure Switching Solenoid Valve,Off/On,no,,5666A
+196,8,Malfunction Indicator Light (MIL) ON Flag,Off/On,yes,,5666A

@@ -1,0 +1,40 @@
+pin / channel,meaning,result in RAM,functions,evidence
+AN0,"front air/fuel sensor current, bank 2 (SSM 043)",FFFF5F90,0C8B8,emulator + SSM table
+AN1,battery voltage,FFFF5CB4,08114,"emulator; a too high voltage stores P2089, P2093, P0077 and P0083"
+AN2,manifold pressure sensor,FFFF5CC4 -> FFFF68C8,0821C,emulator; P0107 / P0108
+AN3,air flow sensor,FFFF5CE4 -> FFFF6A60,082BE 08506,emulator; P0102 / P0103
+AN4,"accelerator pedal, main track",FFFF6060,0D9BC 0DB1C,emulator; P2122 / P2123
+AN5,"accelerator pedal, second track",FFFF6064,0D9BC 0DB1C,emulator; P2127 / P2128
+AN6,"rear oxygen sensor, bank 1",FFFF5CCC,082BE,emulator
+AN7,"rear oxygen sensor, bank 2",FFFF5CD0,082BE,emulator
+AN8,"knock sensor 1, circuit check",FFFF5EB0,0B320,emulator; P0327 / P0328
+AN9,"knock sensor 2, circuit check",FFFF5EB2,0B320,emulator; P0332 / P0333
+AN10,"8-bit value, sensor not identified",FFFF5FB6,0CC3C,emulator
+AN11,"8-bit value, sensor not identified",FFFF5FB4,0CC3C,emulator
+AN12,"front air/fuel sensor current, bank 1 (SSM 042)",FFFF5F8C,0C8B8,emulator + SSM table
+AN13,"throttle position, main track",FFFF5CD4 -> FFFF6968,082BE,emulator
+AN14,"throttle position, second track",FFFF5CD8 -> FFFF696C,082BE,emulator
+AN15,no reaction found,,,
+AN16,"cam oil valve (OCV) current, bank 1 (SSM 040)",FFFF6184,0FC10,emulator + SSM table
+AN17,"cam oil valve (OCV) current, bank 2 (SSM 041)",FFFF6188,0FC10,emulator + SSM table
+AN18,"valve lift oil valve (OSV) current, right (SSM 116)",FFFF6208,1132E,emulator + SSM table
+AN19,"valve lift oil valve (OSV) current, left (SSM 117)",FFFF620C,1132E,emulator + SSM table
+AN20,probably fuel tank pressure; its fault codes are off in this ROM,FFFF5EA0,0AFF4,"emulator, meaning uncertain"
+AN21,"read together with the knock sensor inputs, meaning unknown",,0B320,code
+AN22,"8-bit value, sensor not identified",FFFF5FB2,0CC3C,emulator
+AN23,"8-bit value, sensor not identified",FFFF5FB0,0CC3C,emulator
+AN24,no reaction found,,,
+AN25,"a temperature, probably fuel; its fault codes are off in this ROM",FFFF5EA8,0AFF4,"emulator, meaning uncertain"
+AN26,atmospheric pressure sensor,FFFF5CE8 -> FFFF6ED4,08506,emulator; P2228 / P2229
+AN27,"changes switch states FFFF6660-FFFF6680, probably the cruise control lever",FFFF6660,113DC,"emulator, meaning uncertain"
+AN28,coolant temperature sensor,FFFF5CBC,08114,emulator; P0117 / P0118
+AN29,intake air temperature sensor,FFFF5CAC,07FD2,emulator; P0112 / P0113
+AN30,no reaction found,,,
+AN31,oil temperature sensor,FFFF6218,113DC,emulator; P0197 / P0198
+SCI3 (FFFFF018),"serial EEPROM 93C66, data and clock",,10A94 10B18,code + emulator
+port FFFFF76C bit 3,EEPROM chip select; toggles every 4 ms,,10A94 10B18,code + emulator
+SCI4,9-byte frames to another chip: 8 bytes and their sum. Contents follow EEPROM words 00-16,FFFF7FC8,106D0 10854,emulator
+port FFFFF76C bits 0-2,select lines of the other serial chips,,,emulator
+"port FFFFF738 bit 15, FFFFF746 bit 0","toggle every 4 ms, probably for the watchdog",,,"emulator, meaning uncertain"
+HCAN0,"vehicle CAN, 500 kbit/s",,see can.csv,emulator
+HCAN1,"only one receive mailbox (003), nothing is sent",,,emulator
