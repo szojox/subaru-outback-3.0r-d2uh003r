@@ -3,7 +3,7 @@ namespace Sh7058;
 static class Program
 {
     const string Help = """
-        SH7058 emulator for ROM D2UH003R (Subaru Outback 3.0R 2008). ROM files are only read.
+        SH7058 emulator for ROM D2UH003R (Subaru Outback 3.0R 2007). ROM files are only read.
 
           boot <rom> [ms]                              start-up only: exceptions, resets, interrupts
           verify <stock> <modified> [ms]               runs both ROMs and compares them; exit code 0 = no errors

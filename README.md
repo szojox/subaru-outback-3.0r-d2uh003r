@@ -1,6 +1,6 @@
 # Subaru Outback 3.0R ECU (D2UH003R): definitions, emulator, logger and software description
 
-Free tools and notes for the engine ECU of the **2008 Subaru Outback 3.0R** (European market, EZ30R, 5EAT, SI-DRIVE), ROM **D2UH003R**,
+Free tools and notes for the engine ECU of the **2007 Subaru Outback 3.0R** (European market, EZ30R, 5EAT, SI-DRIVE), ROM **D2UH003R**,
 ECU ID 4B4A346107. The CPU is a Renesas **SH7058** with 1 MB of flash. The ECU is made by Denso and answers over CAN.
 
 The stock program was taken apart function by function and then run on a PC in an emulator written for this ECU. The results are here:
